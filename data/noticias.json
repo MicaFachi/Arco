@@ -1,6 +1,761 @@
 {
-  "fecha_actualizacion": "2026-12-09T23:41:26",
+  "fecha_actualizacion": "2026-12-11T01:58:27",
   "noticias": [
+    {
+      "titulo": "Pampa Energía proyecta construir un megadata center de inteligencia artificial en la Patagonia: la inversión rondaría los US$ 10.000 millones",
+      "url": "https://www.rionegro.com.ar/energia/pampa-energia-proyecta-construir-un-megadata-center-de-inteligencia-artificial-en-la-patagonia-la-inversion-rondaria-los-us-10-000-millones-4832820/",
+      "fuente": "Diario Rio Negro",
+      "fecha_publicacion": "2026-12-11",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Finanzas",
+        "Ambiente"
+      ],
+      "imagen": "",
+      "descripcion": "",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El FMI avaló el ajuste, pero exigió empleo, crecimiento y reservas",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVjZzbXp2SURJUHoyZHIwVE4wQllJV3hTeTM3dF9Eb2g2cFFmQlpDS3FrZTYtRk00ZEtfTE9SdFhianpmb04xenJOdnROa0ZHLWU0NFVmUmM1a2djUXdWNkoyWk9wTmlLb2VwOWZCbmFCRjFoT19qakhKRUo4SHdQSURuWGxVeTFwRmJTTG43NXdycnl2cGZwSXdpX1UzMTV6MkMzYk53bkxpVjlHMFBtTWM4SGJQMzRrSm1TNzln?oc=5",
+      "fuente": "Agenda Salta",
+      "fecha_publicacion": "2026-12-11",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Empleo",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "El FMI avaló el ajuste, pero exigió empleo, crecimiento y reservas&nbsp;&nbsp;Agenda Salta",
+      "relevancia": 3
+    },
+    {
+      "titulo": "(Video) Mesa de Gas, Petróleo y Minería en Firmat: “Es una especie de plan B, porque empresas del rubro agrícola encuentran una oportunidad en Vaca Muerta”",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTmFZQ2RqeC0wZDFFWVBRd0k3OVJLQ0g5VWJtd1huNHlUV01Fa3ExUnVMOTZ0OXZJWlRtMlM1aDZzZ01tclRGa1B6ZlpFMmFGeGJ1aE9hR1Y0ZFFzTkp0aDZfYkw1ZUNnNGpOWF9pZndRQS14VnhLdHA4T3ZnVTVUclF6M3gyc1NXTWtTNkNyWldjckVvek1NVy1IWXBMenBEVGJ2QnpzanRiQXJCNUVyUkdvZGhsQ1FLa242QnlwU2s4ZXhZYk9RN2ptZTIwODFnZTg0Y2JLMU55TWxqS2xFQkFjbFo0ZS00b1NzYThXMEQ3cFBSR0RaQkRsZ3VzVGlRMFdtbGl1ZVdlaEh1cUdScEpwYw?oc=5",
+      "fuente": "Región 360",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "(Video) Mesa de Gas, Petróleo y Minería en Firmat: “Es una especie de plan B, porque empresas del rubro agrícola encuentran una oportunidad en Vaca Muerta”&nbsp;&nbsp;Región 360",
+      "relevancia": 6
+    },
+    {
+      "titulo": "Vaca Muerta suma otro proyecto de industrialización del gas: Profertil presentó al RIGI una inversión de US$1.800 millones",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMU1Ga1k2dlZuemtraEZoelFUc2VVTmtkZTFmc0h6UVhseFpNZWVwbFNISm5zdDAxSTRjVjNUX1VUYm5lcE85YlY5bDJUWHJaeUZEdVdqVzZZRUM4NW9NMFRpLVRLbHI3enFFTEVNaWJWNmtXT2JPME8wQmdiMU1EZkNqZTg5LVhwcEdCa0kxWTA4LVJ1OHg4VGJ5MkJqOWZlVGpOZVRFTTZwelBSaTh4Z0FNZW1peFZpenhXVGJQWVVRdW4wR2Z1UE9QYWNEei1GQ2NFOWtKMEY4bHV5VE90YVR6Z0NDUU16?oc=5",
+      "fuente": "Diario Neuquino",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Vaca Muerta suma otro proyecto de industrialización del gas: Profertil presentó al RIGI una inversión de US$1.800 millones&nbsp;&nbsp;Diario Neuquino",
+      "relevancia": 5
+    },
+    {
+      "titulo": "Vista Energy busca industrializar el gas de Vaca Muerta mediante un acuerdo con una empresa estadounidense para producir metanol",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPc1pONmdHYm83YlcyUDNhUkEyekFuT0ZKeTIxWUx2c3c0ZUllWGNBZm5XVDJNNldJS3g5U21BcG5YOHllbEF2MW0ybndQVDJHR21GQzFDX1Zpak9PODYwdDlsRm9lSWlmLXROOTZJQU95S3loMUN6WG1BclBVdzNSd1Z1VzRZS2hKLWFWMXJ3ampreTdiUjhkTE4zRkUxNEJndThGS2FaOUF2akdnMW1EYThhVnRVMnFvcGZqb0ZKeFd0ZVFMOGFEbktqU0Z1algzbDJHYnp4NEt3bDhfNFRGS1lYSHdXT2dsdV85V0Y4YlQ?oc=5",
+      "fuente": "Diario Neuquino",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Vista Energy busca industrializar el gas de Vaca Muerta mediante un acuerdo con una empresa estadounidense para producir metanol&nbsp;&nbsp;Diario Neuquino",
+      "relevancia": 5
+    },
+    {
+      "titulo": "Profertil presentó al RIGI una inversión de US$ 1.800 millones: busca duplicar su producción de urea con gas de Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZHI3WDJWMTBQbEFZbmx2R0tEb2NsSFZJWk0tWFN3eVh1UVZnZldRX0h1SWRjejR3bDZVcVo5ZEwzeDBNcU5XRmdwODJnXzhTZlBNcnJaRk4xbTM0NEhjUzg0R2c3OXNsd09ST1NxYWRwUUR0bmR2a1RGNXFjX1lZR1dWSU8teGFRUWJERWV0MUMxSlF6T3AtODlfeE82VWcyeUZPWk9hOEtNWHhVSkR1V2dnX2pZeEs4eW0yYXM5Z0huSVpybmU3ZFNUcDNxX1VXU2tHSjBveHhrWDQtdXVLNGtnMHdXbDdCalZ1clJwN2FfRk91eThXZTVR0gGCAkFVX3lxTE0xd0hoc1NlQmxBcmdNdktFdlAtZTkwdWEzbnZiMWxxdkxlNFZXWjRaNlc4ejBfM1Bad05XVy04OFVDLV80eVJPenNoR2FKeFJqcFZBbFI4TEVLelduVkt3ME5uTFI3NUZrQi04cVlGLTVzbEZObkFUc1BlS09JRy1zaVJkT1hUcGp6a2hyQko1UVZGY2puVy1iVW1ycVBCdzBzSW5IOXJYV0lHM2hrYkxldUJlRlRnQUhUbDBsbVRVSERLRno3ZWxnZVo5MVo2ZDB4dFNFWWl6bnBEcVZfNUxQWGhBUk1jMGdDbWhrNWhwVm9HeEJ5VEdnRy1idENIWXNkZw?oc=5",
+      "fuente": "Diario Río Negro",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Profertil presentó al RIGI una inversión de US$ 1.800 millones: busca duplicar su producción de urea con gas de Vaca Muerta&nbsp;&nbsp;Diario Río Negro",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Un grupo brasileño presentó un proyecto para transportar e industrializar gas de Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNnlKWmJZX2Y1S1MtaVZTNVBpRGE1LWI0Um5sNnJMQlFnM1hSN09VRFp3OERjRlZHekEyNDRKeERwc1FHc0NJOGVuLXhYd2NQM0lvWHlUbTYwcThyUkctN1lKU0hKd2RkWmE5ZjZVczM2TV9tMVlBYXJTVFBFalhEUGtGTXd0eHR6bUFzZ0VQZng3WFlPdnIzTDYxYnpnOUJVTFRfS1RTVllCanFQSTZoaHFDWEpvMWh3Skt5Uk1wOF9SSW4zQVd2LUktOEdVZUJ4TU9GQlhNVUdXU1E1R2FRQjZGWFRUankxdHpCbjk0SzN1dEk?oc=5",
+      "fuente": "ADNSUR",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Un grupo brasileño presentó un proyecto para transportar e industrializar gas de Vaca Muerta&nbsp;&nbsp;ADNSUR",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Cobre, Vaca Muerta y urea: los sectores ganadores en el gobierno de Milei con proyectos por miles de millones de dólares",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTlZwTXN1bEdnQnptQkh5Rjlzd3p0S1RsNUptb2hyWV9PT091dEZ6MkQ4VWNaZTZwRzlTRFowamRBdEVCanV4bFluTWZ0MUYxeVQ5UEtKMGNLcTBkc2FtSkNJUTd4ZmVBVGhmMDk5ak56U2c2eVRNWjFCcXNIWHFJNGxVQkJyX0Qyb0cwWDU5UWJyU1dpSHFqTmFFMm5sU21wRWRPN204c05lSWhkUWdDS1JUOV9ZRllfd2d3ZVNvbEJiSjJFUEM0M0ZIU0h1UnI5dHMwc0EyNlRoaHc1SElSa3pSbVNWTHl5UkE?oc=5",
+      "fuente": "Rosario Finanzas",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Cobre, Vaca Muerta y urea: los sectores ganadores en el gobierno de Milei con proyectos por miles de millones de dólares&nbsp;&nbsp;Rosario Finanzas",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Inversión de US$1.800 millones para potenciar la producción de urea y vincular Vaca Muerta con el agro",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEo4LXZZOXlIOUNDWktaaXNSb05QRDlTVGxQU3BVVV9RMURwbUx4X2NmTVg4QS1SWlFYV1JoTzRvRF9jT0xqR0lySHNkUnZCOW1MOUxoWE9vMjdrdjRlS2FuekZIdDFRV0RUMmc2NDRaZmt5aWhRLTNDVFY2Q1Q0QlN0RTJqODlCWjV3clM0d3JiSGdpZUhoM1F5amhjZTR6YVlyWTN0V0RWNjJ2ejhWSHVzODRtYzBLS25RbjJhRmZuOVpaY0Z6dXRsUUhGY1c1eFhfOQ?oc=5",
+      "fuente": "Rosario Finanzas",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Inversión de US$1.800 millones para potenciar la producción de urea y vincular Vaca Muerta con el agro&nbsp;&nbsp;Rosario Finanzas",
+      "relevancia": 4
+    },
+    {
+      "titulo": "ProPymes 2026: el desafío de convertir el boom de Vaca Muerta en más industria y empleo argentino",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVhBbGNodm1VekFQS001LTk4SEt0UU55TUdTOTI3WnJtdHJuTFhqZlhKSHpULWJVaGkxT20wX0E1eG1nanE4cGdDSG1udFBrQmlZbDVfdDY0eGxsMVpjblRVSy04alRBT3NKZDY3RzM0UHp3N3c3YW5ic0ZyT2pZN3dwVE5VdWZHc0xPeEdJUHVoWnZYOHhjem5ZRTJQVnBUbVJiSzU5Q3dFODB4U1JBcE9DQjcxU2p3YU1lR3p3dk5nMm_SAcMBQVVfeXFMT1lYQWxjaHZtVXpBUEtNNS05OEhLdFFOeU1HUzkyN1pybXRybkxYamZYSkh6VC1iVWhpMU9tMF9BNXhtZ2pxOHBnQ0htbnRQa0JpWWw1X3Q2NHhsbDFaY25UVUstOGpUQU9zSmQ2N0czNFB6dzd3N2FuYnNGck9qWTd3cFROVXVmR3NMT3hHSVB1aFp2WDh4Y3puWUUyUFZwVG1SYks1OUN3RTgweFNSQXBPQ0I3MVNqd2FNZUd6d3ZOZzJv?oc=5",
+      "fuente": "Mejor Informado",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "ProPymes 2026: el desafío de convertir el boom de Vaca Muerta en más industria y empleo argentino&nbsp;&nbsp;Mejor Informado",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Elecciones 2027: Gaido y Figueroa presentan sus candidatos para la ciudad de Neuquén",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEtiUHEzTXFuV3dRUVFma29Na3o5TE5hXzg1azVRUUdwdFlBUkZ6UXFaUVh2aE9WNTVLaXBaMGlpeWRzcG1rZm1RaWhqNkpwYVMtOHlKcW5TbVpjM0dqUU9EbWxTM0YtWXAzU3ZXSEtNQVVIS2N0MGg1NUF2RVVaOEJqeDFlS3NtSnI5MWhjeEE5cDlReWNyS3lJajVyZ2RQWlIxSDNvY2t4MkVzNEJGd3Y5OV9ZNmVHc1HSAb8BQVVfeXFMTjVhUTdfSi0yaHM1VHhRVVlMenVCOFZZdnpJWW91RXVrX2oxLUttX2xaeDRqNFJqQjBTTERURzY0WXFJWTAwLWRTNmdRcTBIUWZEaEVKR216bmJuSHNycnZQcy1Ya3RLa01MbC1FaDBMd3QxSkVROGtlczlHdzd3cm1HQUpaanl0MEtjem9Vc3ZMTkpkZ1NqVDZ2RW1ONmFQQ25zSGhjOTdZOEJjcHJyLVliaF90NUZ2X202TVp0UWM?oc=5",
+      "fuente": "Realidad Sanmartinense",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Elecciones 2027: Gaido y Figueroa presentan sus candidatos para la ciudad de Neuquén&nbsp;&nbsp;Realidad Sanmartinense",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Una inversión de US$1.800 millones que integra Vaca Muerta con el campo fue presentada en el RIGI",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQkM0d3FvRmtKblVsLXFZWUpRQkRjX2gzcXlNTlJGVjJoR05PRWYtU0Z0NEVxdXNPZDJiX1dabnowQU9nb0l5VDZxQWZvb29uVF9IbDFUMUpKaEZOdnk5M1VGQVRqcjBpa0ZJOXJCcURuSjJhcUU1dUZaTHI1aVRUU29zX0VCUzM4YVNNb2RzVGRROGZFUFIySTJwTmJ0bWtBOFoxRnRXTzZFNTNLQWpMSHZEUVA?oc=5",
+      "fuente": "Clarin.com",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Una inversión de US$1.800 millones que integra Vaca Muerta con el campo fue presentada en el RIGI&nbsp;&nbsp;Clarin.com",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Cobre, Vaca Muerta y urea: los números de los sectores ganadores en el gobierno de Milei",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaUNJQzc2Nk1KZDZxSXRMM2Z2MHl3R3J1UFM4SERTR09QQUtxRG9DTFlEckwxcmhkWWNNaUdXVnEtRTJmYThrX0phVjJJMWVRci1OcGpMcHBPenZwSUNIUzgxVTBLcEltS09nVzVJaFV1UzVnWnA5U0EyS1NsZGZTVGxxVFp3QmJmNnFITUFqeEFQTjZ6amY3WER3OEFBdW5saG5LYjZPdGVVV2ZQZ0F2NGJrcTJJbEtnZGl1SV9FUjdOR3BxaHc5UWNicnJwUFFhM3c?oc=5",
+      "fuente": "La Nación",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Política",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Cobre, Vaca Muerta y urea: los números de los sectores ganadores en el gobierno de Milei&nbsp;&nbsp;La Nación",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Vaca Muerta elevó su producción de petróleo un 20% con la misma cantidad de pozos terminados que un año atrás",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lRXJfM1QtVGFXaFBfM0M5d0Vqc1Bxd1A1bGpLYU05NF9mOGl5S3FzUGdQVmZFZE5ackYyR25PSkRrSWtSSjg2aFJSc3J4TUtSZFhwSlM4R0RYcFE5R1Rfa0E4bkdNVmdadnRRRFNn?oc=5",
+      "fuente": "Dinamicarg",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Vaca Muerta elevó su producción de petróleo un 20% con la misma cantidad de pozos terminados que un año atrás&nbsp;&nbsp;Dinamicarg",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Vaca Muerta crecería 87% hasta 2030: las cuatro empresas que Bank of America ve ganadoras",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdkZKZkJWeVFZY1FZNUczNTRHT0taOEFONnE1T0FrdV9Rckc1T0FCQy1VOWZSWFFlVmtwaXVvYzVocWZCQlZNRU01djd2T2VwTmpQXzYtdE5vbWNYcmpIMlhEejJPZ18wYVVoZi1WYllNb21pTDlnRGdlYndqa1ZjV1JjenZtMWVJcGkyakEzb0VYUUFoQWI3bUU5VGdkamo5YmtINUVfTDVrZDlVa1lldk5HWTJ1bXM5YUdjclpLWlNnMExTX2hLeWdHb2J0a0pDcWxR0gHuAUFVX3lxTE9tY0pUVThQRmJrNlpEb3AwMjlpdFFMaWpXaXVQWkhQTHp0YlRNWThFakVCWEZHSzhQdHJfbEtNWFpYRmpMWGRwcDdCTFdoaEtUUGs5M3dkTnJCR29JbURpbzROWUlsc2ZqRXlvTGtfQU1OOTRwUDhmcUR5NDhhVlJwVUFjNXVYOG9lQzNuWjQ1UW5WN3ZjZTFWN2dySnhNZXd0akpQNTNKTzZoUUxBcEo3LVd1SjlvaUpxVmU5WnB1dmZaTzVabzMyRXZmbGJpWnlEdXlHTE00eDU4MDl5aFhUVzJzSS1la0hzMTI0T3c?oc=5",
+      "fuente": "El Cronista",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Vaca Muerta crecería 87% hasta 2030: las cuatro empresas que Bank of America ve ganadoras&nbsp;&nbsp;El Cronista",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Vaca Muerta empezó a construir su salida al mercado mundial de GNL con el gasoducto de Southern Energy",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdThySWRkN1ZmU2dfS25tRFNlbUxRSjNZdXZ0YUg3VFM1OEgxWU9aVnNKd25EcXozNmFnWHZTQWtwZUt2c0xOWF9XS05oM3JQa3ZzSmYwRzMyT1lJbWYtTk1zRFBVdGtwemlXNl94X1RTQkVXSWlRNno2NktOeExWR0VmOXp5c0R2bmJqM0Y0SjFfXzNpbWN3OHRUbDRsSXNTa0VnMlk0QXczdjQyM3RrN2hoTjJaM3VSUW5PNFl0NF9IVThuOVRkRkNrVmxfX1YtNl9mUA?oc=5",
+      "fuente": "Radio Hache 97.7",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Economia",
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Vaca Muerta empezó a construir su salida al mercado mundial de GNL con el gasoducto de Southern Energy&nbsp;&nbsp;Radio Hache 97.7",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Vaca Muerta y la minería generarán una demanda de US$32.500 millones para la industria nacional y Techint advierte sobre la competencia china",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZkhiWEZ1TkNXNVJEb0RUc2N6MGMwamszOGxJSXZORDZFcHphV0cwS3lNS0dWd0M4dVVISmpldDR0RjliX0N6UnBaRWVuMFdYbEtBMGxpYlRCR2ZTZFZYU2NJOEVqWWVZX3djbW1jT2JiaS1wdVZLOHBLU29LWm0tWGY5Y3NaamFPZkZiUkthSDR2SzBMalFhU0I2UGVnSTg1R0hFNWhFM2FCZ0hFRklnWTJMMmpmN2NBekdwaDFUZmp3cGlnZUJBajhqdDdpd3htQm0tNFRyNUpfa3ZxbkdvZUJ1dWpPRkxDMGpIeFNCZWtvWnVaU3lLUXBfYkk5UmhI?oc=5",
+      "fuente": "Diario Neuquino",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Vaca Muerta y la minería generarán una demanda de US$32.500 millones para la industria nacional y Techint advierte sobre la competencia china&nbsp;&nbsp;Diario Neuquino",
+      "relevancia": 3
+    },
+    {
+      "titulo": "\"Vi una fuerza imparable en Neuquén\": el elogio de Peter Lamelas a Vaca Muerta y el anuncio de inversiones",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTS1tNWdNMTk1WFZZcXBYZVg3ZUwxR3prRVk4V3JsWDQ1dUppUGdMdjV5QjdvQ05MNkFoME5LUUNWbjEwaU1xc3N6c1dTV2hrLVo3eGRsQmJEdzVvTWJYNWM1cXZRV2pDbC1OZ1h3ejNFQm82OXB2d2NOT0NMOTRtT3ZGRzctOXhybHpOREdoV3k2c2hEaEZpRkR1TFY4M2ZscU9yOVA5UTBQcHBLVDlsdWVNWkNaRWZPQ0ZWVFlJOWNEOUJfVXFLTkd6UF9fNVd4NUZzM2dMVdIB3AFBVV95cUxPbldxclRPX2tsZnlpbmgxSTVHM1M0eTliaHp5cVo5UlduTmFaS05sYkFteWFYQzhLdTd1QUM2RUhva3BObHlQNEVjZjQzQVZBNGlNelQzRHhVbnFadU9LS3YzVi0xS3M4WWd0cXU0c0ZJMTRhdThTV1ZBb0hYeEJSOGlYcnNlTmlqcmM5NFkwUVJfVDRkNjZ2UTByb1RwYjdpZDhveUpOcmg3TU1yTmR3WEt3ZllGQXdPdGlTR3BRV2VtX21VRE9meTNrbWV4YkdRZ2E1SHhtdDFZN21f?oc=5",
+      "fuente": "Lmneuquen.com",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "\"Vi una fuerza imparable en Neuquén\": el elogio de Peter Lamelas a Vaca Muerta y el anuncio de inversiones&nbsp;&nbsp;Lmneuquen.com",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Vista Energy da un primer paso para convertir en metanol el gas asociado a la producción en Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40WFlDRTRadllWXzVaWjJldHZSb1dySHFqZmo2T3FyNjdyY0ZRdEowY3dSa2pZODk1WmdxWTJaUDVSWGJKZFFTR21VMnNXZ0VMOVVJZzdKdml2cWZ3ZExDSUdHZHVtRFU?oc=5",
+      "fuente": "Dinamicarg",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Vista Energy da un primer paso para convertir en metanol el gas asociado a la producción en Vaca Muerta&nbsp;&nbsp;Dinamicarg",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Profertil invertirá US$1.800 millones para duplicar producción de urea con gas de Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQblZHYnJRWjFsTnMzSW9PM0h5NFc4dnctZXhSZ2R3dzdpa3pQZWhid0hTeGdqUHdwckIzYlRUYThyMEp3TnJraktldy1iLUtON3JxTDB2Z0Y4YlpMQkNRdm5wNXd6ZkczRUItRjRiTjJVRG1NSl84anczSkhBTk8xaWhlNlR3cS1hRkFLVmd5Uk1ROWlrQ0dhd0VhVWpZcFNhbXBhSGZfemxkVjJtLWozeWFKZVBwZFhlUjJIUnhwVE9KOHpDTFY0NA?oc=5",
+      "fuente": "Rosario Finanzas",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Profertil invertirá US$1.800 millones para duplicar producción de urea con gas de Vaca Muerta&nbsp;&nbsp;Rosario Finanzas",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Tres años del Gobierno de Milei: cierres de empresas y desplome industrial, el impacto de la política libertaria",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNSnJyZVBCVXJ4Qy01M1l0bV9kLTFiVC1ZaFZZdTZHRHdlRjNDS2RCT2puM0hMTExVZ3pvTHJvcURmMDdTWC1XNVRCdDNCdmxyNkNyMTM3QThaZDhKQlhFMmRVejU0VXJfUEx3NFNTeTRzMnVXSVpIeHMyZ3I0MHh3dGE4SUdnN0FXU3JxRVdLX2dQVUxSeVB0NkpjV1ZpeUZhWkJ1QVIzd242TkltM0lDdVB4azl1ZDI4WGR0dkFKdm9KS2RVUWlOVFZuRXNJc285MEQ5Mi1qLVdyNnZZWmdrcWVpbHVzVUFKbVdUU1VvaWp1V25MajN4cWtrNA?oc=5",
+      "fuente": "Política Argentina",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Política",
+        "Producción"
+      ],
+      "imagen": "",
+      "descripcion": "Tres años del Gobierno de Milei: cierres de empresas y desplome industrial, el impacto de la política libertaria&nbsp;&nbsp;Política Argentina",
+      "relevancia": 7
+    },
+    {
+      "titulo": "A tres años de Milei: la economía cambió con inflación baja pero empleos y salarios en rojo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVWhmb2M0MUlhR0dKSVpQNHJ2Q1FHTk1LbERvdzZWNVJXdnYyeXdodFZJelRrcm5ta3I1YkRVN0loN0ZRUC1sSlpYckZlOUdQZ2JxNmxxX2RHWFNRZVVoTVh1dWMzcWxrNlh2UlhYdjVDUDEwR2tuWlZuSFdYUU1qZXpfTmMtd1FtbWQtTWVTWV92cDNQbTJuczgwVWw3LVZvb0FEbjlyZDd3YmhrcEMzR1gyaV80STlCaHZ5aVFpWjJjM3BRU0I3UXdBNA?oc=5",
+      "fuente": "Diario de Cuyo",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "A tres años de Milei: la economía cambió con inflación baja pero empleos y salarios en rojo&nbsp;&nbsp;Diario de Cuyo",
+      "relevancia": 6
+    },
+    {
+      "titulo": "Javier Milei cumple tres años en el poder con la economía argentina en recesión y la mirada puesta en las elecciones de 2027",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYVhrQ0E2aDNGdlNQLUhrVk50ZzlyMVQ3OExYQ1Y0RHVURkxyc0RzY1BSYk5qWmxYRTR4d19DWG52blFIRnc5VE9LdGtqaEo2THRrckpNd0R5VTBmUU9yaV9GRnNKQlRiZklTTWRuSXl0cExqUzlXWFQ1cjlWSVpYQm5oNC1HaXVmQ0tjeVBTRU51UXhfZ0ZxN3ZnQ25EQW5ZRjQ0cHBmaVlydVhURVp4N0FuVExjVFp6U2ZsSWxxWTVtdGd4WE02cDU2YnZXenRORGVfTF9IdFVOVDh2TjFJNnBn0gHnAUFVX3lxTE5XV2tuLVE4VVFydzlvMHR3TWF5QS1aMFMxVHNYWlhIelZOb0Q1ckpSUU1LVTBuVk1ldV9sNGVwWXMtcXUxYjlnd3dJelAwbGlJcEFERkl3V29JclY4SG1ncTJqSEtBZzE4VnJIR3RXUERqNUJIdVRYSXk4TFFIdGtTSjJiQnFxRm05WmNDWVg3WU5lWEdyX0d4eXI2TEVRdnpWUXBLM2RLeHpYNnRROFhYMnpza1VxS1ZPY2RwZDR1RnFlZW9iUUc4NE44ODBneXV1SGozdm10ZW5jaURyamVoSFFWVVI0QQ?oc=5",
+      "fuente": "20 Minutos",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Javier Milei cumple tres años en el poder con la economía argentina en recesión y la mirada puesta en las elecciones de 2027&nbsp;&nbsp;20 Minutos",
+      "relevancia": 5
+    },
+    {
+      "titulo": "DÓLAR A $5.000, RECESIÓN E INFLACIÓN: el escenario que, según el Gobierno, la Argentina logró evitar - El Economista",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdElmVFNadzNxLURyQUZHeFcyR3l1QWFMZVJwVExpZFFIS3hHTUNvRkdSb2dnUm5KSDlRUWdzaG5zUS1uQTdrYzJhaGx3R1h2TGoyUzU0N1BlU3RDSFkyZUV2V2dBc2VodTVyYkROM09ucjkxSFlsSUZHLS04MlBNNGNZS0JyWGd3bXFxQnhYMWw4cHB2UFdkQk03MHVsVjhzNHQyUmNuUVpOMXpDMnk3QXdydm1lc0RIOVNOZEhqd9IBxAFBVV95cUxQdzVvLVhweHpXcU04SnBaNUhmUjA3U1hpUGVvZi1kN1VmUVg4aFRENlZ1MjdScFh4aExNT1RiaXZscjZzSnJzdy1iZ3Fua0lzb1d0UGpIYVpNZFcwM1BRZWtTMDhJcFJ6dTJCT1JyZ0RaZlc4VWVXU3BKUHYwdzlvUXM3Q1VjQXMxem5XTFhreG5CdjY3Y3VGT1BqazZrOFd1bkVvenBISS1OQnVOczZ2dmREbjQtT1dtUDF5c0lPZXNBZXRN?oc=5",
+      "fuente": "El EconomistaÚltimas noticias económicas y financieras",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "DÓLAR A $5.000, RECESIÓN E INFLACIÓN: el escenario que, según el Gobierno, la Argentina logró evitar&nbsp;&nbsp;El Economista - Últimas noticias económicas y financieras",
+      "relevancia": 4
+    },
+    {
+      "titulo": "3 años de Milei: sin empresas, sin trabajo y sin ingresos. ¿Cuál es la alternativa? - El Economista",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUXJNYTNvZzdhYndWVjA0WlVYZzZzZk1sWm9yZnFYSUQwVnp0S0V4a0xyb1ZvdjM2d2pUQWg4N2FkTi1hWTBnRXBqa3dPeWVaMVE1MW1YYWxzbEg2QnZhT2FaZWswTWxLMmlKcU5pa3dZY3htXzRjQjJ0S21ta1ZlUTdtWjhkYUVSTzNURDgzSndGLUtSekZzYzZSc2FkbVUwY0HSAacBQVVfeXFMUC1zc3FnV0NlTHFsYkZmbmY3WlEyc1hKcVc1d1BHSVVPZHhMcVJwTGJmUmVmcjl1WmlzbUZncGM2WTZzTHdqSlBUMnVZTGN4eXRXbjVMYXJRWkp4S0JKV3JpLXBFNVVVN1ZScGJRbmR6amtWc0JFeGRJdkxMZHUzdE1qTTg2TmFQdEV2OHEzRzJyUGlrQS10VDg4YV9WV2NzTHBRR0JqTE0?oc=5",
+      "fuente": "El EconomistaÚltimas noticias económicas y financieras",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Política",
+        "Producción",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "3 años de Milei: sin empresas, sin trabajo y sin ingresos. ¿Cuál es la alternativa?&nbsp;&nbsp;El Economista - Últimas noticias económicas y financieras",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Villarruel se desmarca del ajuste de Milei y habilita dos bonos para los trabajadores del Senado",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc3ZrMEctQUVHcmZqZTlpZ2MtQi1OSUJ1SXJDbTR4R2w2TFZ3NzBsblVGcVViTU96M2Q4UUpJUDREM1hva0pEQ29OMEl1ejFqY0xmYzdGYVltOWJfcExjd1dHUGo3cGZkN3JVdlUwMXlnRU9Eb0dQcUdHVGNxU01pclBTTU9aZDJQaXBfSkh3SGhmbThhb1JsUFRPSEhuVndvaHdlY2ZoRDQ3aUJBQnFKc1ZQMmtLS01Va2FxZXp2aEZ0NC1oRkpUYmFFeFRPUVBhajFqZE5JMHdzSVBoRFBZNzdMVHBwbnAz?oc=5",
+      "fuente": "Política Argentina",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Política",
+        "Empleo",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Villarruel se desmarca del ajuste de Milei y habilita dos bonos para los trabajadores del Senado&nbsp;&nbsp;Política Argentina",
+      "relevancia": 4
+    },
+    {
+      "titulo": "“Un cepo a la política”: Milei promulgó la reforma de la Carta Orgánica del Banco Central",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVItdzF6a1hZVVJrblo4VTV4SndYX1MyME1UaGl4LUtzbnZPRXZIcXdGaW9QMU1xZ3pkOHFCWmx5NktDQ2ZZZnhxRUp4T2tXNzhHYjRNeVc3aFcxaGp6Ykp1S2QtUnlxaXUxVFJxOExIeHVIbzRWVUxPa1RVTGFrRDE0VGlfMEpTNFpIZHJONkg1c3NOOXFXREVIVVU1bXItOWNqZnpqZFFGSW1UNE40RVMzdVFKTUs4OWR3NVVpN0VwUQ?oc=5",
+      "fuente": "ANDigital",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "“Un cepo a la política”: Milei promulgó la reforma de la Carta Orgánica del Banco Central&nbsp;&nbsp;ANDigital",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Milei celebra los tres años de su gobierno en un congreso de LLA",
+      "url": "https://cenital.com/milei-celebra-los-tres-anos-de-su-gobierno-en-un-congreso-de-lla/",
+      "fuente": "Cenital",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://cenital.com/wp-content/uploads/2026/12/DSC03832-scaled-1-1200x815.jpeg",
+      "descripcion": "Hoy se cumplen tres años de gobierno y el presidente hablará en un evento partidario en la provincia de Buenos Aires.",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El FMI advirtió que la economía argentina “se ha debilitado un poco” y que hay que trabajar en el empleo y el crecimiento",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWEF2UFBodnU3Y0pPcWxQOVh6dFVUX2JpMFpTZjVWMHh4QmJKb0Q5c1VlOEQyeXFNOEtrRGRLaWN6VXpyOE40Sm5fcDJmbGhhUTRxSjZGaEo5d0t4YlQydWNnRnpDOEdTY1J5b1ZMZlRSR3ZVbURBVW43Ymo2blAzdEpuRF8zZTE2cW5kSDZZZnlNTmZWOUFIUFVma1kyUWJ0TEFyTGU3SEdkMEhpUkVUb2FudjNEcngwdWpiNw?oc=5",
+      "fuente": "Clarin.com",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "El FMI advirtió que la economía argentina “se ha debilitado un poco” y que hay que trabajar en el empleo y el crecimiento&nbsp;&nbsp;Clarin.com",
+      "relevancia": 3
+    },
+    {
+      "titulo": "\"La economía se ha debilitado un poco\": la advertencia del FMI a la Argentina por el empleo y el crecimiento",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV2NheDBaVS1VbTA5TTZBV2daeFhwUmtwaHF2UFRpV2ZCTDVHUTBscGhKN3VQaUt3SWlFNlFiLVJNYWlZUm5wb0Z5cTM3MTRmSTB1c21nLUpFTzhxa0RSYVhkMXlrUmJxZE5uUDVFQVAtUENqcmhuc3pMUDZ0R19POGFoaEc2aC1SUll2R0YxWDJkRWJUWVFMNGQ1SUdhNE9LRFp3RFJJX0dURUhKRUhKcG9uek5DOHlNbWgzNFJDc3lCcHhVMlhiaFVNQXBKQUlIN3Vr0gHYAUFVX3lxTE1tcUxUX1BEeTRPVzhobHB6U29SQzRTTTVRR3JkTDlqN18zYVBEVlNEc2VwQlNGWGFWNU91dEJHQm9RUWZzZVhib2hHaTFld3dyOGVvU1NRS3p3dDFCVlhHWXBGeGZOVGtMYTRyeGlxUG5BSk12OHI4QmcydHpGMDZCbFJoaktnUkVLaDZSS1BNbldVTlAtQVVSMTRBMzhHcHVRVTJKWG84czdHY0RaYWpXanFQaDhWMk9LNTdwSW42QVZMTDZ5ODI4VWRmRWthNFdEZ2VhZmJWdA?oc=5",
+      "fuente": "A24.com",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "\"La economía se ha debilitado un poco\": la advertencia del FMI a la Argentina por el empleo y el crecimiento&nbsp;&nbsp;A24.com",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El FMI advirtió que la economía argentina se debilitó y pidió impulsar el empleo y el crecimiento",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSExMbzRDZVlfdmJoUnBISHpOWFQwbWYtWjN2UTNrYmhvZWdaVS1ESU5GOEVONHB5MUVEanpNeHhhR0pxcjJaazhzVDFHOUM4V2pBNmd0dlJkNWVjWElBcFFLUnVubVhuWU9zQ0xFcE5oQk1pVWFNT2lDdDkyeGxjMVQ5U1ZrTTcyT0k2S05kQXFySkhIY0ExUDcwVmVpUGZNTkxwNllmRVdTV09tLWJxUEpMT1ZjS2M1Q1RMMUdvZWw?oc=5",
+      "fuente": "Diario Panorama",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "El FMI advirtió que la economía argentina se debilitó y pidió impulsar el empleo y el crecimiento&nbsp;&nbsp;Diario Panorama",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El balance de la economía a tres años del gobierno de Javier Milei",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNXhpVnVTM3NtZGk5aHJLaE5tN1J0bUFYeVNMbFZwWTFjbjJrYzVCcnZQa0tfYndkLVN2UUlCbUNrYloxeHVLMUhlVUF4VU9wbHpPdkwxTlZ4ZThnSENSOWFxRzNaeno1RmhqcF9lTWdFOW1Eb0V0Q1FJR2VnTnVnYU14MWVzUmRiS0tkcWtsY0dKZkJLZktJa1hDdUxGamNvbXozTDRlUjlSLWJBRlJMNQ?oc=5",
+      "fuente": "Perfil",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "El balance de la economía a tres años del gobierno de Javier Milei&nbsp;&nbsp;Perfil",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El FMI respaldó el plan económico de Milei, pero pidió impulsar el empleo y el crecimiento",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVjBNTGozNkNlZzNlTWlKQUFKZ3VqdkV5d3FYMExMVF9FRDNTNE90V1FwaEw3WFZjLThHTjJfc0h3cldMV2Naa3h3R0w5QnBYc05uUURSSmRqMDdpMHkwZzVLNExQdWNlYVBPUFBxelhwSHRkOHJxRjAyWmpvQm9Nc3lPb1ZsY3J4aWRScGNhZWtBS1dSd0hWcTMwYi1OZmdjRW1Sc2pGam5oSWhLWlBmVzR4ZWc5ZERVbzlGUzFpRG8?oc=5",
+      "fuente": "El Eco",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "El FMI respaldó el plan económico de Milei, pero pidió impulsar el empleo y el crecimiento&nbsp;&nbsp;El Eco",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Milei encara su cuarto año de gestión entre la búsqueda de dólares y las dificultades para reactivar la economía",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQU2tERjF5STFCMEk2M3FuRjg4ZVJPbDduWWNVWGxCUGVIay1LbmMxOVNWOFZzcjgwYUhFVkxGd1NGZ1ZOd2ZhZ0k2ZXE1NHl1V3k3SFJJZGRzTVVDcGlBcmtMUzZST2s3N2VMX2tjX0V1SUk3cU9MMGNPNHkwNWl4SnpYS1l2QnpOZTFGRktOZ2t4UjdzR1I5XzVRWm53RDZUTHU2WXpKRDhaS3BHbndadC0tYTBnZGRSVFM5eWhGRzJZRGc5NU5hQURaamZkUTB2RDk1RHdpVmV6WUtramo1ckpqUkZSQdIB-gFBVV95cUxNVU54TVFiUlE4YmpXMGsxYTBNV0t3OFVMb0hRb3hqR1hWVDR4VkNQMS1Obm10blVzb1c2NmFCaVF3MktjRFFralJEdkhSbjBhR1RlQkFpeXJYOUlWY2dyNFNoRkRCempTWTVoVHA5dEU3Y3FVdTFQbzMxZ25aWGNNWnBlMFBnenJIZWcyOUFMWTVvcXFRWkVNWkNPQkswZzhIb0VVeHV3TUN5d2xjVmhITUpRTloxenVkTzJDUVFYYm1vSlhnY05qeVR3SkNZSmZuTjFiclUzNm93eUk5cG5TeVViTFk4SkJwSUg1eXdKSUVncmQ3Z0VvR01B?oc=5",
+      "fuente": "TN",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Milei encara su cuarto año de gestión entre la búsqueda de dólares y las dificultades para reactivar la economía&nbsp;&nbsp;TN",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Qué cambia con la ley del Banco Central y cómo limita el financiamiento al Gobierno",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYnR6Vnk5Z2dtVUs0NFN3NzBkU19SakZ4NUU4M1lDdjc3eFNTeWJXdk9Na3hlV05rcnRVS2dvenJvQ2R2TkxHSUZ2ZE9QRkRLQUc0TDJVRmZWZWljMUtpZnI5dC1OQ0l1bVRSbEdpZE41VzZGbWhPV1IxbkJCUk93Sm9IMzdDSGJTMEJ4dFRtZUQ5Q1AtWm1FU2xWLXpvSTRUOUt1OHNmeEJHalpOYV94V0t2NVF4RzVPNkQtMEdUN3B2NjROdXJ0LXMzNWtPc05nbUI2SFhMSFJYSEVKQTYtZmRn0gHnAUFVX3lxTE5xbHI4dEdybjBWZWpZRTI3MnVJbkZncnJvUERQTDBIdEkyR0l5NmJtVHkzNFowNEZGbFJOemJya0lQdWY5dmhUMXRtMTNYaXZ5YmVJMmRQQ01paEY2eXFLLVFxOUR1UmQ1bFFkTHNQWXpSemlfX2RzTEx0c2l2LW9YNkJqTUU2WVo3OHhNLUJGOHJweEJBcHlSVGt2WWVfRmF1NGdYTDlDNkZTcWU2MEdjcTFZNTJLTDBLLTJaUTVYMDByVlY3Ykh0a3FvSkdCcUhVUXliWkZhelBNVm5WMEw1b0M4QThXQQ?oc=5",
+      "fuente": "Cadena 3 Argentina",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Qué cambia con la ley del Banco Central y cómo limita el financiamiento al Gobierno&nbsp;&nbsp;Cadena 3 Argentina",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Qué cambió de positivo en la economía en tres años del gobierno de Milei",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXA5WVdVMFJjNG9uZXItdDRkUW1XMmwySFkyM1VYVjMxMkpjOTJpZkhCWDg0MG5KQkFuWTY2WW45SDRDYUg1TFh2N2xzUTZmaERkSkc2c2RVLUt0RVI2R292RklxUndjYVZzUWowMmdNc3dIMEFEY1FLU3c1VHk2MV9uY1czRVN0RXlLSnFJa1pvLVN1SWU3b0ZJWkhTQTFzTlZZVTZYckRFY19PeWIzV0drNS3SAa4BQVVfeXFMUGpmc0pESTFoWGt1d0JyOHlUc29kLXhNV3haekMyX29aU056dEhIVmV4VG5TQjlZTFFCQ3F0dkdCa3gtZ2dleTl6ZTViUFZ6Yi05S0g4cXN5LVVJNkZkbzBfSGhvekNnOElKUzZwM0x5S1ZFMkhuTXlfOG9QSEJxenVwSDJraTB5ZGNoZkstQlJDeTdKRE5kZ2NkdnIyeHBEa1ZMQ3JOaDZodVlxUVd3?oc=5",
+      "fuente": "InfoYa",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Qué cambió de positivo en la economía en tres años del gobierno de Milei&nbsp;&nbsp;InfoYa",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El modelo de Milei: entre el equilibrio fiscal y la caída del empleo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVVyMm5WRHB0RG5MdGVucFZOM3lCVmZwbmo4d3l0WWlQemhHYWp3Z01QYjR2bnpDU2JjTHcwZVBfS1NRa3V2R2lINnJEandLbkl5RHhCMHI4S0ZRMUxndHpiZ0h1M3U3eEYzMDJLNF8za0pIb1dIMkIwV0F4dDRnajhweHRnb2t1YmhEVzM0bmlHSVBwTjltTTNCNA?oc=5",
+      "fuente": "HolaSalta Noticias",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "El modelo de Milei: entre el equilibrio fiscal y la caída del empleo&nbsp;&nbsp;HolaSalta Noticias",
+      "relevancia": 3
+    },
+    {
+      "titulo": "A tres años de la asunción de Milei, una encuesta compara su respaldo con el de Cristina Kirchner, Macri y Alberto Fernández",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRUVJdm51ZTVJMi1vbDB3MzFFc0hfSlpCZXNsQVo2LVdBUXVreWVObU1NRmIxcHZNSFVPMGUyenBFQlFaSkhIRkw1UWdxWk10OTRUbURWQ09fZkI5NFQ0VG45aUNNYUwyZWdHN2RsSGk4REc3a1Bhdk15T01qSEQtTjFsYzYwNE0wdnZTMjR5N2phcWItWWRFdVVOT05OSzBsWmZqOE0zWW84TUNoQjFBVm9xTzlEMWNSWFRuWllscGFubU1FQlFXdFpvM0Iyd2RqbFhXc1dCNnJFX2J4VnZSWHdqSTBkc3FVNTlMVWZnLVpzakltQ0VJMHFPcw?oc=5",
+      "fuente": "Perfil",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "A tres años de la asunción de Milei, una encuesta compara su respaldo con el de Cristina Kirchner, Macri y Alberto Fernández&nbsp;&nbsp;Perfil",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El Niño amenaza el crecimiento, el empleo y sectores clave en América Latina y Panamá, alerta la OIT",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcWM3MlpKd2lpVHo0Wlc5RHk4RzJaSXBOR2JlR2ZUWW91SmtfTzU2bjVRU2p1VElJekZ3bUI4eVM3ZGp0a1hfUEF3WjhHOV9FcEFtcmcxdXZ4ajdQdENCQll5TUtta0c1aVhzUFZUMFFNX09Hd2RXWHhEVzFhcS0wQUdvSlZBSGtVcWVNS0hsZXVRWlVDZUJKbWk5Zm1ocUZOQTVKZFFFcVk5VjZpLUFkLTVCNmI2RFVpUWNUZEpsRVljMFpMVDNvMTd1ZzVNdzB3S2hEWnNsM1pmcWRFbkIwMWRn0gHnAUFVX3lxTE9BYkk5U1VabTk1SGxZaGZZSFA0dVVfRDVDTWozNDZBVUNiaEdYRWNzemtZYjhZWXVXR0xjY1RYNnlfWnFNVXhUZzB0TW5GQ3J1U1M0akMwblhUUEphUzFtT002eWNMTmxrOFBRelF6Ynh4d3BIbFlwQ3BUWl9XQ0JFaTJpVzRHMWFSck9rVzg2ZjU5TFNwRmF4MzRBZHJlUFRfVWtCYWlfbDJQY2wtcTZ0b0ZXOUxjYVB0eGxGU0tXMmJvVjYzcG5zanNQeWFmeDBzd1RSMXh0ZkVUWkJHWGhScFBTdG9ROA?oc=5",
+      "fuente": "La Estrella de Panamá",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "El Niño amenaza el crecimiento, el empleo y sectores clave en América Latina y Panamá, alerta la OIT&nbsp;&nbsp;La Estrella de Panamá",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+      "fuente": "New York Times",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-vonderleyen-1-zcqb/10int-vonderleyen-1-zcqb-mediumSquareAt3X.jpg",
+      "descripcion": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
+      "relevancia": 1
+    },
+    {
+      "titulo": "Más hondureños que ecuatorianos y más peruanos que chinos: las nuevas migraciones moldean el perfil de los trabajadores extranjeros",
+      "url": "https://elpais.com/economia/2026-12-10/mas-hondurenos-que-ecuatorianos-y-mas-peruanos-que-chinos-las-nuevas-migraciones-moldean-el-perfil-de-los-trabajadores-extranjeros.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Empleo"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/TYTEBHKTCVERPAV7ZDLVM22UVE.jpg?auth=bebeaadc71862c54302af0816c4fd91bf73ec7b8b52a7b70dedcfb0368479336",
+      "descripcion": "Latinoamérica se acerca al millón y medio de cotizantes y aumenta la distancia respecto a los europeos, mientras que los africanos sobrepasan por primera vez los 700.000",
+      "relevancia": 1
+    },
+    {
+      "titulo": "Las claves: un oscuro noviembre contribuye a subir aún más el precio de la luz",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-10/las-claves-un-oscuro-noviembre-contribuye-a-subir-aun-mas-el-precio-de-la-luz.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/APKUDQAKZVHPFMWPYZZCUUQC5I.jpg?auth=106cd6ac4afa6f0d30b6af0ea7675048a51ed075808eb4e8f861c5bddbd49e56",
+      "descripcion": "Todo apunta a que la factura de los próximos meses puede dar algún susto a los consumidores",
+      "relevancia": 1
+    },
+    {
+      "titulo": "Citi advierte que 2027 pondrá a prueba a los nuevos gobiernos en América Latina",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNmZwX293Wm1yV0g4S1RCN0F2WGNoN3dWLXNlOC1BX2dKVTA1Y0dPaHVnUzBScERtd2tiaW00b3FDUkZXekY5MVA3S3I2dS1Yc205b29HMEc0R0t6T012cG9jVUJNVzR1RVZVVHl6YWhYbWl3N2F0VmRKMzFmdFFycnNBb0pneklsQmpQRklKMnNVQTI5TUpzV1RORGY0SmtmR1ZJU1Y5bnpoSkNwb2RBazFoMGVIZXNMYzU2eNIB0AFBVV95cUxQcWwyWEV0N1dOWjFtcFdkZGdXMnpCTUlCTG5fdFBzbHA1VjYxRXNlZTVHVExieU9tdGVtbV84UXBGUkc5cDRINnA4VUdxX2VYR1B6c3o0a3dqWko1eEt3YkJLd21sbEZqMlVjZzk0eWYxOXpJeVZGcEZvS19wTWhMUTNDTXBLQVdJSmpaWEZnSVpFQlFRS2RiRWJURm0xTjBkNEtnYVJGMFhTVHA0ai1fZHRIVXBlYVFpNEdpTXlyNDNMdDJ3Yl9qUWhrRUhYU19a?oc=5",
+      "fuente": "Bloomberg Línea",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Citi advierte que 2027 pondrá a prueba a los nuevos gobiernos en América Latina&nbsp;&nbsp;Bloomberg Línea",
+      "relevancia": 1
+    },
+    {
+      "titulo": "La economía peruana crecerá 3,4% en 2027, por encima del promedio de América Latina, según Citi",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONUpnLVBzdDUyY2hMTmkwaE5ZYm14Ulc2Vm00RHlIa0VXZ0tQUjNueFdUamt4dGZVay1FRDByTU12djBMeDFpOGsyZDJVeFRwc3NYd1ZoRUNDbEF6Q3F4a1o2RHNiTzRhd0dxbWVQUUVoYlN6Qlc3RTZ3d0xzcHk4T0hPbWxTMWRYVTBmZmVPa1k2VlloVXdmUVhSNkhmZ2xqc2VnYWZPY1hMYmxUQmxCY3RiNDNfRVp1RjFMOWctRUl4T2hveVpnRFNpSEdLejFOY3ZWbUJYNkw?oc=5",
+      "fuente": "Forbes Perú",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia"
+      ],
+      "imagen": "",
+      "descripcion": "La economía peruana crecerá 3,4% en 2027, por encima del promedio de América Latina, según Citi&nbsp;&nbsp;Forbes Perú",
+      "relevancia": 1
+    },
+    {
+      "titulo": "Canadá da a conocer primer plan integral de política exterior en más de dos décadas; objetivo es defender soberanía",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZTM0UVVuRnJ4LTBpTzA0Y2FEM3lFclVWdUhUclZCa1lZOC03ZC1KcTNrT1llUndITTdhaFMwXzI5LXVGY3plYTE1MUNZZ3VFdEtQY1lsYU1rN1lRNHprVklVZEdQSWFqVVVFRmswVE5OLUJFV1k4QnBtWGl4NFppY3E1VnVkNmFnbkY4NTNrdVg1MzNBUWctX2NfcXYxbmRPOGlPSnVkOUt3TVNoblpxU2JqRXdYNUVsejFBdXkzSGVXX0k?oc=5",
+      "fuente": "La Jornada",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Canadá da a conocer primer plan integral de política exterior en más de dos décadas; objetivo es defender soberanía&nbsp;&nbsp;La Jornada",
+      "relevancia": 1
+    },
+    {
+      "titulo": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
+      "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+      "fuente": "New York Times",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Producción"
+      ],
+      "imagen": "https://static01.nyt.com/images/2026/12/10/world/10israel-blog-ben-gvir-topart/10israel-blog-ben-gvir-topart-mediumSquareAt3X.jpg",
+      "descripcion": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, exper",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+      "fuente": "New York Times",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Producción"
+      ],
+      "imagen": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-israel-vote-leadall-vzcl/10int-israel-vote-leadall-vzcl-mediumSquareAt3X.jpg",
+      "descripcion": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
+      "relevancia": 0
+    },
+    {
+      "titulo": "The AfD Reveals the Failure of German Politics",
+      "url": "https://www.project-syndicate.org/commentary/rise-of-afd-failure-of-german-mainstream-politics-by-helmut-k-anheier-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+      "fuente": "Project Syndicate",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://webapi.project-syndicate.org/library/f4e1906d5462be6964d9a3688e002047.16-9-xlarge.1.jpg",
+      "descripcion": "Germany’s mainstream parties must accept that the far-right Alternative für Deutschland’s success is a measure of the political center’s own failure. Centrist parties have rested too comfortably on ou",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Martín Tolcachir (Dia): “Hemos recuperado la capacidad de pagar dividendo al accionista”",
+      "url": "https://cincodias.elpais.com/companias/2026-12-10/martin-tolcachir-dia-hemos-recuperado-la-capacidad-de-pagar-dividendo-al-accionista.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/5WFKNUHRHRCVFLOHMRPJTAFQFY.jpeg?auth=0a8087b73b9307f2094b77719eae1d3bc64fa3b5c543bc7651177285d0df1153",
+      "descripcion": "La cadena de supermercados ha firmado con seis bancos una refinanciación con una reducción de los intereses que implicará un alza anual del resultado de 24 millones. El consejero delegado del grupo ex",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Adif audita todo el corredor de alta velocidad Madrid-Andalucía antes de su reapertura",
+      "url": "https://elpais.com/economia/2026-12-10/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-andalucia-antes-de-su-reapertura.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia",
+        "Finanzas"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/SWL67YOXA5DJFJXUPGWI3LA7FQ.jpg?auth=d031539d7180d1b90be3619948a18bd33351b0dc85a0a08450ba6ffec1531b6f",
+      "descripcion": "Renfe, Iryo y Ouigo reciben permiso para rodar en pruebas por Urda, mientras abren las reservas para viajar a partir del jueves 17 sin tener aún la confirmación de que podrán circular",
+      "relevancia": 0
+    },
+    {
+      "titulo": "La eurozona despeja los obstáculos legales para tener su euro digital esta década",
+      "url": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/LFCDB45APBMRHPUD3XYBO4E7PI.jpg?auth=f4fa89f12b02296416949036819a05ff77ca331361a19718c20b1db69f2e35cc",
+      "descripcion": "El Consejo de la UE y el Parlamento Europeo acuerdan la regulación legal de la divisa digital que el BCE prevé tener lista en 2029",
+      "relevancia": 0
+    },
+    {
+      "titulo": "¿Cómo ‘no’ activar a un desempleado?",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-10/como-no-activar-a-un-desempleado.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Empleo"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/YLJ4LKOZSFPFBL52CHCQ4YYWQI.jpg?auth=14da27d5520375d5a6da00811f916af26801aa49d53771b0fd79f94c3e2dab32",
+      "descripcion": "Integrar el IMV y el subsidio al desempleo en una “renta de activación” distorsiona la naturaleza de las ayudas, que fueron creadas con objetivos muy diferentes",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Cuando la tecnología amenaza al dinero y la estabilidad financiera",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-10/cuando-la-tecnologia-amenaza-al-dinero-y-la-estabilidad-financiera.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/KZXBVB6MD5OHZHGZOYRJZKOKDE.jpg?auth=86f34bd5b04f3cf74f53073ac07b3ba4b9199c8bbeacc84241cd052d78d3c8d0",
+      "descripcion": "La innovación amenaza la confianza financiera al acortar la vida útil de los sistemas criptográficos digitales",
+      "relevancia": 0
+    },
+    {
+      "titulo": "La presión sobre la Fed, un camino a ninguna parte",
+      "url": "https://cincodias.elpais.com/opinion/2026-12-10/la-presion-sobre-la-fed-un-camino-a-ninguna-parte.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-10",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/KZWQY7E6N5MALP4IUTDEAI36E4.jpg?auth=693a53a6b5339a8a2398a2d8c283b54e442f0bc18f652b1f601fdcd87cddc385",
+      "descripcion": "La resistencia pública a la Casa Blanca es una cuestión de supervivencia para los banqueros centrales y para la propia Reserva Federal",
+      "relevancia": 0
+    },
     {
       "titulo": "Vaca Muerta profundiza la brecha económica en la Patagonia: Neuquén y Río Negro generan empleo formal mientras Santa Cruz y Tierra del Fuego pierden puestos de trabajo",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQX1pqeXJXZ1k1bVpTWTI2alN5Z2tOV1BpQTVuOFl5UTNRNUpVWWR5MWpnaUUyZlA0M2cydmxld2dIWmd3dTBPTGx5T190LUZqOU52VEo2eFFZWm9HQmVwQWhRWGZ1TzRwbHJ3ZndlU0dibFUwdTFFbU9HaHZLaXNhZ29BTUg4RlBqQVBudDBocFFmZFZRdGdmR3RrbklUbndVSnNDVzZSYlRDQ3JjVXRjMlFBWlpTTGFVLUZuaWtkdDY1ZFRTQlFiMHRKeFk4WDkxcUduM091aEVhZ05wcGxMemNmYnBZWkZLekZjRVAzN0Y3T2RGbHhRUG43blBkajZMeFdxT0g0eDNiQUpuSWdmNTk1SlJUWHJwb0c3djd1Q3pZVDA?oc=5",
@@ -16,241 +771,16 @@
       "relevancia": 5
     },
     {
-      "titulo": "Neuquén proyecta una planta separadora de gases cerca de Chos Malal para industrializar la producción del norte provincial",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdWdJODlsQVREZF92enpIVDFhdEhFVW5ZX3FDeU1EUGNER2h0UG1VY3ZheUlsR0tPOEtHVTVHT0lxYkZob3pCRUVrOW8ydFZVc2tzNlFCWlZRZHF6S1NvSm0wXzk2RkpGRmowcFhQV3lLZFRfdHVuVFphdEJsMUhUM3Fac2Y4RWZFQkNIOXU4WXFjM0hQWmdtZlhpeDY2MENCSjdPajNzWU1IZnNWVFBhOVBjRlNLamoxWll2UXdxQ05XcGNwbl9jemYtQ25RcVRzTVB4cHRaUUNPWHphZElBVDluVjRFRzVW?oc=5",
+      "titulo": "Elecciones 2027 en Neuquén: Figueroa tomará licencia y Zulma Reina quedará al frente de la provincia",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSDhuRE9kUlRNbkY2eUVYMUlucnJCclZsM2hWeDQzVExyTkhscy1FdlNTalVlVU5HUV8wYmlnS0d0MS1TWWRtT1dLbFVERFp6VlpRNmM3WTlrbmVvVkNPU3dLNmM1SVRadmhfZGRfNGxYaks1OUNwUURva3NlMXZsYXR6bVliYUtiOFFKbFRBUHJOaThKSzZtbVZPU1BTUVh0UVRKQkNUYmtBanhLaE4xYlB4NXN2d25Ha3ItOG1WWUFVS3hkbkhUNVNn?oc=5",
       "fuente": "Diario Neuquino",
       "fecha_publicacion": "2026-12-09",
       "seccion": "provincial",
       "etiquetas": [
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "Neuquén proyecta una planta separadora de gases cerca de Chos Malal para industrializar la producción del norte provincial&nbsp;&nbsp;Diario Neuquino",
-      "relevancia": 5
-    },
-    {
-      "titulo": "Vaca Muerta: el grupo brasileño J&F presentó un proyecto de inversión de más de US$ 4000 millones para transportar e industrializar gas",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOXhma2xWaWxHOEh3ak5UbklHSUJOLWVobEJtTnlhT2hpRy15Y05ueXNuMEJLd2tvdGRzVGRTLXlRNERIR3FUbEprRHVLS0pNWHZsSzNJdW5pZG1BRTRQLU9BREdYZTVpZ1RBaTc1cmtvMDRMNWVkcmtDeUphZFV1ekFvS2ltbkRwRHo0eVBKSmRqUmg0M2dUYWwtYk8xUmpPcUIyY2o0ajJwaXlTejVPMw?oc=5",
-      "fuente": "econojournal.com.ar",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Vaca Muerta: el grupo brasileño J&amp;F presentó un proyecto de inversión de más de US$ 4000 millones para transportar e industrializar gas&nbsp;&nbsp;econojournal.com.ar",
-      "relevancia": 5
-    },
-    {
-      "titulo": "Milei retiró el cartel del BCRA tras la reforma de su Carta Orgánica: «La moneda nacional era el juguete de los gobiernos»",
-      "url": "https://www.rionegro.com.ar/politica/en-vivo-javier-milei-encabeza-la-promulgacion-de-la-reforma-de-la-carta-organica-del-bcra-4831367/",
-      "fuente": "Diario Rio Negro",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Economia",
         "Política"
       ],
       "imagen": "",
-      "descripcion": "",
-      "relevancia": 4
-    },
-    {
-      "titulo": "Antes del acto en el Banco Central, Milei destacó la importancia de Vaca Muerta y la minería para el desarrollo del país",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc2JORzVaMGZQYVlnTkRLTFAyQnhiVFpIdmlGUXVVYm1QY29fa1JGZXZqNi1rVlB2MW0zVDh4dVdXWTAtZUhwZWxxZTVtcmQ3N0NMUkFJUU1kb29ZbFFUWVVsemRJanlNZUxyT2pmeC1lem9UNDNnNG5YOTlyQ3A4T1ZTdGx6QjZXZ1VpampVVkRyanhfTHlyUjB1ZHRnMWZ1cWNYOUxhSXZpcXNINTlwNWQxb08tS3pocFV5QmdiQVJ4Q0k1aEluN3JXU0xoQTluUzZxN1F1VGU0a3RoY3hhSUZTQU5DMHBXa2fSAfIBQVVfeXFMTkVtTjRweDhtN1NpMnU2Qkc2NFF6WXUtajV5TlM0aEMwN2EtOXJZMmRPTzV1ckplMHFlZ21RUHpWUDV3Zmk3Z3JzWXFPZGo3S2EzcU9YWXN1WnA1WnhHNHp0Nl9fcmtSQlNaT3hSV1RrX3YyRWpEeXVUVm9CaVF4VlpVQkROR3c3UWxVM3Nrd3dCTU9rc3RzNlhOYWtERVNqTXYzUTdJUlU4Zl9yY1Z5R0kwMmZMc2hQdlFIZ3NUN2pKRl9SOFYwNm5aZ3pkeURONFBfdXRmb01VVzc4LWNCNEVkbi1LU2FkLUQyQ3N4dHNZVnc?oc=5",
-      "fuente": "Diario Río Negro",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Economia",
-        "Política",
-        "Producción",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "Antes del acto en el Banco Central, Milei destacó la importancia de Vaca Muerta y la minería para el desarrollo del país&nbsp;&nbsp;Diario Río Negro",
-      "relevancia": 4
-    },
-    {
-      "titulo": "Japón puso la mira en Vaca Muerta: 21 empresas recorrieron Neuquén y se reunieron con YPF",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU2Jmd0RHNVkzamJac19lY3JoMWFUclVUVEstd2JJcERqN3dMaTc2azZTSmloTkNCSEpjSlJiUC01cGcyZGFuay11SlFaYUFkZzRKOGpqVGk4UmhuOGJOWWVuVmxySTJmWWN2RGphMVI5Nmw1OEczM2E5NjhQWFA3T2FLZEV1VmFTclUxd0tNV29lamMtT1RLUWQ5QU5TRTlYT1VFcXJaRldza3U0TWYyd3ZwSUN6QTlDRDZ0cU02QVLSAcABQVVfeXFMTlNiZndERzVZM2piWnNfZWNyaDFhVHJVVFRLLXdiSXBEajd3TGk3Nms2U0ppaE5DQkhKY0pSYlAtNXBnMmRhbmstdUpRWmFBZGc0SjhqalRpOFJobjhiTlllblZsckkyZlljdkRqYTFSOTZsNThHMzNhOTY4UFhQN09hS2RFdVZhU3JVMXdLTVdvZWpjLU9US1FkOUFOU0U5WE9VRXFyWkZXc2t1NE1mMnd2cElDekE5Q0Q2dHFNNkFS?oc=5",
-      "fuente": "Mejor Informado",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "Japón puso la mira en Vaca Muerta: 21 empresas recorrieron Neuquén y se reunieron con YPF&nbsp;&nbsp;Mejor Informado",
-      "relevancia": 4
-    },
-    {
-      "titulo": "Elecciones 2027 en Neuquén: desde qué día pide licencia Rolando Figueroa y quién queda a cargo de la Provincia",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQM1dzYTBJRUE3OHAyaVpKWVNiQVFDdHV1eUJ2VFhaa2VSdWZRcWRRY0lTLU1sMnBjTUxtWUJLNDhSRDRWbTRwYmdvNEg5LUZNM2lLMEk2WFVuQUJmLWVnYUJqb21FZ08zeGp0MmU2OGY4ME8tOUthbktrRTBCVTYzQTF5YWpYOFZWSldDVnR3VGs5dzJhc2lzT2huRzFuYmM3SFZZWlY5Vk9aNXU5UFRsSG4tZ0lVcG00UlVEbUhnN0xURmFuaE1WTHRkZU9wSklaclNsZlRFZzhzbEhtNjUzMS15c3J5QmFPZzVN0gHzAUFVX3lxTFBuN2MzQkQySjhKR2ZtV05SWHFER21tRGRZbzFlZmZLUnVaWGxFQ3BvN193SkM0d0ZrUHFzS1hVUUhyZm5XVVE3TE5HR3NDWnlQR0lVbGFkX2tPZ0pta29Sdzh2SHQ0MGRWbnlkQWY2ZFZ2WVR1OExCZXFJSWY5ZE1wRHVidUdRbmp5U1lDdnFNR2NIQ254VVdLbXZ5VHYwSWhZQXNpNEd1TGdqbTBVdEptV0QzLU81RmM3OHFlZzZRS0xTaU1oUFE4MzVjbFBpZE5GaEUwcDlmU0lGYWFfeHdweWl1b1dpSFVIV3dIdFp1Mk1pQQ?oc=5",
-      "fuente": "Diario Río Negro",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Elecciones 2027 en Neuquén: desde qué día pide licencia Rolando Figueroa y quién queda a cargo de la Provincia&nbsp;&nbsp;Diario Río Negro",
-      "relevancia": 4
-    },
-    {
-      "titulo": "Figueroa deberá tomar licencia el lunes: quién gobernará Neuquén y las fechas clave hasta las elecciones",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcG9CMnlTM0Q4S0pKbzZzNzFoQVNsdVQ4b3h5Z05nX3paSk01cHRWbUsxQUYySlI0VlVBZ1hWWV95LWZVem1LYUFQZk9yMkJZeDNfVGF0R080Zlpzazhld2FuX1lKd1lqdndmWElIbjJ2NTh4WnBNUDRXYndzY1o4Qjl3Qlp6OEtUM1hycGVROUJ1dUNsM2d3UWNuQnlJRVh0UVhiMW1iWmd3cUhkU29XNQ?oc=5",
-      "fuente": "Patagonia Press",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Figueroa deberá tomar licencia el lunes: quién gobernará Neuquén y las fechas clave hasta las elecciones&nbsp;&nbsp;Patagonia Press",
-      "relevancia": 4
-    },
-    {
-      "titulo": "Qué decía el cartel que modificó el kirchnerismo y que Milei retiró del hall del Banco Central",
-      "url": "https://www.rionegro.com.ar/politica/que-decia-el-cartel-que-modifico-el-kirchnerismo-y-que-milei-retiro-del-hall-del-banco-central-4831482/",
-      "fuente": "Diario Rio Negro",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Se vota la operatoria de lotes para el Parque Industrial Neuquén en el Deliberante",
-      "url": "https://www.rionegro.com.ar/municipales/se-vota-la-operatoria-de-lotes-para-el-parque-industrial-neuquen-en-el-deliberante-4831340/",
-      "fuente": "Diario Rio Negro",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Neuquén busca desarrollar un nuevo polo gasífero cerca de Chos Malal con una inversión millonaria",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ05oWWh0TkEwSk1OSDVOUkJwdms1SFp1VktyR1NhRHN5XzdMdm9MbXdUa05GTVlMVUctdkJ4TWkzTFZvWE5rajB1X05WUmRLWnMxcXdsQUJTekNuSUVTNW5EdFI2c2RGMVhTMFdJS2IxalRvajVWVFV4bmN3dHkxWW5RSUJZdzJBZi1acmJsQS1qVUluRTFqWlVWYXBEX1IzR2phN2NQcFpaSm01cXEzTExKVjB5Qy1JQWhoTFN6d1VzZk1TaTE4Z183LWdQZEFqMVFsM2NnM2pxb0Qzem1VeTk1Q1hHcGRDMW9YcDhR?oc=5",
-      "fuente": "Minuto Neuquén",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Neuquén busca desarrollar un nuevo polo gasífero cerca de Chos Malal con una inversión millonaria&nbsp;&nbsp;Minuto Neuquén",
-      "relevancia": 3
-    },
-    {
-      "titulo": "El ambicioso plan de Figueroa para llevar el gas neuquino a Chile, Brasil y los mercados internacionales",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekhlNDUxTWlXM2lSeGktQ0RQNDk5ZUdScEdEMllqZm5GRlRJblg2cEJBdXpHbGVBZGg5aHF1WHg1bkluYW1XRkFtZXJmNUs5bmdadGN6ZFF0ZUJqdnlUTHhmaUEzeE1TOTFtMDNXUFZXMkRRbEZxdlpyOXRzMEF4ZE5uMzI0SVozT2pkVTAyTW4wYklyd3M4V0tWdG9yNlRxS2FTRzNXRHBpUWlRc2haUzBlWlRsdGxwUGc?oc=5",
-      "fuente": "Neuquen Post",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Economia",
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "El ambicioso plan de Figueroa para llevar el gas neuquino a Chile, Brasil y los mercados internacionales&nbsp;&nbsp;Neuquen Post",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Vaca Muerta y litio: minería argentina crece 8,8%",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFRvWVVfMmwxQlFPQUVYS0xtTTlxUUxaTjJMMlMxQ3dSZVMtVDNPTS1abDRCNWxERUp2VmVOZmppRE1IMWJSWTlTOXAyUks1REFoSmg0TUphZnV2bkZ5TmNRSHVoUTA0X3RyMHI3TllKWVFiWlZJbzFRYndxR1lOMU5rZw?oc=5",
-      "fuente": "El Ecosistema Startup",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "Vaca Muerta y litio: minería argentina crece 8,8%&nbsp;&nbsp;El Ecosistema Startup",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Más petróleo con los mismos pozos: Vaca Muerta aumentó un 20% su producción",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRlZkaTZtUHNuTm9MQlhyWEw3clo5SzhtNkQ3b1I2Sk8wZFFhZHFpMTJoTDZxczdKQnRUbXd5MlhxQ2dsN0N1TENrTWlUclpkZVVYal9tNjRvWDVUSnZZak9tZnByWklFR2F1WGFiOTM0R0U4Y0ZSRGkwaWc4T1J0cDdUV3FBODJnSnVwM1FqSENIR1NnZnhKbW9VZ1lReko3WHVsWTBOV05oZ1hBZ3FHZGRySXp1SGc1ODF2SVFWN1MxRkU?oc=5",
-      "fuente": "Minuto Neuquén",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "Más petróleo con los mismos pozos: Vaca Muerta aumentó un 20% su producción&nbsp;&nbsp;Minuto Neuquén",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Pan American Energy inició exportaciones de gas de Vaca Muerta a Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVUhMNFBUZ2dWaUhJQzdSN2FyQXhlQ3hranpmUnFTU05OT0E3OG41Y0pDLURNNmZLNkltODIwbW1qV1pnU1FSV1VuTERpRC1QQXg4VWxsRjAwUVBxQWdCNlp2SEFtZ29GN3ZoaC1WN1hfUHVfWXdPeF9YVjNvM0c5N0tDcEJNX3FZNzRudTNGVkhxYXdqY2NoRlp2aWZxT2JqYlVJbkduQ0NUVzJZ?oc=5",
-      "fuente": "Eldiarioweb",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Pan American Energy inició exportaciones de gas de Vaca Muerta a Brasil&nbsp;&nbsp;Eldiarioweb",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Vaca Muerta y el litio impulsan la producción minera argentina, mientras caen el oro y la plata",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQlpYaHBBQ1BwSEtLc1VGaTMzNzBtenNTZ2ZUY1RmS0dMZ19BU2NkRVQtZXVJdnNxWk1DUUpZWDhVNGJNb3pIU1UyZWl6bGQyM254UE9ZeC1IczFCU1c5MDFOOFBmbkR4ei1ybFdPckhuNGtTRWxQb0N4ZGVPeEoyQnIzdnFhQ1B0WUFUejFveUFBUkFOQXIyX0J1ZjU2RXhNTHUzcDRhR2plMW1zSjJ3OHZRZms3LXZiWkROc081NVZWakhNMU5MQ3ZxdS00aXRfd1VoellKUDZkTHpVdkFROUFsZWPSAfgBQVVfeXFMUE5fdTM2eWJ4dWU0Q3pPX3ZtYjNacFRlaGJKUFMwNXlac3prMFZWeW1IX2ZqRmQ4aV9Pamxwek5famFmbDFzVkpCbl9kUFpTYzdZUzhod1BwTFhaNE1CZXo0d21UbzU1YmpqZEtrZEI3WlI1eGdOdTFxZHNOZDF4alZmRk5LLV83ZF9tdmtDNFM5T3h1OERUd3Jta3F0UUNnanV2UWZnUnQ1Z2tGNU1GZFhVZmFRME80ZExNby1yd21vOTZoQ1k4NTVSeEFPZ1hGY0ZQZzd0OTlSLUV2NVRSQzZxdWtDUzA5NDhwZWdSUW94Q2VIUG44X04?oc=5",
-      "fuente": "Bloomberg Línea",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "Vaca Muerta y el litio impulsan la producción minera argentina, mientras caen el oro y la plata&nbsp;&nbsp;Bloomberg Línea",
-      "relevancia": 3
-    },
-    {
-      "titulo": "La OCDE prevé que la economía argentina crezca apenas 0,8% en 2026 y advirtió por las elecciones y la inflación",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdDA1Zm4tN3NwdmRva05OZXFjRVhlX3ZCdXJfNVNDcVVDaHN1OEZSck9fTlQwRkxVeXhaM2RFT2VYcXo4M1lWZWU4S1JtanFjc3E1dThIOUNwbEt4X0pQZl9sby1zZGdRc21hTGZCbllUOV9vWlpUazBUR0J2MlJZYVhlQzZGdHV3WWt4TXJKUmxZOEh5SW5FWFhYaWJpQjZOaXRNdzZUX3JhWWpHc3dtRDQ1cmVEVGhSRi1qUUJiWUFwWkhFdV85UGJvVEdqMGtQMFBma0ZGS0I4ektTdlhGcVVB?oc=5",
-      "fuente": "La 97.1 Radio Tucumán",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "La OCDE prevé que la economía argentina crezca apenas 0,8% en 2026 y advirtió por las elecciones y la inflación&nbsp;&nbsp;La 97.1 Radio Tucumán",
-      "relevancia": 4
-    },
-    {
-      "titulo": "El ajuste de Milei asfixia a la producción: cuatro meses de caída industrial y un derrumbe del 4,3% en la construcción",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkVQdzUtT2JVbElHNXdZb3p4Z2NDYWlmdzlkWE5JMkR0b0ZEUmQzSjE2MC0tNnNOb1c1Mm9TNnZJUXNvcHZKV09lUTgyMTlyOGVYbTN1ZlJJTUkzaWFfMnpnLVoyZ1VOZTlPM2QzV0d2RENYajk1VjVyenBwUlk0NU1xQzlsUldVOW1LNTd0NlhCUjhGcmNiYkVseHRKdUdnQ2xRWl9nX2xGLV9uWVFMT2JpUTVJWjI1SHBvc2REWWFVTjB5TUJqV09RMjBWLW5lTGZWOHdodTRoSThUc3NJ?oc=5",
-      "fuente": "NEA HOY",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Política",
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "El ajuste de Milei asfixia a la producción: cuatro meses de caída industrial y un derrumbe del 4,3% en la construcción&nbsp;&nbsp;NEA HOY",
+      "descripcion": "Elecciones 2027 en Neuquén: Figueroa tomará licencia y Zulma Reina quedará al frente de la provincia&nbsp;&nbsp;Diario Neuquino",
       "relevancia": 4
     },
     {
@@ -268,76 +798,6 @@
       "relevancia": 4
     },
     {
-      "titulo": "Milei cumple tres años de gobierno: balance de la economía argentina",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0QTFJY292c2xlbmtEUU81LVUyNWVodmpUS3hWWjlpTjVzZ01ZaElFdVZpU0QxM3VqQTdDand0Q0lfMU4td0dhSWstdWQ0bHZ6Y1B6VlVfVDhybklSZGdRZEpDYnFGN3U3d2ktSXQ1M0c0YjA?oc=5",
-      "fuente": "eccos multimedios",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Milei cumple tres años de gobierno: balance de la economía argentina&nbsp;&nbsp;eccos multimedios",
-      "relevancia": 3
-    },
-    {
-      "titulo": "La economía, a tres velocidades: la minería crece, la industria repunta pero la construcción no levantan cabeza",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOE5XT0wyWWtnSkVWNld0d0w5NVVLTHlGOUxSOE9TbXlpTFNHUzhiZXRvTGNLUlNNZWFCRTRpSGx0cDd4dXlBeXZWME1VbWZVazZEOUdHTnllbEJ1bHVsdnZrOUZudEdPbDk5aFRpSW1xYmMtR2VZcy1FU3hiSGN2ZjNLNVltMXlQcENQY3pUQzdDbW5tSHNRV2UwZTdwRzM3UWxrbW9ZVnRZYlg3NmNRYXk1NmZWOU44clgxQmV4QVp5a2YzTnJieHdKTEdOWnJRelVCeVpEX3BfdXYweTRXMEN30gHnAUFVX3lxTE84MlpYRmFsUHN3eHBJREpBUGFPM0RaeDVxU3k5Nm9UWGhKNkdQSE11VGFDRTVqaVpiLW8ycjc0eERMQlRFY0tOcHA3WG9lRFBnZ1ZNYktuRDd1N1NPY0puRHZneE80aEx0b2NRLTc4WHRMcl90WWFvRXZxaXRlaVpyb2Nod2pwU2hDYTlWQjYzakt5bFFwQlFEbDNQUkpBR2pDV0JRaUhnZ1lZOTZ6ZV9XSVNINE01WV9uR2JqRW53WnNtZnJNWUxnTFQwUkxyMDd4S2RVaGFMaktwdVU1X2FJUllPd2ZvTQ?oc=5",
-      "fuente": "Forbes Argentina",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "La economía, a tres velocidades: la minería crece, la industria repunta pero la construcción no levantan cabeza&nbsp;&nbsp;Forbes Argentina",
-      "relevancia": 3
-    },
-    {
-      "titulo": "El viceministro Daza comparó el plan de Milei con Grecia, Polonia y Chile: \"Es difícil encontrar un país con una macroeconomía más ordenada\"",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUHhERVVjMXF0UDdwdkFIOXRCeU1LYjhlMnNmSkFmamMtazdhVHdoOFJlaG44UzFER1YzRzhjRFVXaDc4cnNaNktGb2NxSzFuS2lqdFNjeXVUMVlmcVlaY3lSVVFGYTVrTVZkQlg1ZmluZVFHczFZdERieGdyOWpNSHhGeEcxY0tvWmtXcFpZUjI5Q0JhLWswT1BoZnMwNkhFaGE1ZlpaUTZjM2RlRDNRczUweW9qRGRvazBwVzdWQ18tSGZnODN3VHdiWlZHNDNkcktEbEU1bmZ2alpHeC1Ic2pfZE1PbWdFWnVzUW5OZnVsTm1UaVlkSzJtT24tRGg2M3dMZDU4MUdiY1JnbERN0gGXAkFVX3lxTE1xVGV6Q3VDdDlvQ3liOV9GaG5CVTVodkVtMjB4bS1iNW1UTDFaT0hjbEJEREYxUThic3hvdHdtcW8xNTl3OTB3QVdBZ1BwYklxaW5lSHVENUJhTEJqR21hTkVmOU9peG82a0FXbl9qVnBkOEE4ME9VemlCMFp5OTNNek1BRFVscXJPcDNleEd3SEdNamtUTF92YkhSWmJhLUdXd2xwS01DREd3OHpzb0dRQm1GcE4tMmpkX2hjcHRFa0l1dDBGN1pBR3FqeUJscmxxY2UwS2RyYmo2c0VpSVlaNXM4LUhwUDcwa3BMTjdyNk1pc1psV0xtaVhrTElWRkctM3JJXzdOTWtVT09ZQ19TekdIT1BQcw?oc=5",
-      "fuente": "Diario Río Negro",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "El viceministro Daza comparó el plan de Milei con Grecia, Polonia y Chile: \"Es difícil encontrar un país con una macroeconomía más ordenada\"&nbsp;&nbsp;Diario Río Negro",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Transporte internacional de pasajeros: Economía extiende los controles de identificación a empresas argentinas",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnh4SC1RMnVZWE9FRVhubldFQ2Q2a0lzZ21HRXUzU3ZlTzI2RE03VVhRbG15UkdfTUJxY1JCTHZnRkhZNGU2QnV4MnFqeWw2SWRPOVJqYTNlSVZUXzJCRnBsWW5keFhyWkRMb2tKVWVLYlZVTWpaV3ZCV2pEbGFfNGowOWlWMTV2ZEwzTi1IZE9HUEFELTl5eC11UW5KY3RMb3BJVmpITHNfdUVUNk5SeXF3?oc=5",
-      "fuente": "Economis",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "Transporte internacional de pasajeros: Economía extiende los controles de identificación a empresas argentinas&nbsp;&nbsp;Economis",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Reforma del Banco Central: qué dijo Milei y cómo redefinió al organismo",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd1BaU0hMMFJtN3VSajRKRWowcmtuMktwNkVJUU90dGFPT1dUTnZrcUpEZF9XQWh5UVowaTAwS1otOHhKa0piVFhlOGtwa0w0VWxrR0J4U0FMSUJPMzUtSzE4NGlHUU5EX01PQVBHU0k2R1p2bGQ5UzN1aVNPZkFrVGowQ2JQdHZVdEZCSjBtYWgyRnU3c3fSAZsBQVVfeXFMTlFxSTJabzRYS2xpbGU4a2RJQ2hqVzBOUWtIWnZoMUJ6cTgxLUVtNC1HSDBHTUQybldzMGFKTkg5S1BJLXB5c2dLM19MdTlqOVJ3R1VxUkpVSW55ODRqeVZmYVptaWZNZW5UWWNMQlZZd250aWhQZlp6UjJjbExRZnQ2b3lyXzZwWXlHdEJJbnM2RmRka0xJQ3JjeDA?oc=5",
-      "fuente": "Corta",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Reforma del Banco Central: qué dijo Milei y cómo redefinió al organismo&nbsp;&nbsp;Corta",
-      "relevancia": 3
-    },
-    {
       "titulo": "Milei promulgó en el BCRA la nueva Carta Orgánica y descolgó una placa instalada durante el gobierno de Cristina",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQzU3Um1VdWRsUnJFUkRBYnBhUDV5emQzbXk2SFpzQU9ncWlrTk5DbXI4cXdwNWpZVmV5cEpjNFBsWmpodFdMWm1Eck1ZVldPMkVqc0tXNUpHTms5ZjByZDluTDJEZVhIVE41b0dBdVdSYVJGXzEyMG5oNldTVW5pb19oSmtVV0wzQldNeDBma2JLQzVLem90UmhBRzZqdER1SmdRWnM5bkp5UDJvUzdsLWtKUGE3TWhXZnN5S3ZYLWczODFyR2hOLUZ6dTNEZnUzQ2Fha1RBdGfSAd4BQVVfeXFMTmNGbklpbEFLR2gwSkc0MWtBRnBzR3d2VTc1Mm0tX1ZTYnBETWpRR1BQdTNsR3l5c2NqbTMzN3lUUmZmUTBlMEMza0NxREppMWEweHl4RDdOSmlCNnhGdHUxSnZrSEt6ZUw3Vm1oTHpvVHJxVUFUOEc2ckd0VHIzUHA5d3pONjVSa3NxUy1QdERYeGR6SmdhZHk0amxOS2ZQTzcwTF9PMzBlREF3U2JONnNLRWJtcDJTNlgzSmJuNFFBcC1yY3dIcktiUlp2eTJSd3RQRTBiUHFwZVFsN1Rn?oc=5",
       "fuente": "Forbes Argentina",
@@ -352,210 +812,17 @@
       "relevancia": 3
     },
     {
-      "titulo": "Milei dijo que la reforma del BCRA pone fin a “91 años de estafa” y habló de la fórmula para 2027",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQm9XcWxLeURLOFhtdm9RZE1DOEM0RkdsRXVNNklUc1dobWFEUjBDeVVyb3RrdVV3aWxnalh3WEF6cHZZWHNLZEZEVlZLeENaSlM3dURnNF9BV1Y1ckgzYU95SVpZZmRsLVdYNi1IWjJnWWRjZ3hTWFZfc0RMcFlOZGhjeEVpWm1CSDlIOFAxeXltLVNZaGpsMkVWSWdOcmRZa2VsdXJXaFZkdlZKQ2NQSG55Mmt6ajlyb19od2dvcWFtOGRGSXdKRnBBNFNGYVZpQVRrU2FNN3B3UUVtRjc1dVFlSHJzZ3dHQjU0a2RBRTBfTk1fVHFrN0pMQXExUW5sMWpHeWl5NG1zQdIBmAJBVV95cUxQVzlaM0w0dVpOdUhPMDZmLVNiMVUxeTVvVjdPSG9ENktsMGw4VC0yZ2dDSGg2S25qNGd2QTlQUklDck0tN05xR1F6MXdzeEVwSnpqdHVheDd6WFQ3Z2x5enMtRUFmZFBvdXF1UE93VTRrZzdVSHVFOW85SWhkN2ZJZXA3emNWQUlGOTFqSXZ1ZW1FYnNYRlQxMWJIWGg4Z25qYlhhcmFsdkZ6RzNJbEhIUjZXXzVnWXY3d0tOV1I4NE9NaXMtZXlpckpiSmJoZmRZSlp0dG52YXlZcHI4M3pOV0pZUHlIdTVmRVl5MEJIeFkyUnA0ZVFlTGVMOHo5QTAtTG5DcDJwM2hIbWNJdnJkWVpEVC05ekJE?oc=5",
-      "fuente": "Agencia Noticias Argentinas",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Milei dijo que la reforma del BCRA pone fin a “91 años de estafa” y habló de la fórmula para 2027&nbsp;&nbsp;Agencia Noticias Argentinas",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Reforma política: cuestionan las inconsistencias institucionales del Gobierno por el voto directo al PARLASUR",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeEtRckZUUmotLTN0ZTRRY1B3bmd4ZFUxVkpHS21UdVBqVk0xVDFCTkk3QUhaZnRQVWt6RzYwbWstSk5qYmt6YTE2ZTVfV0VEZU14M0F4akJ0Z1hELW96MHY2dGFZVEhCQ3otNkxyRDFwU2xfNXAyTi0tR0ZseDJLSTBrbGJ3ZExqUm81ZE9FeVQwRVNZa0ZRZWg4R0lMREZYWEFyVDc2dnA5M0NVWFFiMFlPSTBaOVNKSF9DSkNWVTV2eDFvZFBiekI3ejNXUVdIamcyYTZaQ2VlS3RpRDBNX0Uyc3k0a2plVHkycA?oc=5",
-      "fuente": "Diario Digital Conclusión",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Reforma política: cuestionan las inconsistencias institucionales del Gobierno por el voto directo al PARLASUR&nbsp;&nbsp;Diario Digital Conclusión",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Bettina Bulgheroni: Quién es la empresaria con vínculos con Salta del círculo rojo de Karina Milei, que vuelve a la política y se proyecta hacia 2027",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPa0RwZTN0TW1MTDlyZnRocVNQVTVwQXEzbDdIWlZGNW9DNXVMTjFEbFFEc1RGaUJJeHdWZGN2LVhJS2VwU3FiS2c4ckxidW1VSTlTQWVBeVExTFNvVHd1ZnFRMW9Cbkh1OTVuamdMV1oyY0RCaXBWTnhvQklOV2V5XzczMmxST0dPbzBPdkR6UHNQVDdDYVNGQl9KTDBiUDNOeG1uaDhJbGd6bDRKVzF3WmVtZUptRGVDU0w5VVdHSm5CdkcwazM0YmsxX2RMcjRzTVpCZW9QcUVJSzdCeHlDMVdwOThkUdIB6wFBVV95cUxNVmk3RURjY094eTh4TkoxR2pkZ2tPRFdySnd6ZWV6dUJfdHREWG1raDJsbnRMZFd3RUp3N3FDZ3dzR2UtRF9ET09lWEpnU20tUEV6bFV6M0NsR09vS2UzZ3RVbndndVNYTk5vdVJKcVo2WncwZ1R4VG5UaC14RkhUMV9PSE1kRFY2UlVNWG9aMVhCbXlNUUF5SlgtZUxUeGZVS3dDWm50SU5vMjdhUzV2d2NvWGYzRlhBb2I2dDktc2FXM0pKM2s1MWNXWklSQWdCYnRWM3RPMUg1VEJ5eW9ndFBTdl9uclNZUVpJ?oc=5",
-      "fuente": "Gente de Salta",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Política",
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "Bettina Bulgheroni: Quién es la empresaria con vínculos con Salta del círculo rojo de Karina Milei, que vuelve a la política y se proyecta hacia 2027&nbsp;&nbsp;Gente de Salta",
-      "relevancia": 3
-    },
-    {
-      "titulo": "La Economía que viene: el impacto del riesgo país y la deuda en el contexto electoral según Agustín Etchebarne",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNndsdko5YlF2cTl2WXRJQ3h1UkJDUjZWN29za2lWRHZmcTZ5b0dIWUdHbDhGeS1nM1BVYmhoUllhazMzcG1XLVBMcWQzRmdsbUx2dzB2QzhoMmdjRXdoTEtCWGhtVFlkWGxOUENNbnlaT2o5alpKdDRyT3VxU3hFLWg4U0s0NzM1VG5HdnFfUHdaR2RWUVkwRWNZTnlVSHZLVm9QTU5ZbUVfV1BJVEVmbTBxcTNWbGhteThmY3pmWUNXY28tMDZTSksyWjZXM3hUbzlPYTJfMXV4OW9rWDJtZ1hGeEdBalZSQ1VJc21rNGNiX0t1U3l3aFVXN3ZsamlvVUJjbzdhSQ?oc=5",
-      "fuente": "Agrositio",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Producción",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "La Economía que viene: el impacto del riesgo país y la deuda en el contexto electoral según Agustín Etchebarne&nbsp;&nbsp;Agrositio",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Economía 2027: la pesadilla de Milei",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03TU9TRFhDNjRGYTJSdHRPd2MzZDRoNGx6RHU3U3RpZVRmRTRROTktOUl0YWhZZFYxNzRSODN6c0JRZHY0dm1iR0hJVUJIZ28zd0lkTEhTUFNMMFVsb3VHZDdHS2VLMmd4T3NBb2JxZG1FNy1CblHSAXtBVV95cUxNN0pRNDFBM3paQmdqNjM3LWVjbHV0c1ZMSnRUUUpsYTJ5T2JVTzZ3bmFwWUVKcmlvcDZVQU95TnlNU3RHSHFsVm54b3Y3UkVFX1d4aFZGQmVzODBfT1RFd09aZUF3NnFXdHB0bDFOSm4zN285ZnkwaGFsTUE?oc=5",
-      "fuente": "Letra P",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Economía 2027: la pesadilla de Milei&nbsp;&nbsp;Letra P",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Diez indicadores de la economía real que delatan el fracaso libertario en sus tres años de gobierno",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGVkeGxiTkRTMzZhOUIzYzR3aUhoT2Mwd3c0TGM3aElDamZJSkZwM0ZfTS1GSV9KSUJ3NktVSzNKWXJrUl9kcUtRVjdLV2I1cV9McWc2Sjlwemd3OFlvUDBTaHM3TzlYb0NESl9zQm1IdnZnX0lMZkJ5QW56bnV0U3RNZnBhb2ltbmdfTVVDUDBRUFNTUnFaSGc0alRLZ0xxMlR0NGt2eXZrQkFHaGJLYjA5N1hsalE2QXg0WTN4cE9GYV9ySTJJSFQ0WUNIczFsdjRXNUZR0gHbAUFVX3lxTE9wTWJtY0pocjlRWkhLa0JBYlNyNlhUOWhwa1pXVkozMUFIUHJsYnRlYjJwVFo2WmNmRlI1WHJ5cmcybmpFWFRNVkNPb3NUa1VzTUVUV0xxWms2UHZDUXh0RTQ0NW9ULWtNZGpvSXE4cEUxb25xaVRPa0VkbWJteTI0MW5Yemp3OFN4S3V6elQwZlc0elpZeld4eXlJdGpDOFhSR0h3R3hKcnFnM2U4TzYxR1ZUSXRMOUlCbWdIUzE1N2lHLUExeFhFRWhrNFRGNE9FX2hiRWkxUVNWaw?oc=5",
-      "fuente": "Tiempo Argentino",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Diez indicadores de la economía real que delatan el fracaso libertario en sus tres años de gobierno&nbsp;&nbsp;Tiempo Argentino",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Para el viceministro José Luis Daza, “es difícil encontrar un país con una macroeconomía más ordenada” que la Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRVlIdkRucmhReEduZE9aa1ZqbG9HSE00cDJ3bGNIWnJuOXZhcFJQbkt6aGF0WlJVMEl6WWZTQ2dKVktyV3RPVDJrOFBXU3hiN3RXeDlsY1AyX1BnX3A2OWFsSHUxX29PS1F1WEt3dHh2Z1ctVE10V2lxVm1wbUg0WVhqT21WU0JtMUprMWNKN19WNHFzejJCZXdMQmVBaHkwQkRJdEFoNHJveDlmZ25vZ2NfYXZoUHdWOEd0MVl6U1RvWEdtWHl2TDBOejdhX3lzSVdweGZ4Z2ZaeE1wZ3ROcjhqa2ZrLXJnOUJNTDNRcmJwR2_SAY4CQVVfeXFMTnlxVVgxaGdJbzdVaVFVQlExbXRUY1R2bUliTlZ3SF8xeG5oWmJ4ZTFPLVB1V2Jod3RndnFsQTBJQ0xyVTlBZXVMYzZvMlhmVXJDemlNY0pTWFNQYVVTZXlWLUszal8yMHI1SGJaSGt2QTJrNzBYYk9RaWVRQy1jcnF0eGV3UW12NjJUR3BCNkJ2d0t1MThWSE5aQlFFenR3aGNXcnpaSldWZXBQRXNBWGJtd25NS2JOYms5azZza0RYTE5oSUpZYk9nQ1VNSGJ1X0V3b2FLOUdHc0FzLWY3Q0hUZVpOaTRTeXdOY25xNXFfSXVfVVlyLWp5enYtTkduLXNLNEc3MmdRU0g0Uy1R?oc=5",
-      "fuente": "Infobae",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Para el viceministro José Luis Daza, “es difícil encontrar un país con una macroeconomía más ordenada” que la Argentina&nbsp;&nbsp;Infobae",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Zack: “El problema del Gobierno es que priorizó el mercado financiero en detrimento del interno, donde estamos los que votamos”",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNM2h0MFhOUGlNNVRSNl9zQjFIODR3VDVXVjcyVElaUXdVX2F5ZTlHYmNmclBhdzF5NGpLWVhDdjBvZDlWSzhIWEJPS2hkSlRCNXBXS3Q0eEF4NWx1ejg4TndnaldSRVJSZzVVcHZrQVM1SEZCVDRrdVBpcHJQYTExYlN0SjdfRENuaThFNFhzVkMwZ0ZVX1Q3V0tOclBKaHM2U3hLbllCSkxjV1ctUDdRTkRXMHRxOHlUazZFRU1nQW5uSDhKX1lFNHJSbzNLMnJfSks0T2tJdTFYc0pTc3JLOXpvT0d4bHZsdmVvag?oc=5",
-      "fuente": "El Litoral",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Zack: “El problema del Gobierno es que priorizó el mercado financiero en detrimento del interno, donde estamos los que votamos”&nbsp;&nbsp;El Litoral",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Argentina en recesión: ¿Fracaso del plan Milei?",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbk5XOFBCRmZ6ekZ0aGhmMlZuLWprZkgxU1hMS1VWUkx5akpwUDkyTVpBNklwWVVqX0wtTEtkZ0h1NjVaaXJ2Wk9VX19VNDh4ZFJaQXk1WkF5UFhzbDkySzRPTEljaTE5R2VCbk9OU3JGSW5LTmJQQlN5eXlNRXFINkRaWGM5bG1lZ3JnR2E5cGJJZ9IBlwFBVV95cUxQUGlJSG1BcWV2Y1BWc243VlZuaTBLcGg5YV9WcXZIOU85d3hQQ0JzV183Q2VMdm9uampWSy12bTRLM2w1Xy1nemRVRlRsNHJPVHBLaW5mbmdScmFwWGVkQW85YUVtUm9rb3Z1WVFLVWtzbmVXenFmVmd5QVFUUzJVZmhvVDBlNk9ZYjBDNmExWkowR1dTSzNV?oc=5",
-      "fuente": "El Conciso",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Argentina en recesión: ¿Fracaso del plan Milei?&nbsp;&nbsp;El Conciso",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Ocho indicadores para leer la economía de Mendoza en medio de la recesión nacional",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0pMaWR4Z0ZzNFMwUkJIb2RLYThPU1VkRG5YNjZsTmNNQjlWbmtCUTNFU2RBSllkOVRJbTVKbnhiSTJJT19fRTFELXgzVk90aVdFMnhUQXMtUExKUk1iOEVWXzR6dTU2Z25YaURwUzR5VVFYWlB4ZWM2RnZmS2lMS1ltRk9xSHNnNmdpQjc4YThHMlQ2TmVSejlodXd6enZudUF2N3BBUkZJdUJhMEtGMnNMTHg?oc=5",
-      "fuente": "Diario San Rafael",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia"
-      ],
-      "imagen": "",
-      "descripcion": "Ocho indicadores para leer la economía de Mendoza en medio de la recesión nacional&nbsp;&nbsp;Diario San Rafael",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Medicamentos, perfumería y alimentos frenan la sangría de las exportaciones de coches y muestran un cambio en la industria española",
-      "url": "https://elpais.com/economia/2026-12-09/medicamentos-perfumeria-y-alimentos-frenan-la-sangria-de-las-exportaciones-de-coches-y-muestran-un-cambio-en-la-industria-espanola.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Producción",
-        "Finanzas"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/7BPVQPPIERA5NEV5WLEZJ4VJCQ.jpg?auth=471f0228403e87bba880c799e56f662de882bbc49b4b25adcd4fdb506868034d",
-      "descripcion": "Las exportaciones de bienes de España languidecen por la caída de ventas del motor, con sectores que compensan parte de la pérdida y diversifican el tejido productivo",
-      "relevancia": 2
-    },
-    {
       "titulo": "Desacelera caída de desempleo en América Latina y el Caribe",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmdCNXFqaW5ZWno4eGx2QVE1LVhRS0JZX3FCcFVJOG1KUG13U3ZtdTBpblZGQTBYbUdfX0RiZXhuWWRiZ3Q3SFBER2M2OXZ1NnoyNUdlMDdyQmJRM0N4YVFEWlhrbE1USWtOU2x0d3hBVkxObkFsaXczc3dNQkh3UU4yc04zUFVjTmdzcWd4OUFkemNDczNsMFhhcVdVaXk3aWdKbjdlb1c3RnNuaFRMWkwxMDI2Qk5HVGZhZWNhNkTSAcsBQVVfeXFMUEk4U1RiOTEzenR3N2R6NER5cE5QRTh0cHM5eXY4WGJTYTJHM0RsTHJYYmVfZDVtempNZHRCbHVnVmtRZzBudGptaUw1YjZMSzJEamhObndIQUVxTHNuSkRsdUNMVE1Kb01PcmVnWkNreC1wNHJWX0xnSmhORjhYSUoyZ1NTWTQ1clhlSXhPZ3duSElYYmo0UEtDMkM3Rm1fazlzcEg2X2VNLWNRbml4cGxTVWJiNXZndWZWYWh2WDI1VjQ2d040UUN1SU0?oc=5",
-      "fuente": "El Diario de Chihuahua",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUp3dURLcjB6VEwwYzA5QUFiTzRJOEFhZUlJVl9kS2VRU01Zd2tTYjFMTUtTOXRUaXZBbWJaVWNVeG9taWpYRDlrT0NFVzg2ejg0djYwU00yLV9DUTF0NG9YNWxzWG1ESDRHZ2NLeVZrVlh6TE1QNVllV1VHUW5ZUzBzT2UwaFMtSTY1aG9hQmQxc2VNSjVsa01UcWVYVlZ3MFJxLVFZOTRtUkNrSVA5ddIBtgFBVV95cUxNeTQ0NXdkUTVhb2g1dF9VYmJlQVZlM0lPamVMN2ZvbjU5d050ZnNpZE5BRTNOYnp2RUhmZTVoYi0yODFWWGN1TWlsa2dzcXBLODhVOGhpSTVjVE40dEdlR1lydzRDMGE5LXJyaVRGcFo3U2JsaTNXQnczM1h5ZWRLaU5xUG1LZDNidGc1NW9xdFpKbjFHTS1GWEo4NnZjWXNCYWd6ZEVnN0kwRHBhWDlxWllfM2dBZw?oc=5",
+      "fuente": "El Diario",
       "fecha_publicacion": "2026-12-09",
       "seccion": "internacional",
       "etiquetas": [
         "Empleo"
       ],
       "imagen": "",
-      "descripcion": "Desacelera caída de desempleo en América Latina y el Caribe&nbsp;&nbsp;El Diario de Chihuahua",
+      "descripcion": "Desacelera caída de desempleo en América Latina y el Caribe&nbsp;&nbsp;El Diario",
       "relevancia": 2
-    },
-    {
-      "titulo": "Tareas económicas de la legislatura",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-09/tareas-economicas-de-la-legislatura.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/UL2P4PUMQBABLAZN2T2IKFP2EI.jpg?auth=a404bc755bd9198881050d2f34568406d1fc2e55a39cc53ddf803aca9a0a7295",
-      "descripcion": "Los retos del nuevo ciclo político pasan por ganar productividad, repartir mejor el crecimiento y reactivar el ascensor social",
-      "relevancia": 1
-    },
-    {
-      "titulo": "Las exportaciones, ante la crisis del automóvil",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-09/las-exportaciones-ante-la-crisis-del-automovil.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Economia",
-        "Finanzas"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/BRCKUTKS6VLLFFN2ZCJS3N4PAY.jpg?auth=7b066ec24dd60bbc23fc1e8663088ca095c05e608f77b0a302e9ea5d0f6093ad",
-      "descripcion": "El débil comportamiento de las envíos de bienes espñaoles contrasta con el crecimiento logrado gracias a los servicios",
-      "relevancia": 1
-    },
-    {
-      "titulo": "América Latina crecerá un 1,7 % en 2027, por debajo de la economía global, según Citi",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb2d4VHN2WEx6VDBYMy1TN2xxWGlOR2VSS1Q5b2ctT0NrdFdBaGxxYzZlWUdFbWlRYUxpMGZiNnQtbVNvNG9KanppbEVCSW5YWDdNLXJRVG5zWEpvTlVxdG1MOHoxYkFkcnktRER1OHphSDRpV0RNeC0tcWlZTDFjYklqZ25udDJydkZleTlfSUlmM1Z0d0FfdG5kY2c5blNMcGdhdWRrZUZOUGg1dVRJZ05QNmtxaTJJckt6ZHYxY1hncElpNXNkV0tJODJkd9IB6AFBVV95cUxPNzhpdFFwNHNJTlI2ZTBpY3dUbnY2V19vTlNVU2U0UEZ3R0J2QnN4OUY2anZXOXgxaGhVb0liZDlUM3k2ak1xT1gzbkVmWGdtNUFPZXR5d1p5WEE2RnkyVU03NmJyQ0JtOU5NWUxMM2NiSlJTSk02TzliTktJMldPcV9jb0h3VjNKUDBwN1ZTM1loQ3J4ZVY0amVwV0pvRWkzaWVHZG1KTlF1NGEtdU9tZXlscFNjRXVrbklrSFhSX095WVZ6eFFrU01CcnFvMV9OX25TTXgxRjJ4cExlLVphQXdaWGRBR1FI?oc=5",
-      "fuente": "Infobae",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Economia"
-      ],
-      "imagen": "",
-      "descripcion": "América Latina crecerá un 1,7 % en 2027, por debajo de la economía global, según Citi&nbsp;&nbsp;Infobae",
-      "relevancia": 1
     },
     {
       "titulo": "La OIT alerta que los avances en empleo pierden impulso en América Latina y el Caribe - EFE",
@@ -568,19 +835,6 @@
       ],
       "imagen": "",
       "descripcion": "La OIT alerta que los avances en empleo pierden impulso en América Latina y el Caribe&nbsp;&nbsp;EFE - Agencia de noticias",
-      "relevancia": 1
-    },
-    {
-      "titulo": "\"La CAF trabaja en temas de desarrollo y no se esconde cuando el mercado desaparece\"",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYVRCTnJZdnlDZDhydzNMQTQtR1ZIYVVlSU5FR25UT3BXSFZwMUJaSm5URVEzS01BelZFSlk2YmtiRmRMYVNDZzJYbVJkSHRpX1VOZUxUbEZsVVRWWWtIdllNY0gwVktyby1FUXo3bE9mRXltdUk3TUtEMFBpLTZ3QTYwbU0tRUdNa3d1M29ZY08tLVY1THdHeG5ic3lKeW9OR0dYTFp6UVNyR3B5S19saWd5ZDVTbnliajgyYWFHazVudEVjNkVtX3plQ0EzTHdtSjR3MzhkQ3hwWkZCQkQ3OVRB?oc=5",
-      "fuente": "El Litoral",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Economia"
-      ],
-      "imagen": "",
-      "descripcion": "\"La CAF trabaja en temas de desarrollo y no se esconde cuando el mercado desaparece\"&nbsp;&nbsp;El Litoral",
       "relevancia": 1
     },
     {
@@ -607,250 +861,6 @@
       ],
       "imagen": "",
       "descripcion": "PBI de México crecerá por encima del promedio de Latinoamérica en 2027, según Citi&nbsp;&nbsp;Gestión",
-      "relevancia": 1
-    },
-    {
-      "titulo": "Canadá presenta nueva política exterior para reducir dependencia de EEUU",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVWdUNkFMeFB5dzlsVkhvZlNLdFltclNtNDRGV2FMdTd1SjBOZzNnRlBPSUQ3N2RwbG1pbjNwVDZSWFNnMzdZM1dxeGE0UGhoallFZ0ZuU3k1RkxpdUNGNV9zMk5QX09RaVkzOVg3YVZRcDFnWTNPckFwLUtvV0JaaUZXbjlqYXJVWjF2VXFpLURwcnpEWmpKWi02TXlqczR5MUUtOVM0dWhTYmo2WjQ4THR4RjlFZkRtYXd5bURPY09ZOGJ5SVAyWg?oc=5",
-      "fuente": "Audacy",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Canadá presenta nueva política exterior para reducir dependencia de EEUU&nbsp;&nbsp;Audacy",
-      "relevancia": 1
-    },
-    {
-      "titulo": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
-      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
-      "fuente": "New York Times",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Producción"
-      ],
-      "imagen": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Israel-vote-chbv/09int-Israel-vote-chbv-mediumSquareAt3X.jpg",
-      "descripcion": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
-      "relevancia": 0
-    },
-    {
-      "titulo": "Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal",
-      "url": "https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html",
-      "fuente": "New York Times",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-venezuela-wmqc/09int-venezuela-wmqc-mediumSquareAt3X.jpg",
-      "descripcion": "The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.",
-      "relevancia": 0
-    },
-    {
-      "titulo": "La recaudación del impuesto de sociedades se sitúa por encima del récord de los años de la burbuja",
-      "url": "https://elpais.com/economia/2026-12-09/la-recaudacion-del-impuesto-de-sociedades-se-situa-por-encima-del-record-de-los-anos-de-la-burbuja.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/7OQ3OL4GBJOLRLSRXQY3NJHHQI.jpg?auth=ac585da069e2f29a54616fd54f09489fee3f625a120d27a442eeba66bce2c52e",
-      "descripcion": "Hacienda ingresa entre enero y octubre 42.500 millones, más que en el mismo periodo de 2007, que hasta ahora marcaba el tope histórico de este tributo",
-      "relevancia": 0
-    },
-    {
-      "titulo": "Bruselas lanza su arsenal de medidas para contener la avalancha comercial china",
-      "url": "https://elpais.com/economia/2026-12-09/bruselas-lanza-su-arsenal-de-medidas-para-contener-la-avalancha-comercial-china.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/DDRC6DGKSJJDBKN6RUZYFXYELI.jpg?auth=71b00b46940a1a6dac1a011623ba50750df0a3c0042321246fdc1318fc2ccd13",
-      "descripcion": "La Comisión presenta sus propuestas para reducir la dependencia europea de productos críticos y agilizar la respuesta comunitaria ante guerras comerciales",
-      "relevancia": 0
-    },
-    {
-      "titulo": "Renfe, Iryo y Ouigo reciben permiso para circular en pruebas en el corredor Madrid-Andalucía",
-      "url": "https://elpais.com/economia/2026-12-09/renfe-iryo-y-ouigo-apuntan-a-reanudar-los-trenes-madrid-sevilla-el-17-de-diciembre-pero-adif-sigue-sin-concretar-la-fecha.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/QRYQPRJCJNFEVMARHUYZYH7AUI.jpg?auth=deb20d78ff47263a42787dd771c726ddb564756347ab524f6046b071aec9eebd",
-      "descripcion": "Transportes prevé reiniciar la circulación antes de Navidad, una vez concluidos los test de seguridad, mientras las operadoras venden billetes para viajar a partir del día 17",
-      "relevancia": 0
-    },
-    {
-      "titulo": "El riesgo silencioso de la financiación de las rentas bajas",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-09/el-riesgo-silencioso-de-la-financiacion-de-las-rentas-bajas.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/4OI3U4VDH5CPZPWCIVQK7RL66Q.png?auth=8ea74e16a1cab337788f904c3ce319cd152729ba8f9e7578da6aa441d0f4cbda",
-      "descripcion": "Los préstamos personales y al consumo, tarjetas y descubiertos avanzan con fuerza en la población con menos recursos",
-      "relevancia": 0
-    },
-    {
-      "titulo": "SpaceX acierta al abortar la misión Tesla",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-09/spacex-acierta-al-abortar-la-mision-tesla.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/7GJKED3MTVOWHNR4JDPBEAAR4M.jpg?auth=e5e299cb2438c00f0cc7cf872fb47d0f6845fd9ee8f0e6044264c24edc710882",
-      "descripcion": "La fusión exigía una prima difícil de justificar por sus escasas sinergias",
-      "relevancia": 0
-    },
-    {
-      "titulo": "David Vélez, CEO de Nubank: “Queremos ingresar a otros países de América Latina en los próximos cinco a diez años”",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc2pyRGFTTVFkR3p6N2hoMVVfdXQyQWJVdGV6Z290X1RPQUVCb0JjTHphYUZ0OE5EVHQ4Um03STlUNVNpamFvZEl2MS1nTnVYS1NBQzVfTlYxZ0p0MUNIcjhmNmdMcGJscHR2cVM3RE1BOXRvSHhPcTZlQ2g2bmpnaUtLOHY0dVNTNkxIMlo4NDVhNklndDdZaU1LM1VXbThHMy1aTnpXbGpQUDBNc19HWFFpLUVJNDZzcW02dDlhZ0xDbmJveWdCWi1wTlVqOTFLZXc3WEVFX3BCZElvNVprcUNzcjU?oc=5",
-      "fuente": "La Nación",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "David Vélez, CEO de Nubank: “Queremos ingresar a otros países de América Latina en los próximos cinco a diez años”&nbsp;&nbsp;La Nación",
-      "relevancia": 0
-    },
-    {
-      "titulo": "La OIT advierte deterioro laboral en América Latina y el Caribe",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdk5SWnQ2d1ZiRkNSQWNERGpVZUpZMWJRdGx1T3l0MG5YVkVEcmlkalZMc2JXYm1TT1hUeHMtSVFvZFc5RXVodjFrVUNhRkVONUNncFVYUGROaHo3c1RlSTQ1eFNLck96dkl5aTBsc3ltNG5BQmI0WEo3Y0hwNXFWN3pDSjhZWlhVZlJXcUgzczZsRG5FNHdkamx2TjRYM2lNMHVBS0pFekNZSENibUp0RXYxONIBuAFBVV95cUxPR1hzeVVickw3czlONmFjbUtJSEIyTWFEWWdNc3o0TG5YOUc5TzR2Vy16VW9ra3FiYnNZS1BkU2I1SXY4aWtxZjhIZzM5OUtIdVp0SkRQMWZwdzZnUFZzS3FiZTdHYVRacFJVQng1UjllbkozVUc2WHJUOUdmazYxcy1KVnBTMUZDZTZJUm9pZ2ZlNDA2bUNUNzFTWFhBVzJLM2M3d24ySjlUTVFxVmpDNWJENjAxU1Fm?oc=5",
-      "fuente": "La Estrella de Panamá",
-      "fecha_publicacion": "2026-12-09",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "La OIT advierte deterioro laboral en América Latina y el Caribe&nbsp;&nbsp;La Estrella de Panamá",
-      "relevancia": 0
-    },
-    {
-      "titulo": "Figueroa buscará la reelección: empleo, inversiones y Vaca Muerta, los ejes de su candidatura",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUy10RmN0TkpqaDJMLXRHRjJlUUlxUkhRRlphWkFtVkpJUC1wYm1LaGJvbFJqb25TWDQ0blFNTkV1NnQ2djJLN1hvX2ZjaEU2aG8yNFJxRzFJT1FYN3ZEajUwN1c2aU14ZUJtX19CMFlqT3RmVkx6MWx0aWJWMmxwZXlCSF9EeE54WlJpLXFzUzE5UzhrN3pnWTI5cGlzSFNNVGtrNERLemttTTBQZDM0b3B5RVduSW5VZFNtRGdBTHQ0cEJLQXBhdVZBWGdaN216cWJiX0FZY2NlTV9HUlp5bG9B0gHnAUFVX3lxTFBnNV9md1V2VV90QnZRVF9teEE2S0ZNdkZ1M3JtdTZZNEVNdzF1VVF6V0ZmekU1bXJuRzZsUVlSbnM3S0xTdjV3RVJJbVdvc0F6SFJfS090MGZ0Sk9ibElkQ1ZldkRKa1piYkF3aHFRbVl2c09qOEhkbHF2U0xRd0RTX2pkTk9ORTZRYWhLRmV1dVVNZldiOHFGeVVSdGc3V08tU1JzUjNDbEJtVzF1a01KUU51Yzc2UlZJemwwTzBXVEE0eGpsTzdzWHRTeFdSOXlLRWlaYXUxSlh1UzN1Ql93YzVPTGdQNA?oc=5",
-      "fuente": "Diario 7 lagos",
-      "fecha_publicacion": "2026-12-08",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Vaca Muerta",
-        "Empleo",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Figueroa buscará la reelección: empleo, inversiones y Vaca Muerta, los ejes de su candidatura&nbsp;&nbsp;Diario 7 lagos",
-      "relevancia": 5
-    },
-    {
-      "titulo": "Figueroa buscará la reelección: empleo, inversiones y Vaca Muerta, los ejes de su candidatura",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTJXeXVZRlRjV3IyOVNQbGpfcVFidzJ0T1JJcHJqZFZJRnpENlBWQzE4WFZ4eldfalZBQ3k3aEtiM2dvX2IxTHZoOVN4STd3ZkEwTmpjdWRmUnY0eUExeHBCWUx1aWEwRXNkaFk4eGNzdzUzdTR0UWlsZUZ5STZ6dlVXOWl1N2sySml2X2ZRMVRLU3Z6M2VvSWhaRHU2UFZVZHpoQTlEZW5ITUhZSjR4ZlhHX1dTeE5LbC16bHBEX2RhWFFCanfSAcsBQVVfeXFMUDdvNXdsaFV4NmYtcnNLMDZrN1pXUlNlNDJIOTFzQUZmZWJLMUZCSlBnQWdEQ09vdmFYNGNmSWJJY2YyU2pUQzFFeDhfSUloYWpveXNicnhCX2dqMEtyWXRNZGZvTGlzbXBTWDlfNGVFc2pUVHJseXgwcl9laDhIbXlXcXVmN2RyV21nT1p4TEEwcjlWb3JZRTJGdHdRblhqYUhjQ3Awb1NqSDUxSWhwTFloRktMSkpjZl8zZnM2RHJNd1Y3V0FxS2Yzb2M?oc=5",
-      "fuente": "Diario 7 lagos",
-      "fecha_publicacion": "2026-12-08",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Vaca Muerta",
-        "Empleo",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Figueroa buscará la reelección: empleo, inversiones y Vaca Muerta, los ejes de su candidatura&nbsp;&nbsp;Diario 7 lagos",
-      "relevancia": 5
-    },
-    {
-      "titulo": "Elecciones 2027. Rolando Figueroa confirmó que irá por la reelección en Neuquén a días del cierre de listas",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQy1xZ2tCVFJDS2EwOWhuQkpGYVlnVC1XbHpoMFRKRW02SEJHMW9UZ0JmeEt4TnZIWi16WVliS1VpalZxWUlkeXRtNVJmSHlKVlFRQ3FVaUpVWUJxVmVJYzBlM0lTV1NCYWVfYmpBMGJiQkp2TnRpNi1jTWdXczhSRGhLMVhNWkNVU2hkbXFKQWRpczRzS2h0bXpuZWFpSHdYVGNRVEUxdnhxam1FQXJrMEJ0N3FBUXJXblVr?oc=5",
-      "fuente": "La Voz del Interior",
-      "fecha_publicacion": "2026-12-08",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Elecciones 2027. Rolando Figueroa confirmó que irá por la reelección en Neuquén a días del cierre de listas&nbsp;&nbsp;La Voz del Interior",
-      "relevancia": 5
-    },
-    {
-      "titulo": "Empresas japonesas desembarcaron en Vaca Muerta para analizar inversiones bajo el RIGI",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNWg1eHBkUzRzZFVHWF94VHoxb25rSGpFdTdlTXZtMHMzNHVqZS1RYVE4Z1hmOWZzVlNMZFdzNWZjdUFNY2lYeXRkRWlBaGRrbzRJaGxVTERQLVNDVWNZTElWN1RvTTBLeXlPX042TThxeEFZNkUxc1pacVlrUXlxZG9paGx1eHlXNzJ6b1Z1ZGJ1VVRUZ3FvUW1aWUFCZ2kyeVBmQTlRMmpmTjRPdW1kYklQYm1KTTVQcVVWemZKNWkwVHpUWWxZWU9R0gHPAUFVX3lxTFBZdVJDWDd6WEFadE9QeDhVN0JsZmxnMnN0SEJPZ3VXanBCWTVVaTVpNGk1cVN6Uno4eEVhbnFqbzI2S1d3dEFvcE1OQmdHcThiSVFDT0dEbkxsRDg2YlBFMDdTMTNYRkpEVEZ3VHNrbmtOQVFLa1hWVWhjSEp0LS1BOThJU1E5RTZGelRxS0ZJWVZ1b3RKZHFhUHkzQ3ZZX0ZQQXhnMWRyMjlOTFo1U1JpV19HbXdwRnBhOWpfRkFjOFBKQVRFT3o4NzIxZGVpYw?oc=5",
-      "fuente": "iProfesional",
-      "fecha_publicacion": "2026-12-08",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Empresas japonesas desembarcaron en Vaca Muerta para analizar inversiones bajo el RIGI&nbsp;&nbsp;iProfesional",
-      "relevancia": 4
-    },
-    {
-      "titulo": "Interés de Japón en Vaca Muerta: empresas recorrieron yacimientos y evaluaron inversiones bajo el RIGI",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeUNhYnhCWExicHRmVFRWdXl4bTBKcngyakNvTkEtNm1ZdndIUUJpZGdyYURGNmNHNFBSSTFLZ21XaDNoVTNld1pueE9hSmZjOFgtNWVKS3lFVUJFWENJMGtkREVlRkQtcXJ5VVZuRnk1YjBaYUZlYnlUck51Q2k3NGdjSElFaFFXa2l6M0YtX3JGeTVTTExlQzc0V2dBSFdLMDdtazNidExIOEF5eW9XY0VlajR4ZVI2S1YzZ2dlOTFSa05JdnJhRzBQcnVScUNoVXFFQ1V3YjJYN1U1SzVZ0gHnAUFVX3lxTFBBR09OYlNCT1JpWHFiakpHWWZrT3A5bW9OYkpNUFhSNWJ6dGRqbWRJWEVBQUpSRmRzRkx6WkNYQzdvQzNJdGhBTmJCakZXU19EUjFzTmVsclhyT2NGOEdkR05fWWVuVWZOaGh6R09WTFRBVGVwMzlHdVZLX0VuLTh2MkdMRWJXeUdROG9KaDRuWkEzR18zN29KemNMWFFiSTY1aV9ZZzlEYWpRQmczUVFhdU9GQXpnSWpjMl9XYnEyMk9Cb3RPTUxEa1IxbXpPX1duYXdQRjg3a2poZkdmSksyU2MzSkJDZw?oc=5",
-      "fuente": "Diario Río Negro",
-      "fecha_publicacion": "2026-12-08",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Interés de Japón en Vaca Muerta: empresas recorrieron yacimientos y evaluaron inversiones bajo el RIGI&nbsp;&nbsp;Diario Río Negro",
-      "relevancia": 4
-    },
-    {
-      "titulo": "Milei recurrió a la guerra como la excusa para su economía en recesión y alertó sobre el 2027",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUXlCX1hkMkxRQ05lYjVlVVR3d0c0WTVlT05YUllxRHl6UGwzbG9IZlEydHZvNEZ5QTl6ejlKNEQ0MnJHekVVR3B4WEdBbXpXUjhoWHNkcGtBSWQtN2ttTEdkRW5CcTllYlZNYmNqTDlVV3VPMFpCXzdtQm16ejRCamxYTGdwamVFd0hRUVVNTHAtMzN3NVVobEJmUHRkWnBKRGdhTlN6V3o4S1ZfVWF0X2VRMUE5UDYtcHBHYklCZ0hNbkV4eEVDNEk0SU1tX3RWb2xZTEpBWm01UTZDU3h4cndlQmNoQUNR0gH3AUFVX3lxTFAxMFJ0M1dLN0p4SGdpWWo5VS1vX2NVM0xHcnNBTEpVY1BJdU5pdWN3ZGdETTBYU21OdFRESWpaSURRRXQ0STZPWGszT2Zxc19CVmpPVXkwcTgwdWg4Vk9tNnp3TlMya3luZEc1R1B3MlhobmkwSHJEV3JrXzM3emhqbE9FcS05UWk1SkNmX2M3NkNtbHZUTDRicmxfOUpIaWcxa29BeFRFX1FMZUNaSWtuWGJSMFUwMVdSVWc1Q21sOHZNZFFLM3NCc1Z1bVItUmtLaHpTbXhnZWJtbjZmMG1US05CZGc4WHZmOXJwc2RfNm9XWjk1d1U?oc=5",
-      "fuente": "Diagonales",
-      "fecha_publicacion": "2026-12-08",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Milei recurrió a la guerra como la excusa para su economía en recesión y alertó sobre el 2027&nbsp;&nbsp;Diagonales",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Javier Milei redobló sus críticas a la UCA y la acusó de \"manipulación política\" por su informe de pobreza en Argentina",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVlFfeVdMVlhoVjJtSVlJMUFZdHNoODBGUmNwLW9tT2t0ekRZR2luVG5DSnczR1lPUlNZSVNraDVCMllET2hYRkpQUkU0WEVOUXphOXRELXdoOFVRM0lNYlFkLVNoYVVVSE1OUlZfQ1FTdHZXc1d5a1k1WDZqdTV3UXlJbEg5ZXBtaVlHbnp2c2ktaC1aTWFDU3hBQlNDUUd4T3B2YUNTZ0R1Nm53S2FKMWhZdkVKSmRJcFpJcUtLUkE5Zk5hNWU2azd6LXh3ZERRYnZyRG52MnlabURVb0N0TXdfa1pkR3c5S01jMF9qdEFoM0hheUHSAf4BQVVfeXFMUEx4Z2pGcFM0SDJ1TFJseEZDNUpOUkFNMW1xdXhlR0VNYW1PNUZiWVRvNjBLdzhTVGRsV3FNeGxqdzZlVWNuZWJWQ3hGTGJaX3R6UDdFdnVjeXBvem5VNHh4Vk93MFl6RUM1ZllXY19kTVNLVS1HVU9lcGtiSzFBd1FEd29odWFCb3ZpVXlyeXQwNjhjZUg4LUFJOG5IdElDcmFQaHFHT2VDaWFHb3UwRDZ3bVJCRmVJcmw1T21uTzJqZWlTc25xcVVXbjVRam00NnNkV2JFbHJqNkdPUFhsejhmN0dtbDhycUw4NHJ3TGlUSnBnbGVSX29RVU5WSVE?oc=5",
-      "fuente": "Diario Río Negro",
-      "fecha_publicacion": "2026-12-08",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Política",
-        "Social"
-      ],
-      "imagen": "",
-      "descripcion": "Javier Milei redobló sus críticas a la UCA y la acusó de \"manipulación política\" por su informe de pobreza en Argentina&nbsp;&nbsp;Diario Río Negro",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Cómo proyecta Citigroup la economía de Améri...",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUU9aQWFLb2lpVkVRY2ZBNU02ZmlQdGRsZEgwRFQ1Wk9mMDZxanpQdXZZNWtVa1BBdDlmVE9qYkd4dHAwbEp3NGpvTEZiRWo5aXR0SFBoODhmaTVhSFE4ZmhjLU1vTWtDTGRMXzQwTTd4cHZmSmhpcHJUYTZDeHBuNDFBazRUYUE1OTFYUEM4S1YtZkItaFBPdzdDXzBaWVh0MUZHWW5zX3FIdXpZaldVQUxzaXdkTzc0X3ByUDJyZVJhMHdPQjNUblBoRXVYOFpacVdybzVwb1RkUEJpa3YwcmNrOExlVHEzSENMdkFpTQ?oc=5",
-      "fuente": "BNamericas",
-      "fecha_publicacion": "2026-12-08",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Economia"
-      ],
-      "imagen": "",
-      "descripcion": "Cómo proyecta Citigroup la economía de Améri...&nbsp;&nbsp;BNamericas",
       "relevancia": 1
     }
   ]
