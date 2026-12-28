@@ -1,6 +1,755 @@
 {
-  "fecha_actualizacion": "2026-12-27T15:37:32",
+  "fecha_actualizacion": "2026-12-28T19:24:32",
   "noticias": [
+    {
+      "titulo": "El parque industrial de Neuquén proyecta 25.000 empleos: qué sectores buscan instalarse",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMko3ejNVc041ZHY3bEQtcDhKWHpnUVRhWWxHbmN6WEpJenFrNFYwN3QtcG5YeGxGV0RuQ3R6V2RESkFwTV92VGh4UlZPa2hNVXk4UVFRcmJtakIwcW5uYzdNbG1PRWxGSnBpMF9HYzRibUdsZzNoWWszbVF6Mmh0UjJPMlNVV3NnR2Yza25oX1ZUUHp6UVd4SzhpS2R1bUhEUVl4REFsNU8yeUIzcl9kTnQ0RHBVTjlTVDJieThUR2FWYjV6aTM5ZF9ET0xmdkZRMlA1dmZfZHZQeTFoTGMtOHJB?oc=5",
+      "fuente": "ADNSUR",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "El parque industrial de Neuquén proyecta 25.000 empleos: qué sectores buscan instalarse&nbsp;&nbsp;ADNSUR",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Gas: el Gobierno fijó los precios de referencia para 2027",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1BHTGdEQVlCWVgyRFVNSlBONjFuclJBV2d4eXhFZmNzbDZNOGVJSlBHT3FqYUNtekI2dXJCYTBRcWdNRnRwUUw1S2k2WkNvNC1VZUFuM3pYUXhiN3F5Wm5uckdjVU5oYVBULWtyLTJVeDJqcmhhZU1SVEVXOVB1dFdRSXBRVkFPUV92UmxwVlNWOGZzakZQSWxMbmFOa09S?oc=5",
+      "fuente": "Neuquén News",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Producción"
+      ],
+      "imagen": "",
+      "descripcion": "Gas: el Gobierno fijó los precios de referencia para 2027&nbsp;&nbsp;Neuquén News",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Neuquén: Todero dice que Figueroa es el candidato de Milei y pelea por la patria potestad de Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNVV2UmFHaHQxWGpadEJ3Ump0a3hyTWptUTNVSjUxUWJkMjBjS3VHbHlJNWdZaHlGbl9vRXMxOXJMRmxsNlRzNmhhWjV1Z0dDa0JYWXdPOGlmRjNmRG5ydkRGYUNxbEtHajBfUG52OEVSQ0NfdFZIc2o2VVpWeHQtNkdhdmtRN01JamlKeklCS0s4R05CUHMwQ3VLeWl0UmNxZ2lMU0wtNTFZenBSZFV0Z0dSUUxNTHBZdTBfXzdxekoyQWVNTF9oOW1UTXlPSnAtMVlj0gHYAUFVX3lxTFBIQ3lFZk14R3YxVUJXd1hRQ3hBMUZjMzduQzcwWG5meGpiY0dPQUJsVUd5WHViU0tqcy1RY2VRYXhRSmM0bmNxYllmNDI4V2RCN0dpM1Z0bzd0THAtN2cxa21DdlZnYWdiNUdNRU9BM0lSbUxDNF9YdFNNMmdiX1g1U0NWQnlySGFSN1I0U2IzQUJUVG91X2VBazFtcXBlMk1RY1pKdmk5NVVIVk5fV2hJVGp4MGJXeGxuZGplcUZUNTlGSmtiVDVpM3BLeEdYOThNQnlrQlpPUA?oc=5",
+      "fuente": "Letra P",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Política",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Neuquén: Todero dice que Figueroa es el candidato de Milei y pelea por la patria potestad de Vaca Muerta&nbsp;&nbsp;Letra P",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Vaca Muerta impulsa el interés de las pymes: por qué Neuquén se convirtió en un mercado estratégico",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakVQaFpBN3JiaUE3ZE1aOGp0SGpzTkFSZnRSa0lSaVdXMUM1cVozNVg2WGU0YURfdDlIdkJPVVBXZ3RwcHljdXR5bFhvRWVpVnQ1QmlfeHRiVGhWUGxGdnpNcTFXU1FrakpVSW1vQkU1Q2ZaYUtUSUZ6VGlVQVhUSGU2V2ZTM2J4RjlSQVhhNmMzcU83SFRjejVvQmFQaGFSd05nUUR6NVd6STk3VExoZDVrMW9INkVjem9OTEFn0gG-AUFVX3lxTFBqRVBoWkE3cmJpQTdkTVo4anRIanNOQVJmdFJrSVJpV1cxQzVxWjM1WDZYZTRhRF90OUh2Qk9VUFdndHBweWN1dHlsWG9FZWlWdDVCaV94dGJUaFZQbEZ2ek1xMVdTUWtqSlVJbW9CRTVDZlphS1RJRnpUaVVBWFRIZTZXZlMzYnhGOVJBWGE2YzNxTzdIVGN6NW9CYVBoYVJ3TmdRRHo1V3pJOTdUTGhkNWsxb0g2RWN6b05MQWc?oc=5",
+      "fuente": "MejorInformado.com",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Economia",
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Vaca Muerta impulsa el interés de las pymes: por qué Neuquén se convirtió en un mercado estratégico&nbsp;&nbsp;MejorInformado.com",
+      "relevancia": 4
+    },
+    {
+      "titulo": "El Gobierno de Milei aprobó el ingreso al RIGI de un oleoducto para potenciar las exportaciones de Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQekdfUUhaZndublo1UHBUVUJFekRnOFV1XzVyandLVlJiYi16LTdERURGUkZlT3VxeE5Sd2dycFpEM0IzRWpvU3duLVVsWXZjQWpsVXhiS1RCcXRNWUtzWkczS0RibW9OaWkydEZsa0VzOHZKbDhROEMybTZYUm8wSHFHdWlTZXdjRzF3R05GcUNIQ2dadTh5QU5UNmVqSFI2WV9GU3NCN2hDcmxBcWY0ejFVX1JMUFl6QmlZMm5xcjFxaDBZZHFJdTFzMVZIRkZtRkhSUUxyX2Y1OUxOZVJkMXFwN2dla25UeER3?oc=5",
+      "fuente": "Corrientes Hoy",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Política",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "El Gobierno de Milei aprobó el ingreso al RIGI de un oleoducto para potenciar las exportaciones de Vaca Muerta&nbsp;&nbsp;Corrientes Hoy",
+      "relevancia": 4
+    },
+    {
+      "titulo": "El Gobierno de Milei aprobó el ingreso al RIGI de un oleoducto para potenciar las exportaciones de Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQazl4UlF1c3VwakowQXhHaTY5SjlGWnA0UGZjMHNYUzRnbDJHMF9XQ2dqQl9uMm9JRGxnNkxHR3VOMndBZ28wNjVub0JkQThiZDhPS1QzTG1JUW1HRmdSWnRCdk9JY3Jkd29HdDdsUE9VTzRMS1pYWVlHWFZDOTZNNmxna0FHeVpJOTYxaHROTWQwdEZ6M3JJdmFGeExGcUg0LTBUY3VkTEVlTEFGQndjVmhIQlNhbFlTSmFiVHh3VHJXODJEemdzSQ?oc=5",
+      "fuente": "qpasó",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Política",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "El Gobierno de Milei aprobó el ingreso al RIGI de un oleoducto para potenciar las exportaciones de Vaca Muerta&nbsp;&nbsp;qpasó",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Parque Industrial Capital: los rubros que podrían generar 25.000 empleos",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ295MUd4a1pRZE4tQWZtUTJXZHNxNGZ3OUJlTDFtVGNBbWdUNXBMcl9KQWh3bi0xNkRhOHQtcnpwTFlCRVRZYW93S0FOQWE4YWM5N0ZHTDlxRjBMTkxqTEZBeVh5eTNwYmozZ2V3QzBRZ3ZNSW5ocWZhWVczZ3dXNmc4TDhqZmNfdmN5MHJjYmh4OUJwRDZlVGVTN0dZVF93Um5ZZ2RadEt4emo0VjFHcFE1aVY4UXhSR3F5SEd3?oc=5",
+      "fuente": "Minuto Neuquén",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "Parque Industrial Capital: los rubros que podrían generar 25.000 empleos&nbsp;&nbsp;Minuto Neuquén",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Gran Avenida, asfalto y Parque Industrial: qué obras hizo Neuquén capital en 2026 y cuáles siguen en 2027",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcVUxRHVrNThGUHRkZ2pWTE9aNnY5aWFqeFhvLTZLWWVNcE5oSWwyay1ITWpMZWtXZTd6RGFvV0FtMGpwaXpPMDg2Z3JVanI3RktNdEF2eUNwc0FZZDh4OWQ2M010U2sydmxneEhCa09HdXdFWGlON0pvUUNTQ0pYNklwcjdyZncxUXRDbHBIWjJpMHZENTBPZmRxN3FqT3JEelhCMUdSUXBNSGstSEI2Y05ZVWZUSWNIMXFNLWlsWGpZYzR1Szl0LWZUV1ZvZHpzT3VwZHZmYkdrZjB6R0FnRlZCcGd4czjSAe8BQVVfeXFMTjhjMC1FXzdzdXBFMzdaeWZiZmlveUp2c0ZHY0hQU1ZDazFkTzlscTZqVUo0NjlVLUdIZXB6TXEtQ2pUc3Z5VjJURzIyRXNpNzh2N215MWRIV1BfQmQ3QUotNlAtenhHU3BTaEM1NDhja21pczdMc0JCc2U2QzVoejNjTURjeG9XNTV6bFFNajd4MUVVZDFUdkg2TGNoVDYtdHl5RjFnYWRnSlFIa2I4OXZjdXhFS3UzVE8taG93Z1l1Q0g0UUdTdVljSlpYT2JLSk5uTVp4RThDR1Y5VXY3Vkx5ak1nN05XMEhZa0pVcnM?oc=5",
+      "fuente": "Diario Río Negro",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción"
+      ],
+      "imagen": "",
+      "descripcion": "Gran Avenida, asfalto y Parque Industrial: qué obras hizo Neuquén capital en 2026 y cuáles siguen en 2027&nbsp;&nbsp;Diario Río Negro",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Vaca Muerta: alertan sobre la urgente tarea que deben encarar las empresas para seguir exportando",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTmh1d0ZMNDBpbFZvMWd2VEY0cGRGdnhkNE5ibEJWa0tYcEg1ZDdsMHpVTWc3NGRONjJubWxUZTNuT3dpWG9IRjU0UXluSUdGd0hOUmFpSVRTeklUNDRzM2h1c2Q1aUFzMTlyYUtDTm1Bc3BWYkR3Zm1NNHJ2LVF2RzQzdjZRNW5ibUVhb0R5ZU5BYy01MHNKdm5JSFVPZ2JTem1NWDJpNXZEVVJVRDQ1bm0xTm5hQXc1LXdGaVoweFd6SkxaX0J4UC1iNVhyRzZueHU4SzJVTU5VdC1iM0c1QzhqM1Nldw?oc=5",
+      "fuente": "MDZ Online",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Vaca Muerta: alertan sobre la urgente tarea que deben encarar las empresas para seguir exportando&nbsp;&nbsp;MDZ Online",
+      "relevancia": 3
+    },
+    {
+      "titulo": "es tresarroyense, ingeniero industrial y actualmente trabaja para Tecpetrol en Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdmVoYnEteHBNXzdFcHlzME94dUk4MEhQU20yR04zNGJMOTFrNzdPY0E5WlRaM2ZtdFdTWkgteDRyWlFzRm42VWhWcmQyd0J6amNOeXYwd1NBNXlLdUdlTmp3V2tfcEtUVEIyUG1vRl9BUG1oVGJhWktzaWZiMENfYnJYWG0tMV81TVFDUVpDUkZFc2hBaEVKR01tWWxyWnltUEd1R3pnbUFkeFQ1OC1TQXA3eF8xWlNkODU5QXZRWklONDF5OGl4SmVvdEpTbDRsQnRCV01yUjdSWUl4b19ZUHExbXVtZw?oc=5",
+      "fuente": "Vía País",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "es tresarroyense, ingeniero industrial y actualmente trabaja para Tecpetrol en Vaca Muerta&nbsp;&nbsp;Vía País",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Vaca Muerta empuja la calificación de Neuquén: qué nota recibió y cuánto pesa hoy su deuda",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTnp2OXNtbElzSGdGbk00ckR5Z1dkQVo1UmcyMG4ydkJERHhPNnJULVJwWnBTekNvbE0xQl94M3E2VnlxckpEbkxiUDkydklNTzNlbGZtV2VqdUdRU1lBSmZiQVZ6OWlZd29oSnZ6NVUtUGxNLWRwZTBSaklnakRGeWx4eGRxVzZ5a2VJbTNRVGs3LU9NTVpSMkY4amxHVGdsampyay1NenJUWnNqMUZSZHFiclEyYnI5M2tDcjQyQTMtR3dEUnhoWUM2dmozdzlxXzNOUEtRbmNwQjJ4M3fSAfIBQVVfeXFMUEU1cHc0dkVUN1F2ZWdYNkpFVUwyODlRRnU1NVlmVi1tZGhrblNaS19YYURQVFNUc05pcGZIWnJpSzM5RjFOUlNRby1tbGFxRmFyMFBhYzdlczNaT2RpMHJJV2lFa2R4T1RmZXVocDRtZ000TDZUM2poWW1WRGk1M0NLNmEybGxRa1ZhN1lCTG10R2U1RVRzOVR6WEFQZlhtSTN1cjc1b05vZ2FRM2NQT2pHMnZHc3JIck5NTi1EeUY0U195V0dEZU9zSDlaYlZnMDR1Uk4wRlQtRmwtYXVSdVFRYjV0aFJMSS1SazlrRVhCZVE?oc=5",
+      "fuente": "Bloomberg Línea",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Economia",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Vaca Muerta empuja la calificación de Neuquén: qué nota recibió y cuánto pesa hoy su deuda&nbsp;&nbsp;Bloomberg Línea",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El Gobierno aprobó un nuevo RIGI para construir un oleoducto que aumentará las exportaciones de Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRnNldU5NQXRrUXA1b0lBd1RoM0FoWF9RdTRsYVZrNTdPYm1iak5MaTFKVWNKRVgzWllnQnNVcEphZDRMcENSaGdkeWgwVHAzTXd5ZTVWcWo4VTNxZ3ZydDI2Z2xxaEcyb3N5aF9UVnc3Z3hhMFNqVGR6ZEZNekM4Z2l4UTlmR1kycW51cmE0azIxTkIwaXVRMUpvdW83c28wLWdySkc0Ull5ZFE0NU9lZV92YzZ6Z0VXY2tqXzluZXdxdDROYVlLdFpTY3RIU19CNVdoY0F5c012ZlE5TU5r0gHzAUFVX3lxTE9hbjVKa2VDbkVaazh4enQ0MG9mT28tYU5nWHhuVm1hNmppTlE2NEJZZ2p6TEIweVh5RFBXY2UtVlhBWjN1dWNTd1hteW92VHBicGNDTC1ONklSUkhTMDlSdzV2cXliem5KTHRYQjRNN3ItRlBxeUJIQmJiOU9YaE53dHFUMVFDSFV1eEwydUlMMkE0cjBIMzBHaHlrbi0yQ3pCNnp4SmY5OTJLOE1aVmx4ZGpmcE5MN21vN0Uzelk5MHlaWUczVWlMQm5UamNEQi1fdTg1U0oyVjlBN3hRSUpsdkdNczIzendtYllOT1ZYV1RaWQ?oc=5",
+      "fuente": "TN",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Política",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "El Gobierno aprobó un nuevo RIGI para construir un oleoducto que aumentará las exportaciones de Vaca Muerta&nbsp;&nbsp;TN",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Vaca Muerta multiplicó los ingresos por exportaciones de Neuquén: en octubre crecieron casi un 110% interanual",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZU5Rd3JXY1pPZHlTYlp0WXJrVTVwSk50Slc0NHRVX2ZnSEF2clA4Q2xEb0hMem9XRG91YW1vXzROeFlUR19QRVprRU5fR2hLTEpTVDgwTDRJdUgzcmxaYmV0enpjVUFvR2JfN2Q4ODU0NFhoQ0NWX0JfdkR3Z05TeEpsMmdHdnBadzBScmZxalpYb05fM0l0MHF5N0NsY1hKdDhteERCU2FmVjNhd1Q2aEZuWk0wTjhuSnpSQ0IzX1I0d3owZ25JZEF3dEhoMFRxUjZWM1Rn?oc=5",
+      "fuente": "Diario Neuquino",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Vaca Muerta multiplicó los ingresos por exportaciones de Neuquén: en octubre crecieron casi un 110% interanual&nbsp;&nbsp;Diario Neuquino",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El Gobierno aprobó un nuevo RIGI para ampliar el transporte de petróleo de Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3dyQTRhMDFaOFVyTDlPY29oNHhhNUZQZ3MtTFpMckhiay1QYVFRTkJUU0g0MlN2azN0MXdjYXI4STI0eFdqdU1YSS1IbzM3UzdHczhWVThPcE9sTjR2RWlkSUlnYkxscHE1bEJlZi1xVGpIVmE4aXd6Yl8tRXV1MVNpb0NjX29qWVhnWS1CU1FaOUpmMEVJaUNaMi1Va0NiSnBycEVFNXgwWkFwVXJ0WEdIa1htWVJERlBHanB4MFZQVGvSAcgBQVVfeXFMTWtDZXFZU1NuYTV6SWVaa0p0YlVZQkxZRmtlVlZmNjVPY3RzMTR3cWZXTFBlU2g3QWh4WHNRQWFFYlRCOXE2ZUJlbmFzS29PV2Jubm5adEJPdmpWdDRNQlNtMWw4ejRhWHo2a2JvS3d5cmtvWXNwZ0dQMTQ2ZzljeDhmNzdkcVcyTEJxLVdSZWU0QUhPVV9HajVyREk1UmJwb0Zoa3ZZaFFrY05QT2VrT3I0NkpfSFFxRlAxNTFmRmRkaHdjX2l0Rkw?oc=5",
+      "fuente": "Clarin.com",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Política",
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "El Gobierno aprobó un nuevo RIGI para ampliar el transporte de petróleo de Vaca Muerta&nbsp;&nbsp;Clarin.com",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Más allá de Vaca Muerta: Neuquén proyecta ampliar su frontera agropecuaria con 54.000 hectáreas potenciales bajo riego",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOemtYWUpnZ0kzbU5EVjZuWi1lODVjaV80aVNIaDJ3eHFCQ215Y2hVVHdHUmhWY29TWUpoZW80Tm5rQ0sxRVNfNUVTbmtnaXlGUFE2OWZVdjRqbzYzai1naUk1M3VWRU5GMlhZWVVVMi1MQWpGSHk5T3NLaHh3OGxWamZ6ZXVYWEJ2VUlpNG44bkZrMEY5ZERleG1WUElORF9WMDFvU0RtMk9pT05WaGhjc3RxSVBqOWlRc05BSi1IcXQzZ05BNFdaRWRTd0toTHZndFNLckVYYThSRTN4Z2pTYjNR?oc=5",
+      "fuente": "Diario Neuquino",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta"
+      ],
+      "imagen": "",
+      "descripcion": "Más allá de Vaca Muerta: Neuquén proyecta ampliar su frontera agropecuaria con 54.000 hectáreas potenciales bajo riego&nbsp;&nbsp;Diario Neuquino",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Aprueba un RIGI para una inversión que permite transportar más petróleo y ampliar exportaciones",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQejhQeF96N2huTVBVdmNlWTRRZ3BORWgzbmFRNEdEQ1FKSUJqdFRlMGwwZ0E2OVR3cEpDNkMxM1RPdTd2RkZyOXZhVEdsYm9mLVFBZEw2WUIxem1mTWdzelVKdzhocWtMZkZkZUFwNnhVb0pSLUpzQ2hCX3lyWHZGQ0Yxb01vcVAxYWpCZU42bzRiSjMyUUtILU5mUWxXWjlZNXVIeVFSUDZCZkktaGZlQ1prTTB5bHlwd2JULW5DVTZraUhiYVplUklR0gHkAUFVX3lxTE9RTmxKNWpqQ21FTVItYnh5V2RKdXFrNmY4bi1qX1hpQ1FtMzZ2QVlyd25CWkk5ZjBvUzhQbVBCZzdCMDVZVkxkRDRQWEI5aUpMekVuc01JT2Z1U3lGOXQ3NUs3NVpaQjBmT1c5RkljaU5MZ2Rfek9tQ3dPdzNrYXJQbWpHLUNjcG1RWUZMdTRVbUoxWVBzUFBnekxBT0I3Y1dJOThUb0RlUnRlNFNGYU92Vm9nTmpZMWJ5aGhxNWs0NWsyTzZJbzB1cHp5a0gyRWs0aUdITW5Canl2M0tzbHVTTVRlcA?oc=5",
+      "fuente": "El Cronista",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Aprueba un RIGI para una inversión que permite transportar más petróleo y ampliar exportaciones&nbsp;&nbsp;El Cronista",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El RIGI suma una inversión de US$382 millones para ampliar la salida del petróleo de Vaca Muerta",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY3dVQTEybzd6TVlidmhBbWNOck0ybU5MVUlORW9HcTNTUkZGcXZ4UlBNTHJNbjRpeFlGMmhrbzJrU0Q5dnZOVGYxYWxJeFpYNEZpYlI3YTY4UkRCdzBzUWpVX0RmWDBIT3lrNG5qLWhiREtudDVuRU9ScHMzSkFnTzRKOFF4TlB6aTRqZ29YMlRRU1FSQkJMYTM4am5mbktWNndJaGpfdmR5YVdScFIybjF0a3FpVTJYS0dz?oc=5",
+      "fuente": "Salta Mining",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Producción",
+        "Vaca Muerta",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "El RIGI suma una inversión de US$382 millones para ampliar la salida del petróleo de Vaca Muerta&nbsp;&nbsp;Salta Mining",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Río Negro acompañó a empresas provinciales en la apertura de nuevos mercados internacionales durante 2026",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOVZaR2hXemI4Mnpvc0x5RGdydDZnQmZxNERfWGk3TEszclFKV1c1ZW8tQ1VoREdNWDQ3Nld4Q1huN1dkRTRCNEN3WTRodGJObDlrZ29NbWpzeHV0Tk1rYk1QZjRaRUFyZ2lfTERfX3F0TnVBRUVjNV9iVU5id18yWXY3NEt2WGdvTEFvMGNmd0JUMzRFVXpBMl9QU3dCUF9LcXh6OGI4Yi1hTXJNYUZGNVZGZDh1QTNEMk1nY3BucGdZMmViR295aGFB?oc=5",
+      "fuente": "Neuquen Post",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "provincial",
+      "etiquetas": [
+        "Economia",
+        "Producción"
+      ],
+      "imagen": "",
+      "descripcion": "Río Negro acompañó a empresas provinciales en la apertura de nuevos mercados internacionales durante 2026&nbsp;&nbsp;Neuquen Post",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Qué va a pasar con la economía argentina en 2027: inflación, dólar y crecimiento",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc21RcnlTODZBRS1MV29BYmp2YXZxVFR6MHdBLVNkUFkyQjVBMHFPSS1fTkpzX2NZSFozUUt3ejJOUU5yb1JNUkx0TFJtRTFuaEJUVXZLdkd4empMa2FJN1RSTDN4Uko0RWlrRkVZUXVrcVV1d09FcnVkRHBKYnhCVnUwLVkzOVlKQ2JoZDI4TVI4U3R4cmRldUhpSWhRd1BReldaMWdNeUhVOFY4TDFxSDFDU0doQ0l0VjVJMURFU0t5dkkwTGpyb3EzTlBhN0JqeGdlOVh1djQ1dC1wU0ZZU3RR?oc=5",
+      "fuente": "El Litoral",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Qué va a pasar con la economía argentina en 2027: inflación, dólar y crecimiento&nbsp;&nbsp;El Litoral",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Economía argentina hacia 2027: proyecciones oficiales y privadas sobre inflación, dólar y crecimiento",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLW1nZDJ3WVN0Mkw5QjlzTzVLazBJb0tDczQ4MkNZTnBIM3B2c3p3WmFLa1VpU0xwVXRJX2I1ODZfWEtGVWlEYWxJSTU3SDhpTXU2QXBnOTh5UzJ4WGd0Tk9ma09mME1KdS1FU2F5M1RXclk1WmgxZXRvZUUzcm1sMmdFSDNGamtuckpKN25ZZFZnOEt5SDU4Y3c2RHlBVWlXSGpVQjJuWENEVGZzTkpVZXVHWEowemNxbEFjYjdlWFItWEZfQ25yd1dWdmpkdWJpellvb3ZTc281NG9QalE?oc=5",
+      "fuente": "Mirador Provincial",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Economía argentina hacia 2027: proyecciones oficiales y privadas sobre inflación, dólar y crecimiento&nbsp;&nbsp;Mirador Provincial",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Economía argentina en 2026: recesión, inflación y empleo en baja",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeTY4Y1d2Ym9BbmIxa3NqMmphWi00bEFwaXNwb0hQX2VNQ1VCY2wtWXVTdnpGX2FtQzNVNFJkbXNCNXpCVDc1b0MzZERzYnBRNm9rMktuejBKZWhIRXBTdkN2aWRlOXU5RjkwWVE4RjVrWGNfdVI3akVGWGp2eWJIampkclFEX3l2X2tqSll0NjhVT1ZmNGdpNkhXUTNGNHpHRFZNNFotaFBOQ0NP?oc=5",
+      "fuente": "Impacto Castex",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Empleo"
+      ],
+      "imagen": "",
+      "descripcion": "Economía argentina en 2026: recesión, inflación y empleo en baja&nbsp;&nbsp;Impacto Castex",
+      "relevancia": 4
+    },
+    {
+      "titulo": "Economía 2026: récord exportador, pero la industria y la inversión siguen en caída",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTU9BNFhDZjNWd1plV0NRSWhnQVRhX1J1WDhtQjNyaFBlamRhZ0I1U1daWk81U0U2d0htWUxhcjBrVXg5TmhYQm5HcXJMNVZoTDFDTHQ5WENDUEV4U0pJblhNRDZscU5xTkY2S0JjMVplYnFQZ1l3WFhZbjNkVGdTUlBxdXNXejc2QzNyRkluSWtidlpjZGxIeVgzN0psNWlrUGfSAbYBQVVfeXFMUHozX2NGczVMOV9EU3BPSjg0T0JFUDcwRl90Wm4xZmF5X3ZGallsOVhELXo3THN4SHJqRThlQ0hKZ0NISUd1ckc0amloakZJcS1xUkVESmxpUzVoZDRJbEJNbVpMREliOTNmYnI4N1g1aWZlTzVYeUJkZ0IwdTV6VF9oVVNZRHdWajRYcS1lMEtGWWtGbjVTTERQOGpGUjBySnhSYUk3alhRQ2NaVFpOeTVOS0x4b2c?oc=5",
+      "fuente": "Memo.com.ar",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Producción",
+        "Finanzas"
+      ],
+      "imagen": "",
+      "descripcion": "Economía 2026: récord exportador, pero la industria y la inversión siguen en caída&nbsp;&nbsp;Memo.com.ar",
+      "relevancia": 3
+    },
+    {
+      "titulo": "El Gobierno fijó para 2027 un precio del gas casi igual al de 2026",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdEVqOHoxbWo3M2VPV1RLOGlhV2xNcUxkZ2FYeG4wcFRQOFVJWW5hUVpsTUhWLUFkZFRvRl9jS1FwY3doNzA5aUZjV00xU28zN25jMjFUZk1CVldDTnh2aUc0NVZsVFNjb0lqNl9KdlZhTWFEaWlTNVlxMmlUY0kyS2hLZW5LNkctR1o3djZxRUZIb19rSV90UHlSMEp3OHVzZkRwRURvR1JQc0NfemxMQmpRSko?oc=5",
+      "fuente": "El Argentino Diario",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Producción"
+      ],
+      "imagen": "",
+      "descripcion": "El Gobierno fijó para 2027 un precio del gas casi igual al de 2026&nbsp;&nbsp;El Argentino Diario",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Ataque de Estados Unidos a Cuba: impacto en la política exterior, los mercados y la energía en Argentina",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdDJpZTFBdlBxUWw1ZW4xand6aXFETWxydHMxbWJVZkZZQWxuTTYtQ09iY2VmaXFFTkFvREkxeDRGZ0ZybXlBRkhRLUFsaUEtaGpvaGp2bTV6N2JIemM1Z01GVnVVcDhQRmVMTlBtc2VETXFtY0c0ejJhQXVuWDNZUlNaWXBBN3dZeWZySFRKVzNzZGxyQ2JJa3Y5ZXV1bUZFakhsWUdWU3VycmwyNndSS1c3b3lHUFlaRXEtVTJEd0pjeDlzbjNZMmFRc1RRZU1BOTdHbFd2RXNnd2NRa0lPNWhR?oc=5",
+      "fuente": "Mirador Provincial",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Ambiente"
+      ],
+      "imagen": "",
+      "descripcion": "Ataque de Estados Unidos a Cuba: impacto en la política exterior, los mercados y la energía en Argentina&nbsp;&nbsp;Mirador Provincial",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Una nueva encuesta encendió las alarmas del oficialismo de cara a las elecciones de 2027",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWjh2TXBSaHYxQlZLQUFVM3NTMzk2dmZNNGhKUEhiOXdGMDVIbEY0WktNTWh5czBtS2F1SGd2bU5ZcDVZeDBfNF9YWmcyWFF0V0NidXJuamdUMF9jOVZYay1mVEtrajQ1QzVXQnRzQTBjV2tGZmFteTlETjUwSExtenNlWGpsX3B2ZFJONU9UOEJmclZ3cFRvc1RLZzRHWGsxbzVfeEJLSl93cGM5Mm5LVnowRGxZb01PWmNsUmc0VTF4Um40R0xsSVNsNUFPemNkQUFQYU5uUjNnLU9VeWN6MUJkVXRSbDBNTGfSAfgBQVVfeXFMT2N4TjUtRUR4b3hUbk8tcW83My01WU5PSXRxZlV3ejlVck5aRGZ4MUJwbHRsLUtxbFpuc09KLTBWSjdaRFRIRi0yOEZMaS1aaExiVml1UFQtcnozdzV3WGViNFlQV2NsUGRXbDdMT3lvajZ6Qk9Ock45QjRmQUdWajdfN1ExeFJJYWhhQm5kM1VqNERKME4tUldKREZlSUYwYU9qSDA4OGFkUUxzM3ZQQUcwZG9DS09HWXhKMTJnWGhvcW1zYkNCX0d1SDREQi1zVFBqTmFncXdjZkxnejA2SG1kRm02bVVHSldkTjk0dERjc3VJa242emg?oc=5",
+      "fuente": "Agencia Noticias Argentinas",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Una nueva encuesta encendió las alarmas del oficialismo de cara a las elecciones de 2027&nbsp;&nbsp;Agencia Noticias Argentinas",
+      "relevancia": 3
+    },
+    {
+      "titulo": "Kicillof repasó más de dos décadas de economía argentina y calificó de anacrónico el plan de Milei",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOXJMRk1obF9qYVVtRDJjX1ZUSWlyMTNBcDEzX205VW42anVSR1ZoVE4tV1U3Tkh1elo0enpocXpjeDhuOW9KOXVoZ1dOSm5MMjJzQmtkQ1kxWm03MmRYQ21pTHRVNjVrd21OWUp2dnJXVzhwVmN5enhYbk9sZGtISzRpRzk3V185MjVrU3puOFB2UmxuLVlMeWpEQU9VOHRWSDRnNHEzWjdjTTk0amJsWlNvSktsT3BXYnFDU2lic3BTZ0tIZU5PTjdkMjQ3NUtORjR6VUFJS0FCN0U?oc=5",
+      "fuente": "Perfil",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Kicillof repasó más de dos décadas de economía argentina y calificó de anacrónico el plan de Milei&nbsp;&nbsp;Perfil",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Ramiro Castiñeira: “Si Milei hace todo bien y reelige, la Argentina vuelve a un dígito de inflación en 2028”",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQTFVY1VnSzJhSE9LaHhONTMta2dLbkJPcXpMcS1QQ0Q4dlVxYm5tcmN3WC1OcDJDQ0w1VGM3cjRUeEN6RXNhSk8ydzlpYXBpeHNPMEpTVV9aTUNIc2NtbW44MmJlMUpTeFhsZHR2bDdFMHp0WFRvTkJ0NzRjdk5zYl9mQ2hxakxJY09lclJHU19Za1BZSmJrOGJhOEUxRExrTERnV2ptOHhBZmZkdFZzWFRNVE84Ui0zMXRNdExGVnU5S1N6YmljcGNzWEFOTl96VDJibXVLUVdBTFpiVkJUUmVVOA?oc=5",
+      "fuente": "La Nación",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Ramiro Castiñeira: “Si Milei hace todo bien y reelige, la Argentina vuelve a un dígito de inflación en 2028”&nbsp;&nbsp;La Nación",
+      "relevancia": 2
+    },
+    {
+      "titulo": "La economía porteña cayó 2,5% interanual en el tercer trimestre y quedó en recesión técnica",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQclRyTnY5T1FkeUJ3OFhkZmZxVU9zaWlLZlZ5UEZXUDBGZEVFcU5VTFZQQ1BqNkpTLXFJTmQzdHF2Z1RwNmpJb0RHQ0o0WHQ5d2ZuRWxwdTN3UXVFdUZFczMwUHZkSGljTlMtNjNQaVpwVGlRZVdhVlhQTU50MjY1V2VhMmNYUFpoYmVuRlFSQUN3VG1kSFlKNTdLeU55dUF6Y2cyTjRGN1pRWmhfSEY2WlhGRHdRWm1XejVyZmotd1RqZjZGd0pnalVzQk1IdlRNeDNFV0tHS2RGbDZHbHc?oc=5",
+      "fuente": "Nueva Ciudad",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia"
+      ],
+      "imagen": "",
+      "descripcion": "La economía porteña cayó 2,5% interanual en el tercer trimestre y quedó en recesión técnica&nbsp;&nbsp;Nueva Ciudad",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Solo 4 de las 19 empresas argentinas que cotizan en Wall Street cierran el año con subas: cuáles son",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVzF1MW1OMXZqSUl3MjBYWVRNazZ4LS1MY09BS1lCNXRzSXBmZmlHWk1OWi1vWGZmNW5wU29QU3FXazJCaUYxbU1QSHZFMzk0U3hzbXFKYkNicDkyX1NtOHNPdjU2X1VEa0xORmw4TGl6UDFIcmgxZkZaNGE0dFJuSll5d1JiUlpLZkw4eG9ocDVDMF8ta29MSlZoRHluWEZXOEtjZTNNNTRmRUplQ3FKLWZEbVpoUDZaQjgzT19wSzFTVWhMNkZ0MGprVG5mY2Q4MFgzWjJLYm5IQ3RQ0gH3AUFVX3lxTE9SYWFBMGpvdU9admpPdERjMmNmUXRCOUZRakxGU2hYUHN3NndGcHFTV3lrZGtyWndKZF81NC13UTZiaVFYQWVqSjhXRGRBbU5OUEJVWGdyd0V1cGxUbnZYeW1raVFnWnBlQmIxN0R5ZThMU2k5Y3lXdEJ5SFFqTXFiWVAwa1BmcTR3a0JkN1E0U21TUXE0Q0hyc2VobFFXd2RuZWdhZU5SVzNOZVBYV3lqZE5KYnFqS0xqXzNfWFNfQW1ack9rS3FVVUpFcnpGQjQ5Ulotb3RUT2pEYkZydnhsTmVzMUxXRFZzY25LUkpVenB3RHNYLUk?oc=5",
+      "fuente": "Infobae",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Producción"
+      ],
+      "imagen": "",
+      "descripcion": "Solo 4 de las 19 empresas argentinas que cotizan en Wall Street cierran el año con subas: cuáles son&nbsp;&nbsp;Infobae",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Mapa regional de la economía de Milei: boom exportador y caídas de ventas de hasta 24%",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYks2XzlpOTVQU2lqUjF4T202bzdiNmlIYjlOT0kyX215VXN6VlJGck12YVlESVZoZTJiT05JUmxzNkwzeDRiZlNndjlVU0xhWFBPREZQYUxfTy1rY0hCcEV4ZDNXZWszSFgzV0N3NE1pdmNSbHVKdXdybVFHTGEzb3UxdUF6MDd6MFNMTm5zZkFnaGpYNzk4cGx4MTl4azVsQUhzLThUNHFDZVpWZF9MUzNoa3hFWnBEM3lRTTNMeC1CUHhBbGg5NQ?oc=5",
+      "fuente": "Perfil",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Mapa regional de la economía de Milei: boom exportador y caídas de ventas de hasta 24%&nbsp;&nbsp;Perfil",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Kicillof repasó más de dos décadas de economía argentina y calificó de anacrónico el plan de Milei - FM del Sol",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ1dhRFBDNDdpNlhPM0NNYW83VnhsVEdKYnhGakFVOXBhOEpFd3h6Z21wclJuYmViZ3Z1dlhtVzY5akZrd1FEb1JRWTNSaTdwbWpzZ3dkU21jenhyNEZ5WEdjMGdibjF2SWZCTEp4QWREZnprTHdjZzlfUGQ2TkNFQ0xuem9oQ0JPSXVWZzdiU21HN3Blb2JpcGtWN2pfTUtqNzA4aUNpQk1QUVJQUVRFZ0dRN0JqaG9rUWVEZDF0OGlCbE1KalJPeHYwTDROWHlBbkF6ekY1MExhWGZDVTVnYl9IeER2TDRi?oc=5",
+      "fuente": "FM del Sol100.5",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Kicillof repasó más de dos décadas de economía argentina y calificó de anacrónico el plan de Milei&nbsp;&nbsp;FM del Sol - 100.5",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Kicillof repasó más de dos décadas de economía argentina y calificó de anacrónico el plan de Milei",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYlM1TjhiQzJFNjFIUF9teVhpQm10dFY4QXh2NXl6Uy1PVDVnRUk3dmdoblJBWWNVYkY3U2lRbWFDRi1pYWtPdGRvbFZGRHFqeDJNRzBIV3dKZmo5VDQ0NFNubmxzQ05BemRodmdUVGZ1OWxzNUFxOG1rck9MY3BVajE1T1VtVUctaUlfakdTUkxtb0JLbHpLcEdFQml3N0tKWFVUUzJCTjdJRDdlc0hPdFpSUTdlRkVpTUhGTTBYOWc1TDRuY3RESXN5QVltM2xqR1lwQjhnQi0xbnY1?oc=5",
+      "fuente": "https://www.radio3caseros.com.ar/",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Kicillof repasó más de dos décadas de economía argentina y calificó de anacrónico el plan de Milei&nbsp;&nbsp;https://www.radio3caseros.com.ar/",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Mapa regional de la economía de Milei: boom exportador y caídas de ventas de hasta 24%",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYndBaGd6TGJkaFB3UXFaMjNSY0JjNmU5cFNuUFR5QzJvTnJHVnlkTVRpYnQ4SDU5SXVyNXV5NkgyZG8wMGpWdWNUZGpfUmJmX3ZfQTZUdFljMXdxcFFmZ25MRmRObmNoU0oxUkQxV2RPMS0yclJ4OHdJVWZHNWRVcVJJelpfT29QUmJhYkpvV0d3UmhQaGdyeHhRcnJFcmJrTzczMjZ4ZVQ0Q0ZrLURreWQwdkZrNU1UZWpnM0VXYUNLMlVUeHdUZUNFR0lKR2lHSzY3UjVn?oc=5",
+      "fuente": "qpasó",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Economia",
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Mapa regional de la economía de Milei: boom exportador y caídas de ventas de hasta 24%&nbsp;&nbsp;qpasó",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Javier Milei es el primer presidente argentino que respalda una intervención militar de Estados Unidos en Cuba",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObERGQThubV84eEptRy1MRnNoNUtCUktRT0NxSHJuYlZYNHNiN2c3aVFpaUFmZzNzRFlUUHVTMFdUaFBVTVNCenJYWTNXTXVYNUJoLVhFcjV0YW1vRVZmcUVRV0FfSGltb1FOdUstaUVWUXpzLVVVSG9teWpBYWVyV09fMHIxLUxsVzE3b3dVSlcxdW1sSXI3eDNGUkkxaFVMYlNpQmVFemZPdDRGS2xuWk4zOFNZNXJzdl94Q3FLRDloUy04U0J1STBubkRiYThaelE5cEZaOA?oc=5",
+      "fuente": "Clarin.com",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Javier Milei es el primer presidente argentino que respalda una intervención militar de Estados Unidos en Cuba&nbsp;&nbsp;Clarin.com",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Entre bambalinas del poder: las amistades de Bullrich, los movimientos del kicillofismo y las preocupaciones de Macri",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMnp1S0FtOWFOVWYxYTRaSHZtck00UlIwWjZmb0NnV2VhdDNmT0x3d2NBd2JRamZnQl9VcndZYjRSQzVNZ3ZfdEQzSTFhbTRFM0gzZzdGbTNRRC1SMnNxX1AzbmpySjU1QlVzQktzU2NJb05NcFdiV2ppb2lXN2NlRDBOTzhSeG1QbG5DVjUyOWZJWFVwOFljUlB4YzBBYUxsbk9UOTcyWUhJbFctWmFDVkU2X1IwVTFESXQ0UUhVWWxxN3lKQ0RGWHNFVFMzckdFeVRfVWt3cy1VY0gxS3VPckRfQTJPTFFmWFRMbDJPaVdhdjdfSk1FM3czT2VWczAxNXc?oc=5",
+      "fuente": "Identidad Correntina",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "nacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "",
+      "descripcion": "Entre bambalinas del poder: las amistades de Bullrich, los movimientos del kicillofismo y las preocupaciones de Macri&nbsp;&nbsp;Identidad Correntina",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
+      "fuente": "New York Times",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Producción"
+      ],
+      "imagen": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-havana-scene-01-fjlp/28int-cuba-live-havana-scene-01-fjlp-mediumSquareAt3X.jpg",
+      "descripcion": "At least one person was injured, residents and workers at the industrial complex said.",
+      "relevancia": 2
+    },
+    {
+      "titulo": "El ataque de Estados Unidos a Cuba llega con las empresas españolas en retirada de la isla",
+      "url": "https://elpais.com/economia/2026-12-28/el-ataque-de-estados-unidos-a-cuba-llega-con-las-empresas-espanolas-en-retirada-de-la-isla.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Producción"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/WY6LPIHEOFA4JEKGI3H3TAULQ4.jpg?auth=af180b162f57956b31ddf6532b15dcae3507bc074841bc95598c0404320beaa2",
+      "descripcion": "Air Europa, única aerolínea que mantiene conexiones con España, cancela sus vuelos planificados para este lunes y martes",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Examen a cinco años de reforma laboral: más empleo, menos temporalidad y todavía mucho paro",
+      "url": "https://elpais.com/economia/2026-12-28/examen-a-cinco-anos-de-reforma-laboral-mas-empleo-menos-temporalidad-y-todavia-mucho-paro.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia",
+        "Política",
+        "Empleo"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ME37FG4RWJA45OH3DQH3A6FL7A.jpg?auth=c9f5d26af6365caa4727a15ec469cafd158c250c275509cae11984be519eb94e",
+      "descripcion": "Distintos informes destacan la profunda transformación del mercado de trabajo cuando se cumple un lustro desde que el Consejo de Ministros aprobó el cambio normativo",
+      "relevancia": 2
+    },
+    {
+      "titulo": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+      "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+      "fuente": "New York Times",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Ambiente"
+      ],
+      "imagen": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
+      "descripcion": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
+      "relevancia": 1
+    },
+    {
+      "titulo": "A Just Climate Transition Starts With Indigenous Peoples",
+      "url": "https://www.project-syndicate.org/commentary/rush-for-critical-minerals-must-not-come-at-expense-of-indigenous-communities-by-galina-angarova-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+      "fuente": "Project Syndicate",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Ambiente"
+      ],
+      "imagen": "https://webapi.project-syndicate.org/library/a196cf7aeb3a7dff1461045dbc0346d9.16-9-xlarge.1.jpg",
+      "descripcion": "As the global rush for critical minerals intensifies, Indigenous communities are bearing the brunt of mining’s environmental and social costs. Beyond making mining more sustainable, the energy transit",
+      "relevancia": 1
+    },
+    {
+      "titulo": "Europe Must Act Geopolitically to Help Itself Economically",
+      "url": "https://www.project-syndicate.org/commentary/made-in-europe-rules-and-protectionist-policies-are-hampering-eu-ability-to-act-strategically-by-daniel-gros-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+      "fuente": "Project Syndicate",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política",
+        "Producción"
+      ],
+      "imagen": "https://webapi.project-syndicate.org/library/03d76642258964ea93abf4a16b16afb7.16-9-xlarge.1.jpg",
+      "descripcion": "Instead of embracing a “Made in Europe” principle that is economically costly and geopolitically self-defeating, the EU needs a coherent grand strategy for realizing Ursula von der Leyen’s vision of “",
+      "relevancia": 1
+    },
+    {
+      "titulo": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia, por comercio ilegal de chips",
+      "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia",
+        "Producción"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/GYWGXFUZGRKIHI3273VOZH43BI.jpg?auth=2f5e430179eabc87982cde3246191acc111d1c9e0e3140741a5805da93fb2619",
+      "descripcion": "La Fiscalía acusa de “transferencia ilegal” de chips a la empresa para la que trabajó la presunta espía china y amante de Jensen Huang",
+      "relevancia": 1
+    },
+    {
+      "titulo": "Cepal prevé que América Latina seguirá atrapada en bajo crecimiento pese a repunte en 2027",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZm90MlMxcVNGREdXVlZyb1lCM2dVRVhkTTJWa1EtLUdLN0laSE40LWM0SFZZMEpxOFZHVm5uMzlLN1o5RDBPaXZnQklxc2RlZXQybEFJVTJQdVdEY1k0TEQ5aXNJV253aEJjQnhKbXNGWEdKQVRpTFI0TlJOVUhENExjeE5LazhGZmI4b2dFalBVUWhreXgzWGdOSFk4UnlvR1JpbldiR01JcGY1andzLVRDQUxqRkZEZlFSZTl0N2xyS1RCdHlFQTR5bGtiZlnSAc8BQVVfeXFMTmZvdDJTMXFTRkRHV1ZWcm9ZQjNnVUVYZE0yVmtRLS1HSzdJWkhONC1jNEhWWTBKcThWR1ZubjM5SzdaOUQwT2l2Z0JJcXNkZWV0MmxBSVUyUHVXRGNZNExEOWlzSVdud2hCY0J4Sm1zRlhHSkFUaUxSNE5STlVIRDRMY3hOS2s4RmZiOG9nRWpQVVFoa3l4M1hnTkhZOFJ5b0dSaW5XYkdNSXBmNWp3cy1UQ0FMakZGRGZRUmU5dDdscktUQnR5RUE0eWxrYmZZ?oc=5",
+      "fuente": "Acento",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia"
+      ],
+      "imagen": "",
+      "descripcion": "Cepal prevé que América Latina seguirá atrapada en bajo crecimiento pese a repunte en 2027&nbsp;&nbsp;Acento",
+      "relevancia": 1
+    },
+    {
+      "titulo": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
+      "fuente": "New York Times",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://static01.nyt.com/images/2026/12/28/world/28int-cuba-live-whos-next-0001/28int-cuba-live-whos-next-0001-mediumSquareAt3X.jpg",
+      "descripcion": "Administration officials have pressed spy agencies to identify a potential leader who could take power.",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Will Serbia’s New Government Take On Russia?",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "fuente": "New York Times",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
+      "descripcion": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Trump’s Goals and Justifications for Strike on Cuba Unclear",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-strike-goals.html",
+      "fuente": "New York Times",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-sanger-wfzh/28int-cuba-live-sanger-wfzh-mediumSquareAt3X.jpg",
+      "descripcion": "Ahead of the president’s news conference, the administration has many questions to answer about the threat from the island nation.",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Unclear if Cuba’s Drone Program Could Threaten U.S., Experts Say",
+      "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-missile-program-threat-us.html",
+      "fuente": "New York Times",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-drone-program-sub-fvlg/-28int-cuba-live-drone-program-sub-fvlg-mediumSquareAt3X.jpg",
+      "descripcion": "The administration has cited Cuba’s drone and missile program to justify its strike.",
+      "relevancia": 0
+    },
+    {
+      "titulo": "The Warsh Way Is Right for Today",
+      "url": "https://www.project-syndicate.org/commentary/kevin-warsh-ending-forward-guidance-appropriate-for-heightened-uncertainty-by-desmond-lachman-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en",
+      "fuente": "Project Syndicate",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://webapi.project-syndicate.org/library/4c19de1f6e7a8c8809cea42a2ff0e740.16-9-xlarge.1.jpg",
+      "descripcion": "If there were ever a time for the US Federal Reserve to be humble, it is now. By committing to bring inflation back to the Fed’s 2% target while also recognizing the futility of offering forward guida",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Ocho de cada 10 euros del turismo español en el extranjero se quedan en Europa",
+      "url": "https://elpais.com/economia/2026-12-28/ocho-de-cada-10-euros-del-turismo-espanol-en-el-extranjero-se-quedan-en-europa.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Producción"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/RT6DCVWBTJARBN5PUGUKTJ7SUE.jpg?auth=85615e1ebc7c4c56cb3bcbe74014730d06499c055050f81c8ed09f249d1fa7a2",
+      "descripcion": "Los españoles gastan anualmente casi 15.000 millones en viajes internacionales, según los últimos datos del INE. Los mayores desembolsos se registran en Francia, Italia y Portugal",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Atarse al mástil en 2027",
+      "url": "https://cincodias.elpais.com/fondos-y-planes/2026-12-28/atarse-al-mastil-en-2027.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Finanzas"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/DLAWBQBKARFDJGYA7HOJKJSKKA.jpg?auth=350418cce19c94bb0915132705e2c2cc88044a57afb47ecdb26cfcba5e4ccb71",
+      "descripcion": "Las perspectivas de beneficios, las valoraciones bursátiles y el atractivo de los bonos invitan a mantener la disciplina inversora frente a las turbulencias",
+      "relevancia": 0
+    },
+    {
+      "titulo": "La IA de Anthropic fuerza a las compañías tradicionales de software a la concentración y la búsqueda de adquisiciones",
+      "url": "https://elpais.com/economia/2026-12-28/la-ia-de-anthropic-fuerza-a-las-companias-tradicionales-de-software-a-la-concentracion-y-la-busqueda-de-adquisiciones.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Producción",
+        "Finanzas"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/6OAXWP2GO5P4TBBTNV7SQNJOXE.jpg?auth=ec9bb9ed841c8513a50d2c9d5d218641f4eec4d47babd4d3f6a0cb06397ad602",
+      "descripcion": "SAP, Salesforce, Adobe o Palo Alto han acelerado las compras ante un 2027 en el que la industria prevé más operaciones. Algunas de las empresas del sector han sufrido en Bolsa en 2026",
+      "relevancia": 0
+    },
+    {
+      "titulo": "La guerra de Irán mueve el dominio petrolero hacia América",
+      "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-guerra-de-iran-mueve-el-dominio-petrolero-hacia-america.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia",
+        "Producción",
+        "Finanzas"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/ZVOA75FROFACXN4KQQABOC6LXY.jpg?auth=40f43b3ac81a9ece35291274117431bec0069017771fe54a43e7085bafd75bfd",
+      "descripcion": "El continente americano lidera el crecimiento de la producción petrolífera mientras se recortan las exportaciones en Oriente Próximo",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Retrasos en la alta velocidad entre Madrid y Andalucía por una “incidencia en la infraestructura” ya solucionada",
+      "url": "https://elpais.com/economia/2026-12-28/retrasos-en-la-alta-velocidad-entre-madrid-y-andalucia-por-una-incidencia-en-la-infraestructura-ya-solucionada.html",
+      "fuente": "El Pais Economia",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Política"
+      ],
+      "imagen": "https://imagenes.elpais.com/resizer/v2/O7ZSK57BGJPVDHVNN7B7AKHBDI.jpg?auth=22773499e0fcc5158e05e8fde3cd38f1b79a51dc5df8f49fe5b84f34859cc639",
+      "descripcion": "La incidencia ha obligado a detener los trenes por seguridad. Adif comunica que la circulación está recuperando gradualmente la normalidad en ambos sentidos",
+      "relevancia": 0
+    },
+    {
+      "titulo": "Nissan sostenibilidad América Latina",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwVDdNV0otZXQwZUxtdVB1aGNSeE50TlZYM3NLN0Y3djhQc0E1eEZBTFF4clJzMnBnbXhoQ0EzNmRoa0lxdXNmZHYycXFVRDZDMHJHX3Z4elhmX19tejhUQzFldy1vS0ZieGZ3S0dYQUJ4cHRmZmtGM0xmTQ?oc=5",
+      "fuente": "abceconomia.co",
+      "fecha_publicacion": "2026-12-28",
+      "seccion": "internacional",
+      "etiquetas": [
+        "Economia"
+      ],
+      "imagen": "",
+      "descripcion": "Nissan sostenibilidad América Latina&nbsp;&nbsp;abceconomia.co",
+      "relevancia": 0
+    },
     {
       "titulo": "Elecciones 2027 en Neuquén: once listas acompañarán a Figueroa y se disputarán las 35 bancas de la Legislatura",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPN0R2a3RZd1ROazdnZE1VY2ZiTUZ5d080Zk9pRV9NWFRyb2Z0UDVkaVlKWkNUMnVmd0dmY19OQnMwbEpCRDVuMkJBYVktVTJ1SGZCUDZUTUNPNTFMbmxMWlpsWGpZemhhTEJjbXdmc2pjbjVZTm1TOUxSS0NySVRVOEV6cGx6MVVTbnl6VlpaM3hlNWM3UkMzRWphRVl1UHV6bFNNMmZpS3pNaldsMkRsZDFCYzE3WXE1dm91eTk1R01tcktGR2xRSHVqR1lmRkk?oc=5",
@@ -15,18 +764,17 @@
       "relevancia": 5
     },
     {
-      "titulo": "Vaca Muerta frenó su crecimiento en noviembre y el petróleo de Neuquén registró una leve caída",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS28tUkdpZUVMeUI1WFJLRUpSclAxSlNEa0pvdk5feW9hUVROaVAwNjNncnh4bWRTU2RoOENuNzJ1U3Rtd2l3S0x3aVVRRHBQZk1HTllHOHRzUG9LX0hjaEYtLWNPN1JQUU53Q21ldWRUeThid2ViVWtQbnFPTkJQbnNlMXFVREt2WXVBWWRraUlleFhFZ1JtRUJ0RHpBdkMxNzF2NEZTcTEzSXdsbVZCOHZiLU83aF9EUUtIbnlJQURWMEF5TFBheA?oc=5",
-      "fuente": "Minuto Neuquén",
+      "titulo": "De Río Negro al mundo: la política de Weretilneck que abre nuevas oportunidades para empresas rionegrinas",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRlU2alQ1U0JzZHZoX2xLemh4SEJKSGZQc1VXam1sdUdvbUVlRm9qSkVuU3g0Y2tkWDF0YjQ1SU4tUkd4NkJ0S21jZTRkWU9CM3E0TF8ydzk0ZWxzczAwa2ZUVUVycGUwVXBuUWFUbEtTUnhldk9WRG1yZ0tjVzN5eXAySjJ1RWZqSnFGd3AyWlVXSXNBZkpFVnhaVGtPdkRsRk91R2dLSXFUYTJ5UUd6M3FiZEhwYW5mWkRnc05nOXJGQnl0MXBsVXRzT2liQVlRTXNUekZDSERpS1R5czduSjZPczU?oc=5",
+      "fuente": "Prensa Río Negro",
       "fecha_publicacion": "2026-12-27",
       "seccion": "provincial",
       "etiquetas": [
-        "Economia",
-        "Producción",
-        "Vaca Muerta"
+        "Política",
+        "Producción"
       ],
       "imagen": "",
-      "descripcion": "Vaca Muerta frenó su crecimiento en noviembre y el petróleo de Neuquén registró una leve caída&nbsp;&nbsp;Minuto Neuquén",
+      "descripcion": "De Río Negro al mundo: la política de Weretilneck que abre nuevas oportunidades para empresas rionegrinas&nbsp;&nbsp;Prensa Río Negro",
       "relevancia": 4
     },
     {
@@ -45,196 +793,17 @@
       "relevancia": 3
     },
     {
-      "titulo": "Mendoza cierra 2026 con el impulso de Vaca Muerta: ley propia y millonarias inversiones (mobile)",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWW50OXVkQVFTcVdtd3dGNmtUeWc3Y0M4WUg0T0RLakpIc2xjZ1V6V0NzTnJ3SG1FcHoxSmJqenlfSHFtQWFBenQ1dW9kUl9fQU9Fd1dpMGtxdy0xenBlY3dwcW5qX0FZNkd2QWZ6VV8tT3YwaVFNUjczbnkyTHhTd1F0eGtPR2gtbjR1RDBuY2J2V2RnbnZWa3pmczgtYk9yRDBpY3RBX1VqQVp1VlhqSGlBT1M0RHlVS3YydkM0SlI1STAyb2U3eEpmc3pEdnVzcTBZ?oc=5",
-      "fuente": "Revista Entorno Económico",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Política",
-        "Vaca Muerta",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Mendoza cierra 2026 con el impulso de Vaca Muerta: ley propia y millonarias inversiones (mobile)&nbsp;&nbsp;Revista Entorno Económico",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Vaca Muerta reabre el debate por el aeropuerto de Roca: tres modelos de desarrollo y ninguna inversión prevista en el Presupuesto 2027",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbk5UamF6aTNJa0haMkx1TjVDYXYzQVZqTGxxU1NKdENiY1d0TXNiN2pwbDQ2em5lSGVZZFRoZnRrNTB0YllqeVQ3SUpmdFQ2UjRDRUxPMnBFem1iWkwwRVFEa1FwQnlaRXNHM3M1UGZ3YXVnUlhXWUxmSEZwU1ZqajRDYmpQZ1VxeG00Q05WSzdHSGFzdklPUWpMT3BuYmMteGlDT1lLci1xdUtXSHhNYmlrZG1XWll2U2tZX2NRdGJWWHpUbFRIU1FCbkxQWUIyTF9tUFdIcjloVi1ZU2JLZUd5MmhwNi1ET1RxNEROUk9IZ2lSbG5J?oc=5",
-      "fuente": "Diario Neuquino",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Economia",
-        "Vaca Muerta",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Vaca Muerta reabre el debate por el aeropuerto de Roca: tres modelos de desarrollo y ninguna inversión prevista en el Presupuesto 2027&nbsp;&nbsp;Diario Neuquino",
-      "relevancia": 3
-    },
-    {
-      "titulo": "El petróleo y el gas concentran la mayor parte de las inversiones del régimen de grandes proyectos",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTzJuQnhSdVNjY1VsdlpaMU1oY0FLY2tYX1dzTEY2N0NJeEgwMVV0eTV2U2ZES2h3NVJnSUZ2TnRsVUs3STNJaU13S21OLTFWUEczVXpLWmF3VnNjdHFyY2RBZzVyempEcU9FcmtyM1RnZVozVExlYWZkVnJ6YThSNnl3REs1Ni1rdlZYMmJBejdhWXVuM2RMSkpEcmZZdXlVLWMzRGNNWHE4RW81MUY3U19FMFc5TFNZREsxMExPTFRWWXFfVFkzNFpHMGY?oc=5",
-      "fuente": "LA17",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "El petróleo y el gas concentran la mayor parte de las inversiones del régimen de grandes proyectos&nbsp;&nbsp;LA17",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Tecpetrol moviliza a más de 800 empresas de 14 jurisdicciones para desarrollar uno de los mayores proyectos petroleros de Vaca Muerta",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMWVIdkJrQ19hZ0poLS05SU5yMmxHUV90dXVrU1NYdV8zTk1QYTdUM0wxTF9zQ3BFUkgtSTc1T0dYVHpoRFN5T1BRZ0gwU3pUbFVCdG8td1FCcFFnWmZmVk9kZm1SWF9hbUhWVTQ1T1Y0Z2tVWVpON0c4ejNuYzFxSGFsSjZIclM2d2M2N1FXS1pfdW81dW9YSVU1am9HVkdTRXdxbE1hQ05aVk9ZdG0wZFFIVFdpV3U2NUhBMnlmbEl6Ml81UmIwbE1lS19VZnVXMkQyM2xJSFhfa1JacjMtUmhZZTRkeVNfaUREanZfUER4a0JXZ0NJ?oc=5",
-      "fuente": "Diario Neuquino",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "Tecpetrol moviliza a más de 800 empresas de 14 jurisdicciones para desarrollar uno de los mayores proyectos petroleros de Vaca Muerta&nbsp;&nbsp;Diario Neuquino",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Elecciones 2027: habrá una fuerte pelea para ingresar a la Legislatura neuquina",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFhlaWowYlFqa2VDVTRHOXlTREhVenVfY0lDbEJleVpNdE0tZFFtbHVLSmpjYml5dGRGdUpaZVQyaXFKU2hVMnZwY0pvd2VKdGtrb3F4OGhKa0w4b2plUmphODd4UUlQT0g3b2h5elk1T1R2aDh2a0szMkFCS1VxTWhRWlVORkY3MW9mU1c1M2lwd2ozMmpKRXQ0RHYxTms4UUpkT1lWTzNGZk1HUW9lLTZnYVnSAboBQVVfeXFMTVZfYzUwYlBnRGdxYXpMWWt1alE3WmVfQ194V0xxTDZFTV9XN1dGNms0QVFaOG5uTVFCR3RVSGJuZ05OZGhNNkVxb3FQdEh3Wml6NURxOVc4MC1CeklmcHRybkxQa2JyMVBHYTFKRlItZmc5ekQ2S21BWnRkV21UUmltOVRFVXhLS1lzQ0YyaDBoN1B4UlFQU1NKQUp1WGNtejlkTkMzUE9TU0NnQ0hLQ0YwaTdROTdNT3Fn?oc=5",
-      "fuente": "Lmneuquen.com",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Elecciones 2027: habrá una fuerte pelea para ingresar a la Legislatura neuquina&nbsp;&nbsp;Lmneuquen.com",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Río Negro: El valor de contar con políticas para favorecer el desarrollo de empresas locales",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWXN2SHJOdnBCd09qbjkzTkJoX1dEYllsSmp0NlFSSW1iN2YwX1JtQ01xSzM3SkRraHFKZTNJN1NQeU92dkM2VDByQUJYS1h2UFJkWUt2N3ZHa3pYei1lS0RCeUJsWkttbUpYZ1hPaC1kZ3NaYUVUekVfRnktVXozUzQ2Z0t0dW9YaXV6YkNtcWVIU0xWbnhEY2c2SjlnZDFSRjhKbzN3LXBHUGpmdWxCVXRxTHUyTzRzWEV5Rl9hVnJHQdIBxwFBVV95cUxOY3Z3U3BncHhaZUxzNUNPb0FJdmd4RlJ1b3duMWtyQkVEcURtTDVsYUU2aUJkRVRlelNEZk90XzRLM3RTUkRaM0VUYnJLMWxXdlJvdGs3dzk3YVBTUTg0MVlXMUkxdVFSOEV5NG92WTRld0pBVFhNbzRPS0NqMWE5X3I5a25WT0dPbFJFQllIYWRmQk1GVURhd1JVcHhPQ2xrOGhiYVk1Tmt5VnZETFZCVGVpTW5QaXhXMGI1aWR3Q1BUT0RXVWtF?oc=5",
-      "fuente": "LM Cipolletti",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Política",
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "Río Negro: El valor de contar con políticas para favorecer el desarrollo de empresas locales&nbsp;&nbsp;LM Cipolletti",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Río Negro busca ampliar los mercados internacionales para sus empresas",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWEU5TlpYNGI5WFpsUVlqcDk4SndMRVhFWjZzUmFTYXljanBLSTg1bV9rNWVFd2ktRDlLUWdrWkJNWG83YU1GQVk1VjBkODRmV04ybHVyM01DTTdKOFliVWY0aFVxWi1ucmxnbHpBNmgteEgya283RkZCM214OE9icDdOWkVjV1M5QUs0Yk93eUdaVGtzamNRVG5Tc1A0d0lqcXA4X29VOVB6a3VHd3BDTDAxeHNJc3hfSHlsUmRHbFFVMzNUTWfSAcsBQVVfeXFMTVZJT1ZMNGNKWjRROVgtdTFjd2k5c1M4TzF4MWZjV3pGejlRRWpfOUtQOFNQcVRXXzlvblhNLTlPSDJPYmo1U19oRFEwalhXaXZzV0VtNktBb2M3NXV1OV9JRGFWQjNMYzI4TmNIejlEeWxZRDNoZ3JDbjhiSEM3aDRJYW5HQmNFLUJabk15Z0RpYVYzVTZoWW1qelVEVUpFbDFrTWw0OFptazdKMzBZRzZYY3gxWnVGVm13LUFIdXBDTm4yUGd5UTJvYlU?oc=5",
-      "fuente": "Bariloche Opina",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Economia",
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "Río Negro busca ampliar los mercados internacionales para sus empresas&nbsp;&nbsp;Bariloche Opina",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Weretilneck confirmó que Río Negro pagará todos los salarios estatales el 31 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeGgxb3ZaWHNheldhODFDX1A4emNFQnp1SVlPRlpEUzFNRzNnR0dDQ1Z4SHgtV0p3Sk9pY1JBNXh0a3dUekZha2pHbGdsSWREQjF0NXVHZ0ZCRVZGWm1hYjlkUV80QWpwVEs1bkR3cE8xeUZJeXA3bUhqWDFBTXRZYjhiWmdaektQWi1QUzJvekkyRkxLZ2l2MV9OYi1BdXNCcjZrUUtLMzJGWDRVajdWcEdhby0?oc=5",
-      "fuente": "Neuquen Post",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Empleo"
-      ],
-      "imagen": "",
-      "descripcion": "Weretilneck confirmó que Río Negro pagará todos los salarios estatales el 31 de diciembre&nbsp;&nbsp;Neuquen Post",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Fin de la recesión técnica y el desafío de 2027: los números que entusiasman al Gobierno y los riesgos que acechan",
-      "url": "https://www.rionegro.com.ar/economia/fin-de-la-recesion-tecnica-y-el-desafio-de-2027-los-numeros-que-entusiasman-al-gobierno-y-los-riesgos-que-acechan-4849874/",
-      "fuente": "Diario Rio Negro",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Alerta por lluvias, tormentas y ráfagas de hasta 90 km/h en seis provincias este domingo, incluida una parte de la Patagonia",
-      "url": "https://www.rionegro.com.ar/servicios/alerta-por-lluvias-tormentas-y-rafagas-de-hasta-90-km-h-en-seis-provincias-este-domingo-incluida-una-parte-de-la-patagonia-4849786/",
-      "fuente": "Diario Rio Negro",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "",
-      "relevancia": 2
-    },
-    {
-      "titulo": "«Mejorar el perfil parlamentario»: el plan de los hermanos Milei para reorganizar el Congreso en 2027",
-      "url": "https://www.rionegro.com.ar/politica/congreso-y-extraordinarias-que-leyes-debatira-javier-milei-y-el-calculo-de-bancas-para-2027-4849783/",
-      "fuente": "Diario Rio Negro",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "",
-      "relevancia": 2
-    },
-    {
-      "titulo": "De la mano de su empresa provincial, Neuquén sumó un nuevo proyecto al RIGI",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR3hidG9MME1QdDAtT3lNTUJwUUhaZ1JqZnJ1VUxoU0l3bi1DdUFYaEd1dk1kd3Q0ZkpGYk45WEJNVDRjcDd5RUNqNFhuRUlwWTBjbVdUbzNpemlpS3lTdTJUTTRtSEFDYllCdlN4ZXN1SmxPdVBfSmdvQS00Uk9DTjllUmtoSjU5NFRpM1kwejVSNUdrVGZLWnVFeTJ6UlBHTE9ScDFacXdtUFFNM1M0OWpobFotRGpaRDNCaXFR?oc=5",
-      "fuente": "NewsDigitales",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción"
-      ],
-      "imagen": "",
-      "descripcion": "De la mano de su empresa provincial, Neuquén sumó un nuevo proyecto al RIGI&nbsp;&nbsp;NewsDigitales",
-      "relevancia": 2
-    },
-    {
-      "titulo": "El aeropuerto de Roca, a casi ocho años del traspaso: el debate entre vuelos comerciales, cargas y la apuesta por Vaca Muerta",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcHh6Q2diaFMtRklqcWlDWFVSUlZNS1JRX3RyOVk3WW9jZG5rVFF6NFg4bmhYaHd4dHA4RnRZUTJZTVZxU2thVGU1N3h3VVUyS3VsMnIxd00tRkc5ZW9DcDd4Z2p1aTNWVkd5VVlnWTJoaUFQT25OZ3ZiTGR0VWh1UjZuMWlxWlktdTVaR2c4aS1Id1duaU04RHprWHNMS2FkM2tIelRVeVk0YWdaQjRRVUFNSFVOTUhDSWxvVjdoQU51MHF4azIxYkRfT3hFUWxxVWd4cnJzbUFXUmNZeTA5UWQ1bEZUQUFMS2hVcnZsZWkzZ9IB-gFBVV95cUxORmhGNjlNaGVyVmk1VjJ3a2lINVEwVTRfM3BaN18xZGNXd2Q1cC1nenIyQVVMWUJwYWo3S0xyY0l0cHdlT1c3NUNKTFRXYTlVUDdkZnh2Rlc3WTNpOW5oOTJxRXQ0cUhvLUkwVEJkd2lMaC00SDc2OUQwNE5PUWdxSXZleC1LRXhiSWNiSnB0RmdYeHM1ZElUVUJBazc0QzlkVW1JZERBOFVXejVkRFd5VVhOVzV0R3dHcXRVWjlYWkxSamd6a1FoNTdxVXNRZ0NXNVNGYzhJOUZ5cUxSSnZwQWoyeUlHRjE3ZklHTjNOQ1ZFVjBrV3FuWU9n?oc=5",
-      "fuente": "Diario Río Negro",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "El aeropuerto de Roca, a casi ocho años del traspaso: el debate entre vuelos comerciales, cargas y la apuesta por Vaca Muerta&nbsp;&nbsp;Diario Río Negro",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Clima de Negocios: el mercado de fusiones y ventas de empresas tuvo un año récord con cifras que no se veían desde 2010",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMTdqQm1DMVU3R2VKcXE4ejNTaVdfWjAyQVc0dHQ0OFEtOEhjY2JUbnlxbXR2S2tULXFXRFpTUzBCNEVMcGRFRTJ1ZThua0Q2aS1sWVQ1WUNJckNEVjJBTHJJM0pnV1NvdTJnVWd5REd4NU55UmlmUHRrVWpDWm9zZjMtXzJlemFnbGxhYmtaVW5DNDBnc3BVTDdYaUdVWGZmbDMtbVExRmRibFNPMXBJRzJpd3NMT1hlT2dsTGlvekRidFZ4UXpUQjR2cUMzMUVNY0k5cHlZa3puTXkxMl9LcmhPaGRCNXBBSm50N1c4aktKUUxFRkHSAZACQVVfeXFMTXYwRXNPRHd0RzU3SU1jTkMwU3JrMDZnZktYaWRFdkZicmgtLVl6QzFqOE01NE1GdUtuZzE3aVBBcDZub0k2clA3V1p3cDREekFHSHphbWk4bXhxcEdKdFExbDVOWm1fazhVQVVIU0U0WVFUck9lX0xyMTd1N2dFRDRJZ0Q4MzBTVkktaUE3aHBpSHZ5akk0dDFkZ2tON0RucG5tREVVdVAzMVhBTnFmbGtzdmNxSW9YTENlMWFkRU9KSzF0TXRoQ29wVU1LekxLVzU5WlhqYUhJdHB1Ukhrd3J0RUw3eV9QWmVxbGlMYVR0TlAzWmdvMEFzV2EzVFBPQzV6d09nLVZkcEpwNDE4cDM?oc=5",
-      "fuente": "Infobae",
+      "titulo": "A tres años del gobierno de Milei, la economía muestra un crecimiento limitado y fuertes diferencias entre sectores",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcnprRExnQTNGdXVvVGF2b2MxQmZXZy10SGh6UHRSRlYzaGNqYm9VTkp4RDVjYkhLRU9vNHJNbTNyWFA2cXdtZTRBVXNFeHRpWUx1dXZuYTZxbjNWZlhFU0oycmJBQTd3NmxIRzU0RVFvRGhaeVRHRkRCbEdGSlNHTWVhUW5CY2RDR2cxa1Y2VU1BcGc0N1ItZkRsQno0X3RLZnNDZWNwaU1fMGV5d2UxWmdyWTdKeGVZLVVXM2VpUTh0ZTNWV3EwVk5RX3pNUHZpQ3NlMDI1V0RLZ0pNVWc?oc=5",
+      "fuente": "El Comodorense",
       "fecha_publicacion": "2026-12-27",
       "seccion": "nacional",
       "etiquetas": [
         "Economia",
-        "Producción",
-        "Ambiente"
+        "Política"
       ],
       "imagen": "",
-      "descripcion": "Clima de Negocios: el mercado de fusiones y ventas de empresas tuvo un año récord con cifras que no se veían desde 2010&nbsp;&nbsp;Infobae",
+      "descripcion": "A tres años del gobierno de Milei, la economía muestra un crecimiento limitado y fuertes diferencias entre sectores&nbsp;&nbsp;El Comodorense",
       "relevancia": 4
     },
     {
@@ -252,9 +821,9 @@
       "relevancia": 3
     },
     {
-      "titulo": "La economía argentina salió de la recesión técnica en el 4T2026 y el Gobierno busca consolidar la recuperación",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYm4xaXhIRDhXcThSZXIyRFlac1A3d1pSSXB3MFBjNkJWVS01MUgzNUZLdmJDRl9SbjMxTHhJZ19pbEZOaE1SNFNXWnhxOWVuS2FRSzZDTWgtUVZhYUNETGFlUXZ1b2xDMmJmUjZCU21tcGJSZUJMb2FRengtM2c1ZjhaajQwQ2NqVXQyTFZ1QjU0WHVVcEMwTVN5dU5yb3VuYVlObXpld0kwNHpTdzZjYXd3OHV4X2tiOGNQVEdmSk1GWXVxMkdmNUFLNXhSckM4ckNnd0EtOFRCdl9Td2ZV?oc=5",
-      "fuente": "Rosario Finanzas",
+      "titulo": "Cuáles fueron las cuatro etapas por las que pasó la economía en tres años de gobierno de Milei",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOXzBCbk8xYWg2Tk91T3ROLTN3VmtyUmEtc1I4ZFdhQko1c2p1TTZFd3BZWGUtTU54empqbl8wZHVTNTJZc0x1QnBGckl3Nk13WmZJSGlSTTZIWU1YRy15S2dqOEZOU2lORU5TU0lfSFZvbDdkVWp6YTA5dEpjajFRSmgySVJQaGJLNzMwVzJMeGFQQnByM1RwSDcxNlVZWHhOd2I3S0lGUlUwVWpSV2xkQllILWhMM1BEOWlZSVZZeTNmbnlFZ2s4YzVYYnI1c3ZrTmJWTVZn0gHwAUFVX3lxTE5YQ3BFRHBYLUdaYnMwemlxNzRZZ2JYczBkenJpNDd3cnBuMW9FOTluZm5sQmx5Qk5aLVVMV29WUHBQSlBqLVFIYndjWllNWVFfcmw1TVFjWG13dDJaQXFWQ2VxaHBJdm9HbGFjcjZaU250ZUJXdEsxMHRjeDB3dEZTTDYtejFFaWlMS0toSVBGN2E2Si1zX2VHNTNXbHRKZk9CQUZSTko3dlNrZWljTmh0MUY5RWl4ZWE2Z0J6amFKellRVlZRRlp6OWNMNDJhSkdVSkZGZUZzcEdyanFhN3k5WnBJelJGazNnMzdDNmo4ag?oc=5",
+      "fuente": "Infobae",
       "fecha_publicacion": "2026-12-27",
       "seccion": "nacional",
       "etiquetas": [
@@ -262,7 +831,7 @@
         "Política"
       ],
       "imagen": "",
-      "descripcion": "La economía argentina salió de la recesión técnica en el 4T2026 y el Gobierno busca consolidar la recuperación&nbsp;&nbsp;Rosario Finanzas",
+      "descripcion": "Cuáles fueron las cuatro etapas por las que pasó la economía en tres años de gobierno de Milei&nbsp;&nbsp;Infobae",
       "relevancia": 3
     },
     {
@@ -280,473 +849,17 @@
       "relevancia": 3
     },
     {
-      "titulo": "Economía nacional: el crecimiento exportador no logra compensar la caída del mercado interno",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN2JPcGo3eWFqOG5WNGdEZmxBSU9mZ1F5dmVKeU4zSUNXVmRxWDJ2NUpUcTJJclZBRkVwQmxGZjZuUWFGQ1dxY0FZOUo3UUg0cGdnaGEwcWRad29JZmNQaHd5TTJxR21SUDExTUJ3VkJYbU5VT19QazJHMmNweVpSTGxZRnZYZzI2Ry14U1BzcGJSQmNjT0l4TXFwczJ1R2ZYak5kSzN6SkhKVUZTLWRDcjNqdi1PamdCVEk0?oc=5",
-      "fuente": "HolaSalta Noticias",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia"
-      ],
-      "imagen": "",
-      "descripcion": "Economía nacional: el crecimiento exportador no logra compensar la caída del mercado interno&nbsp;&nbsp;HolaSalta Noticias",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Congreso 2026: las leyes que Milei logró y las que quedaron pendientes",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeHJ4OVJMN3M0cXVSSEFOejBxZ0hVY3pobWl5bEFBMkhEWVZleWpZT1phTmxyamh0Y0t4MV9UUzBIcjJSZUtvSEFOYlV0VGJGZlRfaWp6bXhwWndITDhFRFA4MmhjZUUyYV9QcDlUcE4tQU9GUlBQSTdlRHMyRlVWUEFTMVBKRWlieGdYWE81U3hvMXc4S1BqbzFwV3FNQU1jZFJ5SkxoRVI3S1FYSG5qQTVkcXVMd2U1?oc=5",
-      "fuente": "El Argentino Diario",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Congreso 2026: las leyes que Milei logró y las que quedaron pendientes&nbsp;&nbsp;El Argentino Diario",
-      "relevancia": 3
-    },
-    {
-      "titulo": "La economía argentina llega a fin de año con superávit, pero sin una recuperación pareja",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQa3BRVkM0cDhtR1JYOWpieVpWeVRweDRnZElqRzRVT0ZTcHBzNEJQVHNpeE1VMU9sQVNWYkZjaWg1ZTBOYlhKQ1l2dmRyZ1N4LWZyU0tTRTVOSVBHakNSV3llVXhJTVdEWmZXLUd3Y2FjUTZTTTZvMllqQVVWVS0tMVRIaTRLNVQ5Z1QzeGRsT0J0OHBuQ3REXzIyVkMyX1pUYVV0LUVRVlZCM3Rrand4NzJ4UkZ3T2pCQjB1Zm1pVUdFeDJuYU9CNmNJMWNiOUhRdndqd0R2c25LVHpVYkFPcmdYekxWUFZXS2J3US1aOFpVRkNibEHSAfsBQVVfeXFMTWtOX2VVWUg3Z2FZZ0ZjazhtYjM1Mzc3MVN2VVJtTUEzMDFYYU1fcjhLNkJwd1VNTUhUV2VFT1BmbVJ0QTFEWVZBS1VXM1g5UGFuWWVxN3hkUFd3eS1TMXJfWVo5Q1BGbHRRTUhMdEs0YU5lNzFicThiajI3VFRJQWtVVURsZ0thSWp6Tm1uODlpdUI4NURnRHNUdmp5YVRSTTc0R1htUU1INkNqaTR2Vm84SUtlOHd5SXdKMVAtTEZHcG1JTlhYTHZMaDRRclBES3pnSkliYkZmZGkyUUZ6cU1vcHFYZTByazJtdTlISV9KNkI0MkpQN3N3cTQ?oc=5",
-      "fuente": "El Editor Platense",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "La economía argentina llega a fin de año con superávit, pero sin una recuperación pareja&nbsp;&nbsp;El Editor Platense",
-      "relevancia": 2
-    },
-    {
-      "titulo": "La economía argentina cerró 2026 con un crecimiento menor al esperado y nuevos desafíos para 2027",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcF9uMHUzV3RyZU56XzVXS3V2RzJJRkw1cjNpZGxSMUs0dG95UDhoTG5VeTRkU0JMNG95U3JPd3UyYWx3Z2NtUk5TZDRUSFpXcmRhNXFEeEhVZ0daMHVld1V4ckI0U3JDR3RaNEFZMkczeVlRMzVfcUdTb2pmTHRTYkRuYnNyZUx6VjJ0YjJPZ2FOb1BTUVN3WlJNVzhmMDA3NWtOenlKWVM2TTZUZXdoMzZhMHJKOFN6WE52bGZBN2V3THV1T1F6VzBPT2luVW1nbGN5X1V5TGdVdTlQWFlhczhTZXNhT3JSWlE?oc=5",
-      "fuente": "El Esquiu",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia"
-      ],
-      "imagen": "",
-      "descripcion": "La economía argentina cerró 2026 con un crecimiento menor al esperado y nuevos desafíos para 2027&nbsp;&nbsp;El Esquiu",
-      "relevancia": 2
-    },
-    {
-      "titulo": "La economía se sostiene solo por el dinamismo de las exportaciones: Un factor auspicioso, pero no suficiente para promover un desarrollo sostenible",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNC1IY1kwUV9oRGJQbzlIWFlhZlJoQzVVTm9aZ045RGpwb1p2Z1RleHZORnEwRlpFSXFtb01wUDlrbE5oUVJOa1FTeTJrYTIxOGlzbkItRjdYc0d4UjBxSktsY0hleTlOY0Zpd2VrX1hLaUp6dkd5alpyMUYxVmZ5NktSRVZ4NTRveWR1TzZFSVBHMG9tN0RrWlpPZmxVVjlsdmZUVWxEZmw0RWdPVWRyR2pvcjdheGRseWY0NWpsRTF4bjF2MGk4SVVxM0tCQ3dqWHB5WUdxajFlMGZ1QmIyMGFvQksyR3RVUW9rSG1KcDI3TFc2eUF2NHNqNHN0ckZjSXc?oc=5",
-      "fuente": "Bichos de Campo",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Producción",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "La economía se sostiene solo por el dinamismo de las exportaciones: Un factor auspicioso, pero no suficiente para promover un desarrollo sostenible&nbsp;&nbsp;Bichos de Campo",
-      "relevancia": 2
-    },
-    {
-      "titulo": "La recesión técnica llegó a su fin en el cuarto trimestre y el desafío del Gobierno es consolidar el envión",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcHFEQzNiZVlUc3FnczlqNUNkS3hvTUZ5RTBiZ0VwUWdDWXpxSHpWY3Zwa013WXJxaFp4b2d5a2tEMFNJbGxQckhiY1lfLVY2WWhfc2dWbEJ3clJSc21rVkNEazdOOFBYRFVSaXJwYy11LUJlRmQzQ0NnTnJSV0trLUlXb2FhWDAySWZOaXlWMy1CMXZ3d0tEaDBpZ0k2bno2WG1wdkUzRmdfVXBjQ1Jvc3VqQnJZZGZtRldUYV9YVHYwZ3h5bFZ2SjdNdUVuYTlvTjRmVDE3VTZOVVBCa0h0VHc2TS1VYlnSAYICQVVfeXFMUFloWGRQZU41akM0WUp5ZUo0SFpiTkxqY0lIYk92dC1nVzdnSVRyTE9ZUTJPMHVMOEppSTZtbHg5a2RBd0FSOEkwcFppZ0JCWVYyLUpfc3dsQU9RZVdSS3FDaVY2d1JZZ2VVY0k0Mm41RnJTM01HbDZ5RUFDajlTcmtybGNJWEUwQzNKU25yZkQ4UU1nM0FkcnZIQ1lKaHg2bk55NHpEcVJycHF2bGFiMEU2anZlUHVTZ1VfUEN5WEpka3J4VkxmemozWWlqLTdLclhPOTQyNm5sY1lmZTAtTkNvQkFUQ0xucGwzZ3ZTbkZkWmFSeE1zZWV3TFVzVzhsRmVB?oc=5",
-      "fuente": "Infobae",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "La recesión técnica llegó a su fin en el cuarto trimestre y el desafío del Gobierno es consolidar el envión&nbsp;&nbsp;Infobae",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Fin de la recesión técnica y el desafío de 2027: los números que entusiasman al Gobierno y los riesgos que acechan",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPT2cxbm5tejFjQ3AxaWJZcGEtNDBTQXRJcWVXMzF0eVYzUXZIelJQOHdabHdETENZbE1vTjJGVTYzRGFjN0dBM21Hd1lNYnVVZjdpODRSYmY4Q3RISU5XTkVlaG56UzY2SWlwN1NBZFU0a0d2bFdnOXJyWjllOXV3TzN1ZkFpN2RqZFVQd045R3Fzb251N0NDQXZNNVJxenJYb3hNd1BaSWRlSWN3TFNmZGw1YVduY1FjcElNMF93M0RmNkJXV3N4Z3g2VlRpNUFNMm9lNDV2Wmo5X1ZSZ3pNZHZ2RWNoUHVxX1BwZUU5TFPSAfgBQVVfeXFMUG9KZDB1ZnJtNkJpN0RlZUJRNG9DMi1VVU4zdWFFVXNld3ZJQnFBT1VoQURmbVZZWWJCbjZxM01jQ3VVTkx4UzZIVDJRaFlfTFYydkZkNVRCMHRkZGlINHRsV3pUUUlTTkFORlh0b2RGZXhmRENMNEZvekNlcERnNHZvY1B3YXRkUWdMcXU4Nk9pa0FydkhDandpOFFKenFibDI0Y3FzUVVQQlJJSTZYNEtoUUpvNkozM3l3UXZrTUhxN1g3Yk1rbTRNam51QTYyTHV6YlZvcmxLYWpWSDkyZWlldUtEajdaWUhGRXBwMWVDS0RGMmdsaFY?oc=5",
-      "fuente": "Diario Río Negro",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Fin de la recesión técnica y el desafío de 2027: los números que entusiasman al Gobierno y los riesgos que acechan&nbsp;&nbsp;Diario Río Negro",
-      "relevancia": 2
-    },
-    {
-      "titulo": "La economía argentina cerró 2026 con un repunte en el cuarto trimestre y el Gobierno busca consolidar la mejora",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56TUFPYmNObW1ldjRSTU9Oalk5XzQ2cE1LUE1NblMxUFdoRmd4d0R1bGJHNDdGcFpYSFhYQVdnOE9vdk9pRkZvMjdqNE9SZjI3ek12TDY2ZzJMZEpsMW1waDdFTC1lUFFIb3pQUmpqNTFZZ0VJa2locXdDblBuQQ?oc=5",
-      "fuente": "CRprensa.com",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "La economía argentina cerró 2026 con un repunte en el cuarto trimestre y el Gobierno busca consolidar la mejora&nbsp;&nbsp;CRprensa.com",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Siete mitos sobre la economía de Milei, o por qué la izquierda se equivoca con Argentina",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWEM0Z0lnNEJIYW1Uakc0YU1oUUU3S25BQUJOQ2ZfY2p6c05xbmZicWtvd2pqMkNkU1RBMzJaUHYwc1U4Yi12MU9xNFZtYWVjUzhkWlFGNHZ0a0JWS2tFVm1hYy1PME1XcENPMFFuOERKR2kybHlzcUJQcXFuUUZteHVseUp3QzF6NWlBZ1FQN1ZicDIzUjdOOEdtZVhxUXVRVHfSAacBQVVfeXFMUFdHMWJQb0k3XzVQYjF6U1ozamVkNWJkaVdkSkJKUzV6RFJfclp1UFJKNmgwU2tSTmh3NWxsRnY2d01hX0hYOVh1M253TG1QV05zQzZVemU0LV9LT2w1ZjkySTdrazdkRENhZTJsNURIYWszajBEalBvc2lGVnFURFEwbmhOVG5kTXFuOUUybkIwY0JEbzZNcWN0WVlkeGUxUkxoa0VHZ3M?oc=5",
-      "fuente": "The Objective",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Siete mitos sobre la economía de Milei, o por qué la izquierda se equivoca con Argentina&nbsp;&nbsp;The Objective",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Anuario legislativo 2026: las leyes más importantes sancionadas en el Congreso",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX19BZGhwaTcwU0p2ZjFoU3FwYzF6eGFRRXhXaXJxYU14QUhXcWxPQ0s5UGt0dkFFSk9HeUxqalFfMGVPdnlodnNiNVhsY3FpdWpxRVdfdkRjM2x3U2JoY2FtZ3VlZW9yNldQNS1DdEJhOWdBVnVra0NxWE1TTjl0WlNKQU9VX0lyYktVTkcxUHJrUldfZUliWlNpSk85RWdiZGZKaVJROWFrZmFHaTltSTlKV2pqUFdTR3ZNMEdRQ2VYUDlDal9RYldXcXQteHd6eklZVHgzZU9hNS0w0gHrAUFVX3lxTE9hVWRRTDA4SmxQWUM0WUszZGRyQWlpNk9PbWlvZ3psaGFIM1RaM0xPUlppbXhPMVliaXRjQ2xIb0p0SUVHM2tkTkdRYi1PZ2FPNzdrSGJnQmtwQ1V1cnhOMVMtQ3VDS3FJVHZyNlpBNlJQNE5GcWJ1WVdOclN4TjRYWkgxSE44V2M5OHdDdDhSeUNpTXNPUGtmYU5CWm9FUTRwY2FNTExSLThuY09xN2hsSWhyNTdHM3htUnhscnY0cjU3SnZodXlhUG13OXdfV1FnUFNBd3F5YWJocW1pM0tjUFNSMTZuQVRJSUE?oc=5",
-      "fuente": "Agencia Noticias Argentinas",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Anuario legislativo 2026: las leyes más importantes sancionadas en el Congreso&nbsp;&nbsp;Agencia Noticias Argentinas",
-      "relevancia": 2
-    },
-    {
-      "titulo": "La inteligencia artificial puede sumarle 5,1 % al PIB de América Latina: el papel que puede tener en incremento de salarios y de la economía regional",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNX2FZWlg4MWZjWkZNRVpzVzFiUWk3NmZtcldTcldOV1lVeTFmWUh3RkpOa0RweUpTU0dXVEp1UW5oU3VvUzdXV1E2N1QwWEgxS1Y1M1p0cjR2VmVETW1ZRm4xcmhaSDd3RV91X0NtN3FMZlJ4M2hfWlQyb2d5bnRPUllWclJHdWVEaC0xNU1lNG5SV2Fxdkk1SVlLYmphM1BDblFGZlhLUFd2NFkwVTBSZVQwbTBVT3JUQXhMWDEtYWVKaWtjNjJkOXYyckxmS2xGb3FZZUotTnJkNldUNzRrazE0cjdTdFVHNkw3SHdqZXZ5Q3RSOGlkV3ZaVWVUT3NDODgtM1pzdkxGMGdFb2pWSTJnYUVSMXfSAZwCQVVfeXFMUHkyeU5FVENjcUV1ME85eThCV0oxSzlfVEFFUmg5dzRaNU1qZ3hQc2FRLVgxRFZCUG0tcUNQcE9HbEJ4TWFTTllOeFZtbV9KZXFBMUx2LVRGN0luYkRvc2VHT0lXWTJ3XzczelZPT3pxQzlzNlRjNzhvMXVXN1lwMFFBdDFqVXplZS1FRVZqT014VE9FajQtN2xNSTltOU80dElFMndXWlFwOG1CR0M3MDVkMzUwNW10YWdBbm9hbmZMdnkzTEtYdzVtV0xYcUJ6SHJyV1gzaTVNcUhicGZhTmI3NEsydUFMM2hUQVlyNnBMSjlTZTVQbm1RanE4ZEN4aFRzbXRjVFZ1cjRFTWFWSmNPcHRtaEs5YTMyUEY?oc=5",
-      "fuente": "El Tiempo",
+      "titulo": "Citi advierte que América latina se parte en dos en 2027 y pone la lupa en la elección argentina",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa2JDV2EzREpGUXRMSzlZSXdmeHVqR0JidG5UUlFyRzRvRjJlQTdUNmNHWkw2UExtN3lqbGtIU05uVmc0ZklybGRZbVlGbG5jNEROa1FQaFpTWUMwY2VEd2JXZFBBMldzUEtKMXBuZmQ3c0xvSnpwVG5HR1ZaWGlKTWJJY01NajdCTXk5OVMzT3p5OXIzcEdwdV9rR0FjY0dyVnc0TXBTRjNqQjFRN2JZYlk3bFdYUHBzTjVEcG9RNTN5VW1Qd0dPWHh2MzNGRGtnSTh0VU9nMk5SdzFS0gHsAUFVX3lxTE1lT0JNSjA0Q1BuUTlKRUJYLUN5bHdUTHpzMVlWeGtUVU5YaWtrckRSQmdsYUxDdlBiMEFCS2wxOGp4UlJMZlBlR3dzX1NBVnFMTThZM2E2dnR6NHo3LUNSX1QtSzFpOTkyRlR4d1NGclRhRUg2bXNxUUtoQmVYQmRMRlg5TGc5RGdPUDZuR25qaFdORnlPQlF6aVhxZDA1VGxZU09RV2wxVmpnYUx3blZrU3hGQ1JlUkM3OXNFNTNjY2JYbWE5dVBNVnRaQnRBaTJMWTJIcWhOTlJrem1uOFBrU0hEdzJLUUtHaWFs?oc=5",
+      "fuente": "El Observador Estados Unidos",
       "fecha_publicacion": "2026-12-27",
       "seccion": "internacional",
       "etiquetas": [
-        "Economia",
-        "Empleo"
+        "Política"
       ],
       "imagen": "",
-      "descripcion": "La inteligencia artificial puede sumarle 5,1 % al PIB de América Latina: el papel que puede tener en incremento de salarios y de la economía regional&nbsp;&nbsp;El Tiempo",
-      "relevancia": 3
-    },
-    {
-      "titulo": "El poder de la deuda",
-      "url": "https://elpais.com/economia/negocios/2026-12-27/el-poder-de-la-deuda.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Economia",
-        "Política",
-        "Finanzas"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/EBL36LIUOZH55AAVFEBWQGBYJE.jpg?auth=b2b7a99ca8aa3bbe220f4be310d3bfbb7ee87bf5cf061a50c9a431183f42451b",
-      "descripcion": "Si Europa no crea un mercado de eurobonos como el de EE UU no alcanzará nunca su potencial económico y geopolítico",
+      "descripcion": "Citi advierte que América latina se parte en dos en 2027 y pone la lupa en la elección argentina&nbsp;&nbsp;El Observador Estados Unidos",
       "relevancia": 1
-    },
-    {
-      "titulo": "Un trilema para el nuevo Gobierno",
-      "url": "https://elpais.com/economia/negocios/2026-12-27/un-trilema-para-el-nuevo-gobierno.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/RXZLAIZC55G7TAHIYQLX3VR5VM.jpg?auth=50bf630a9162c6c2b24f50b0e0df66cdc8c2ec4829add9cc9ea47185b6e14bd8",
-      "descripcion": "El diagnóstico sobre la productividad y su evolución reciente muestra una realidad algo mejor de la que se cree",
-      "relevancia": 1
-    },
-    {
-      "titulo": "Will Serbia’s New Government Take On Russia?",
-      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-      "fuente": "New York Times",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
-      "descripcion": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-      "relevancia": 0
-    },
-    {
-      "titulo": "EE UU estrecha el control sobre el puñado de fabricantes de chips que cambiará el mundo",
-      "url": "https://elpais.com/economia/2026-12-27/ee-uu-estrecha-el-control-sobre-el-punado-de-fabricantes-de-chips-que-cambiara-el-mundo.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política",
-        "Producción"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/2LPSUZOI5VKSJPIJ3UVMHV3KHA.jpg?auth=3b78a1de865ded0aab2d69f44ac20250b152eb078d6e1db7764b2b4d9270d9bd",
-      "descripcion": "Nvidia, Broadcom, Micron, Intel y AMD suponen una cuota superior al 50% en las ventas globales. Las injerencias de Trump en las empresas de su país reverberan a lo largo de la cadena de suministro",
-      "relevancia": 0
-    },
-    {
-      "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
-      "url": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/JCYYNPFKUBHWHPPHPLI7I7U5ME.JPG?auth=d8a8e6e18df403ea5dbba4cedfada2c8d158ba3192bbf69397507a23b90bef0e",
-      "descripcion": "Los extranjeros compran más vivienda que nunca, pero el perfil del comprador está cambiando: marroquíes, holandeses, rumanos, italianos y polacos ganan peso",
-      "relevancia": 0
-    },
-    {
-      "titulo": "Scope vaticina más fusiones en las telecomunicaciones en Europa, pero ve menor margen dentro de España",
-      "url": "https://cincodias.elpais.com/companias/2026-12-27/scope-vaticina-mas-fusiones-en-las-telecomunicaciones-en-europa-pero-ve-menor-margen-dentro-de-espana.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/YRAKK2OYD5CA3OYMA2JEMLYQ3Q.png?auth=798cb062d80707dab62987e91449ea5f58c2193123eb51200d6e6fc13bdd54e8",
-      "descripcion": "Frente a España y Alemania, la agencia sitúa a Italia entre los principales candidatos a una consolidación de cuatro a tres operadores",
-      "relevancia": 0
-    },
-    {
-      "titulo": "EE UU castiga a China y Europa paga los platos rotos",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-27/ee-uu-castiga-a-china-y-europa-paga-los-platos-rotos.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política",
-        "Producción",
-        "Finanzas"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/FTIWNVGNJFJKZGBIO5BSZNMOAM.jpg?auth=b2df296f13a99a8cfbabc73df1a62fd31b9831c0caee42b3acc396df2b86cd2a",
-      "descripcion": "El pacto bipartidista en el Congreso para endurecer el veto a la exportación de chips debilita a Trump, pero amenaza la soberanía industrial europea",
-      "relevancia": 0
-    },
-    {
-      "titulo": "Las claves: Naturgy quiere ser protagonista del nuevo mapa energético",
-      "url": "https://cincodias.elpais.com/opinion/2026-12-27/las-claves-naturgy-quiere-ser-protagonista-del-nuevo-mapa-energetico.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/WFM2GMIHNNACPPO7ST6SO4K6PY.jpg?auth=47e54061625bfc70d7e04cbc64facb3bd1d651fe3c5025ad4c5cb765316ae5ee",
-      "descripcion": "La energética se prepara para una gran adquisición en vísperas de una posible reordenación del sector en Europa",
-      "relevancia": 0
-    },
-    {
-      "titulo": "Lula da Silva regresa a Davos tras dos décadas de ausencia",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQci1RVnVGSGVlQ0kzWUd2cFJyNk5GVURWQXV4ZFdPX0hraFA0WmN4ZUk2NFZaV1NpQ3NJMEhwQjZFWUFEbGxIYXVRMVNfdERTNHE4Q1NYTWlTdi1YQ0FGTUFDd0tOS0xFZW1DRzNsRzdZMEllXzd5VkdvMXJMeE10c0Mwalk5VkhmX0RIZmNMR2wxZk5QOFNYSmpob1RDalkw?oc=5",
-      "fuente": "La Patria Bolivia",
-      "fecha_publicacion": "2026-12-27",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Lula da Silva regresa a Davos tras dos décadas de ausencia&nbsp;&nbsp;La Patria Bolivia",
-      "relevancia": 0
-    },
-    {
-      "titulo": "Vaca Muerta impulsó el superávit comercial argentino y las exportaciones de petróleo crecieron más del 111%",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTDVpQnI5cTFOSTNMeHZRYTkxVlFMb3BWNjRKc0Z1cGRuVlFxd1I5T3hXV1BqdHRibzJGMmU4VHJRZFE1a1NXcGJqZV9xYlpsZGFMQzdGNm5HVkh2c1Z5WlJYVE9CSXdwX3JoVVF1dGM5ZE9YeXdvOFJfUVNxSV95ZHUyS21KV1BUWUs5ajkxdXNMUGFmSnAtMkxScWFGdEx2UjNjZmIzcWhpOTUwNWJJUjJ5cnl6cTdnZ1dIcHVqUk9INDJaNDNvYW05RlNJbHBSX29sUFdUbnIxMkV5X25TZTh1b1lUMENOX1NQYzFPMNIB7wFBVV95cUxNTDVpQnI5cTFOSTNMeHZRYTkxVlFMb3BWNjRKc0Z1cGRuVlFxd1I5T3hXV1BqdHRibzJGMmU4VHJRZFE1a1NXcGJqZV9xYlpsZGFMQzdGNm5HVkh2c1Z5WlJYVE9CSXdwX3JoVVF1dGM5ZE9YeXdvOFJfUVNxSV95ZHUyS21KV1BUWUs5ajkxdXNMUGFmSnAtMkxScWFGdEx2UjNjZmIzcWhpOTUwNWJJUjJ5cnl6cTdnZ1dIcHVqUk9INDJaNDNvYW05RlNJbHBSX29sUFdUbnIxMkV5X25TZTh1b1lUMENOX1NQYzFPMA?oc=5",
-      "fuente": "Diario Nuevo Día",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Producción",
-        "Vaca Muerta",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "Vaca Muerta impulsó el superávit comercial argentino y las exportaciones de petróleo crecieron más del 111%&nbsp;&nbsp;Diario Nuevo Día",
-      "relevancia": 4
-    },
-    {
-      "titulo": "Vaca Muerta amplía sus fronteras comerciales: cinco mercados asiáticos compraron petróleo argentino por más de US$1.700 millones en 2026",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcGZpRUdwenBrUDFVWjV1VlZYUnc0VkxHQjc5aFRwbFRUVm5VbHdUVUJabnZiNm1MNmRVdmc3T0lnVjc5aENfcU95QkZYSWxjQ1ZhZ1lwWndvejYwcWRnd3NJZGNBRWhicTh6LWpXV3RKSTVoLU14d2VfbjliSU5SSXRjT2NSY2MyV3Z5T1ZaZ0p3MmliZHFUUnBfQVY2ZTktX1VDNGNDZk1jY3VkUHA2N1pUS3JPcTNIVWE0SUVZekp3eDVacWtKbEc4TXkzZlo2aUs0YlBXWFRmUHIxWjlGaFU2NmJTdHZjamc1eGY4MWZrUFJZeEtpeA?oc=5",
-      "fuente": "Diario Neuquino",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Economia",
-        "Producción",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "Vaca Muerta amplía sus fronteras comerciales: cinco mercados asiáticos compraron petróleo argentino por más de US$1.700 millones en 2026&nbsp;&nbsp;Diario Neuquino",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Vaca Muerta después del boom de precios: lo qué dejó el 2026 y el panorama para 2027",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONzNfcWVfSFhGSXB5UDBTbmdoa3FWaXRLZmZvS1dkRG1tYTZxV3BHYlJNdzM5bWd1ZlpuSTB1UzlGUUtrZmI4QVdOU3lhZ011Q0tJWnJEMWg3c0FqcUJnbEo2b2hYSFY3R3ZJZFFDZ2l0RHo3UGVUVFlrNE5ic0RQeGd6X1NUNURmVjV4ZmNPaGVWdDRmRU9uZ0hMVGJTdHRzb2xkVHBGdUxQR2tKNDZxRzNUdVc5bzkwS0JtX1o0VDJzdlhtaGVxQ2ZXbGljNHJIVldYLW93Z0xKSklvc0hWbTZ1ejhHOWZV?oc=5",
-      "fuente": "ADNSUR",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Economia",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "Vaca Muerta después del boom de precios: lo qué dejó el 2026 y el panorama para 2027&nbsp;&nbsp;ADNSUR",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Vaca Muerta fortalece el vínculo comercial de Neuquén con Estados Unidos y amplía sus mercados",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX3RrM0ZhVzFtZWU1b0VfRVdpNHpxbU0xakVCS1FIUFdzNWNoOEtCOERLSS1VOG1Pa3J5NDViUkNkLXliZGE5VW80SkZhRzBxUlA4aGtQYlFMUWRfUUtqRjY3U29BOEppOUVWOFd0VC1tbXVTcXZGTTh5TkNFRVdfRlN4Y2hLRk9PdllyLVl3U2dMQ2dNQXl6WXF2WFFFakJjaTgwRVhBekFQUTg1M0hBdENnM0lBNXVsTWpOUF9LYm1XX0E?oc=5",
-      "fuente": "Diario Neuquino",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Economia",
-        "Vaca Muerta"
-      ],
-      "imagen": "",
-      "descripcion": "Vaca Muerta fortalece el vínculo comercial de Neuquén con Estados Unidos y amplía sus mercados&nbsp;&nbsp;Diario Neuquino",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Weretilneck anunció que Río Negro pagará todos los salarios el 31 de diciembre",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUjBFT21PZDAwR18yX3VUdHdOSldxUF9NZVFhS0pGQjFRQ2t4V2dUdi00MVVjcm0zNnN4MGxOOEV3WUNLLWMxRkE3cVo3cmlYVVJWRmRIY3ZidzFjVEJxenROaU9YdGZ6STRmUmNod2hvM0p3RUJUcHlvcGg0bFFVaUNRT1R5ODc3RzhrNDI2U21FQmlhcjlJZXhPT3oyWEE4NERjbW5adTEyN0xiTWVTSHk3V2xub0Na?oc=5",
-      "fuente": "Gobierno de Río Negro",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "provincial",
-      "etiquetas": [
-        "Política",
-        "Empleo"
-      ],
-      "imagen": "",
-      "descripcion": "Weretilneck anunció que Río Negro pagará todos los salarios el 31 de diciembre&nbsp;&nbsp;Gobierno de Río Negro",
-      "relevancia": 3
-    },
-    {
-      "titulo": "Economía argentina: las preocupaciones de un economista de Bariloche sobre el rumbo del Gobierno",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOd004QTA3eWl2aFpNc0kwV2llVURmZEFZRGprNXlScjBLZjVhQWtwcTJ4ZjBmZHlVeVdSVXl1RkkxRnFxWWc3Sk9nYnNOR1czZng3cW5kQk5PZFphN19md3UxQ1djb2tPOEdjN1lubzFmeUlMMm9rcXpsTnpFRHRsWGZjcURONG1IbTM1RXFXb3RPMkk3c1AtUVVaNUhYQ1lzU2wtUkFMME14ZExNMTVyMHJiNmt0ZGFJemRhSkUxRW9Hb1pIV2hhX2lQN0h1Y1hTajlUN1BBZklpbVdpRDlwS2ppRk5ZQkI2cEg2MNIB8gFBVV95cUxOQVpxLThCaWpLTFp6Nl95VjVFMG5jYjRhdVBQZU5ONjhYaHRlTFREeldVOURVejZBd2ZvM3BSTGc2Y29PeUk1T3FIVkpJVkJaRGQxUWotd1pRN3FBT0NDWGpRSVp4RHpBV2V5Ml9GaVpBdUZBY0hvRWFqZXFaYVZiTWQxSnJLMi1KQ1NHTTJVZWFWUUJtdHozNEVrUmlOdVlfODlKLXFyZnpoNWtzbVQtNDlXdXBBcUJ0Z2VVbUtseVpuZVY2Nmhrdk9QQmE2b2tRM01yZkh0SHViVklfNDA5TjlFemlUd0VoNHB5ZEJ6dG9XZw?oc=5",
-      "fuente": "Diario El Cordillerano",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Economía argentina: las preocupaciones de un economista de Bariloche sobre el rumbo del Gobierno&nbsp;&nbsp;Diario El Cordillerano",
-      "relevancia": 2
-    },
-    {
-      "titulo": "El “cuento chino” del ministro de Economía",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMnNub1pOU1ZFUnFOTGdBUDBJV1FmOERzUFA0b0RGUmdhZmprQk8ydnh2UXFremtpVjE3cXNfcjFtWlpuSGtzLTFSN0lycmFrVFZyUE1MU0tBeFp3VU1rWE1zRkJlVC12M21jRENZYXhJNy1oV2d4RDVRU1BQWFN4Z3lTZWtDWk0?oc=5",
-      "fuente": "Página|12",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "El “cuento chino” del ministro de Economía&nbsp;&nbsp;Página|12",
-      "relevancia": 2
-    },
-    {
-      "titulo": "La apertura comercial redefine la economía argentina: crecen las exportaciones y cada vez más fabricantes se convierten en importadores",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOY1VCR2ZDNDI0SUctTW5UWko4b2ZFNXptUmtNNjJ1NTNtcU1MYXdRUUVTMXdnUnlMcGliYWh1dDkteGJOYW5ib1ZfTko4eWFPcXhJdkZSckZKMnhubUZibkVYSFpCNjh0U1VBbHN0dlpxZnhXTU1TSW5hS2otc1IyZXl1WG1sSkRaX1ZVREtOMC14RXp5QlFRRGhqMTU1SUt6VkZlMV9oQmRpZ1dZNmNjanB6ejhnRl93SWNRdVNFN2lJSHZmOW9MMGw3R3RjWmp2WWZ4Tk1qbjJsMl81M082ODZVWkZNYU9MREZIVzFBWndfMV9SOWdjUw?oc=5",
-      "fuente": "Diario Neuquino",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "La apertura comercial redefine la economía argentina: crecen las exportaciones y cada vez más fabricantes se convierten en importadores&nbsp;&nbsp;Diario Neuquino",
-      "relevancia": 2
-    },
-    {
-      "titulo": "La ventana que se cerró: por qué el mercado descarta que la Argentina vuelva a emitir deuda en el exterior en 2027",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV0JocmdPa016S3JsVjRCdGpKWV9INEE2eTJwNmI4MkVVOFo3MjN1OGR1S0FSR1p5aHlDd05EUl9QWGZFaEo4bUJUUVVSX3N1ekdXRnNvU2RERHpyYWFHanJaaHpQYlVmaXpaSGtUMDY1bTdkcjZrM05YdmVMU0hwLXAwUGc5T0FDcU40OEZaRk0xRmVBWEdOaDRra1NyNkZnbkNHMWN1ZjlhTTRJOVVScUNYWlF0Mkc3WDZ0UWhZTzV1QlBONzdLRzN5QVZqLXhhYl9jOEV2QkY3SEdWZFpoWll5LTd3d2thT0N2dnVMb9IBigJBVV95cUxOWGRfWG1icHFZSW1QbWdocGxEVGJ3WDlmN3pacllhSEFUVVJpZXVXMUpVLTJvZHhJQXdLM05vWGs4ak82X3lMb3YwWmN0WTlKcTY4eEtZekFCN0VoLXAxZk9zRDNrM3c2SDhIY0daZzZ3ZVNlMlpLY1ZIUTZiem1HWEFaLXQtbXZBZFVqeklhV0JobF9qYU1RQTlPa0I2YS1zakVSTk1lUzU3dWRyQ0FoTmk5NnhVdl9rS3FVTUxZQXI0YlBHU29WZ1hab0tvWGt2Qm5oakszM2NQU1VCbGt4bUtCMjhjaDJSVGFhT243MExmaEdGVGxEcVp3UDJia1RXTFRwelUxWS11dw?oc=5",
-      "fuente": "Infobae",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Finanzas"
-      ],
-      "imagen": "",
-      "descripcion": "La ventana que se cerró: por qué el mercado descarta que la Argentina vuelva a emitir deuda en el exterior en 2027&nbsp;&nbsp;Infobae",
-      "relevancia": 2
-    },
-    {
-      "titulo": "La economía ante el 2027: ¿Alcanza exportar más al mundo para crear empleo?",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTUUzMWI0NHkyR290MkJPM3dBRTFncWUxTFhxUzB2WFlKeVV1V3U0bDhrQ1hJbnhEQUw0ckRtSWZxaVk5ZHVEaHNIU0NFa3FRcEY5UjFNMF9HVy1fcWxsS1NPcnFUcjR3ckhQV2h0bEZEZVdmWjRielhwd3gwNjMyVGNXTmZGc3VzWWJkOE56aTF1VTh6VjBFQkI5dlV1X3JsVzhFbkFwdURjckZQZ2lQZkxKN0NTOGdycnE5VUNZTXktLTktSmprbzFuUDJta1Z2V21GdlYzaldENXJEMnc?oc=5",
-      "fuente": "Diario El Día de La Plata",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Empleo"
-      ],
-      "imagen": "",
-      "descripcion": "La economía ante el 2027: ¿Alcanza exportar más al mundo para crear empleo?&nbsp;&nbsp;Diario El Día de La Plata",
-      "relevancia": 2
-    },
-    {
-      "titulo": "Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años (mobile)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeV9hNE9iVVJ0b2lMUXlaeGFtZk9OSWZFSDdpZUxHNlhHbFdfal9jLXJMc1BBUVdLQ3lWM2VsVFNFblpqV3lFbDVWZ1dwLVl2R2d6MDZDdzFuaW5rUU14NFRON3dubHdtakxJZThWcEZmdEtmd2hTYno0OTVjQ28zd21JdmZkRy03ZENoVGhIT3RoUGRaUk40Rm0yQW5XSGhLaU1LNkNsWTlrZFM0S0ZYd1JjUG1qTnpTWkxXOA?oc=5",
-      "fuente": "Mnews diario digital",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia",
-        "Política"
-      ],
-      "imagen": "",
-      "descripcion": "Caputo se convirtió en el ministro de Economía que más duró en el cargo en 20 años (mobile)&nbsp;&nbsp;Mnews diario digital",
-      "relevancia": 2
-    },
-    {
-      "titulo": "La actividad no creció en octubre y se impone la duda: ¿salió de la recesión la economía en el último trimestre?",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU24tclZwUW03OUdUOUlSd1lVY2FqTUw2SFRycjY2T3Zxa1MxTF96dV9fMHIzejRjNFVyV0V5YWd3LVc2bkN0WExmYXJjd3I0b0VYTlhTa3k5ZjBNOUlBVFlURDVJU1dEOFAxN1BvaE5lNk90NUZZQUJSVVZPRnh4NE44VFJGdnNITDJoMm01YUdiOWpNaTNfZEE5OFNET0J0WmhLWmJRaGNsaEczVHpxVTlBdnBOX2wwSDFLZlI3V2lMZW9x0gHKAUFVX3lxTE8tdjZGZU1ocTdvdUFVNlRIWFpGVWJLWFlJOUxLRUtCZUliYlVvTFlWNWtpM2tPV0NlV2daeXdJVFFXNUpyQTJjdUZsQ0NLbFJUMkJZMlIzeWNOX0F6V0x5Y3c3SzJGbmJQeVRZNjl3VVh5b3g4UmUxc0ZtLTBIZHU2WW9VNEcxNDJOdVNRa1dTTF9qWmVDaXllTFdTOHRNQndZamVRQVdCcWFyM29wdjJPcHBfNUk2MVZzWi05aEU3WGhuSUtsUEZyMlE?oc=5",
-      "fuente": "Forbes Argentina",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "nacional",
-      "etiquetas": [
-        "Economia"
-      ],
-      "imagen": "",
-      "descripcion": "La actividad no creció en octubre y se impone la duda: ¿salió de la recesión la economía en el último trimestre?&nbsp;&nbsp;Forbes Argentina",
-      "relevancia": 2
-    },
-    {
-      "titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
-      "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
-      "fuente": "El Pais Economia",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Economia",
-        "Empleo",
-        "Social",
-        "Ambiente"
-      ],
-      "imagen": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734",
-      "descripcion": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
-      "relevancia": 1
-    },
-    {
-      "titulo": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "fuente": "New York Times",
-      "fecha_publicacion": "2026-12-26",
-      "seccion": "internacional",
-      "etiquetas": [
-        "Política"
-      ],
-      "imagen": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
-      "descripcion": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-      "relevancia": 0
     }
   ]
 }
